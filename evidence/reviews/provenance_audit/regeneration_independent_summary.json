@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "generated_file_count": 48,
+  "current_python": "3.12.14",
+  "attached_python": "3.14.2",
+  "generator_and_input_metadata_equal_attached": true,
+  "all_generated_source_metadata_equal_attached": true,
+  "source_integrity_new_lean_hashes_checked": 66,
+  "build_pin_hashes_checked": 3,
+  "original_and_workcopy_identical_after_check": true,
+  "copied_files": 251
+}

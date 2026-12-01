@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "Please cite the research note and its accompanying Lean proof artifact using this DOI. Cite the preserved upstream work separately when using its results."
+type: software
+title: "Designability of RNA Targets with Up to Three Length-2 Helices: A Lean-Verified Modulo-8 Theorem and Optimal Universal Modulus"
+authors:
+  - family-names: "xxxxx119"
+version: "public-v1"
+date-released: "2026-12-01"
+doi: "10.5281/zenodo.24705571"
+url: "https://doi.org/10.5281/zenodo.24705571"
+repository-code: "https://github.com/xxxxx119/rna-design-3"
+abstract: >-
+  Lean-verified unique designability for pseudoknot-free RNA targets with no
+  maximal length-1 helix, at most three maximal length-2 helices, all other
+  helices of length at least three, and no m5 or m3-dot motif. The strict
+  Watson-Crick maximum-pair model has zero minimum pair span. A proper
+  modulo-8 separated coloring exists for every target in this class, and 8
+  is the least universally sufficient positive modulus. Includes the
+  preprint, formal source, finite certificates, generators, and verification
+  evidence. Substantial generative-AI contribution is disclosed in the paper
+  and AI_DISCLOSURE.md. Rights are specified in RIGHTS.md.
+keywords:
+  - RNA inverse folding
+  - unique designability
+  - separated coloring
+  - Lean 4
+  - formal verification
+  - finite certificates
+  - AI-assisted mathematics
+preferred-citation:
+  type: unpublished
+  title: "Designability of RNA Targets with Up to Three Length-2 Helices: A Lean-Verified Modulo-8 Theorem and Optimal Universal Modulus"
+  authors:
+    - family-names: "xxxxx119"
+  year: 2026
+  date-published: "2026-12-01"
+  doi: "10.5281/zenodo.24705571"
+  url: "https://doi.org/10.5281/zenodo.24705571"
+  version: "public-v1"

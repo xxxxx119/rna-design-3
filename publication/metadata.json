@@ -1,0 +1,46 @@
+{
+  "title": "Designability of RNA Targets with Up to Three Length-2 Helices: A Lean-Verified Modulo-8 Theorem and Optimal Universal Modulus",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-01",
+  "creators": [
+    {
+      "name": "xxxxx119"
+    }
+  ],
+  "version": "public-v1",
+  "doi": "10.5281/zenodo.24705571",
+  "access_right": "open",
+  "language": "eng",
+  "description": "<p><strong>RNA-DESIGN-3: a Lean-verified extension to at most three length-2 helices.</strong></p>\n<p>In the strict four-letter Watson-Crick maximum-base-pair model with zero minimum pair span, every noncrossing target with no maximal length-1 helix, at most three maximal length-2 helices, all other helices of length at least three, and neither forbidden motif m5 nor m3-dot is uniquely designable. Long helices have no bound on their number, length, depth, or arrangement. Competitors range over every compatible noncrossing partial matching on the complete sequence.</p>\n<p>Three declarations are formally verified: A1, existence of a proper modulo-8 separated coloring for every target in the class; A2, unique designability through the unchanged upstream designability theorem; B, minimality of 8 among all universally sufficient positive moduli for this class. The positive certificate has 15 lower-bound states on 22 palettes. The negative proof checks each modulus 1 through 7, including all 128 palettes for a 137-nucleotide modulus-7 obstruction.</p>\n<p>The release includes the research note, Lean sources, fixed inputs, generation scripts, and Windows/Linux verification records. Each main declaration depends only on propext, Classical.choice, and Quot.sound. A separate Linux clean project rebuild explicitly checked all 66 new modules using Lean 4.34.0-rc1 and the pinned Mathlib revision.</p>\n<p><strong>AI disclosure:</strong> This is AI-developed mathematical research directed and published by xxxxx119. ChatGPT/GPT developed the mathematical construction and computational certificates; Codex constructed the Lean formalization and supplied Windows verification; separate ChatGPT/GPT and Claude sessions performed the audits described in AI_DISCLOSURE.md. The separate Linux rebuild was executed through ChatGPT/GPT. Claude's later source review did not itself execute Lean. The human contributor selected and directed the research, coordinated the workflow, and authorized publication. AI systems are not listed as authors. The paper and both READMEs also disclose these roles.</p>\n<p><strong>Attribution:</strong> The formal foundation is Ashutosh S. Jogalekar's Designability of RNA Targets with Up to Two Length-2 Helices (arXiv:2608.25194), fixed repository commit bf7541f36d03d935f44745d4fc0a2ffc5f5e20be. All 173 upstream files are preserved unchanged under formal/, including the upstream licenses and citation metadata. The paper credits the separated-coloring literature and ArtificialZeng's related modulo-2 follow-up.</p>\n<p><strong>Scope and review:</strong> This is a combinatorial theorem, not a thermodynamic or three-dimensional biological result. Independent human expert peer review and exhaustive novelty/priority assessment have not been completed.</p>\n<p><strong>Rights:</strong> Preserved upstream files retain their original Apache-2.0, CC-BY-4.0, and bundled font licenses according to UPSTREAM_FILES.json and RIGHTS.md. No additional license is granted for the new material; no existing upstream permissions are reduced. Public log copies substitute neutral labels for private local working-directory prefixes and record the transformations and hashes. Lean source files are unchanged.</p>\n<p><strong>日本語:</strong> 指定した組合せモデルと対象条件の下で、長さ2の極大ヘリックスが3本以下の場合の一般一意設計可能性、mod-8分離彩色の存在、最小の普遍法が8であることをLeanで形式証明しました。数学的証明・形式化・監査にAIを使用したことを開示しています。日本語READMEを同梱しています。</p>\n<p>Code and reproducibility materials: <a href=\"https://github.com/xxxxx119/rna-design-3\">https://github.com/xxxxx119/rna-design-3</a></p>",
+  "keywords": [
+    "RNA inverse folding",
+    "unique designability",
+    "separated coloring",
+    "Lean 4",
+    "formal verification",
+    "finite certificates",
+    "AI-assisted mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/xxxxx119/rna-design-3",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.22101755",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    }
+  ],
+  "notes": "Rights notice - no additional license grant. See RIGHTS.md and UPSTREAM_FILES.json for mixed rights. This metadata description is supplied as a publication record; upload through the Zenodo UI used the custom rights notice.",
+  "record_format": "Descriptive publication metadata; not an automatic Zenodo GitHub-integration configuration.",
+  "rights_notice": {
+    "title": "Rights notice - no additional license grant",
+    "link": "https://github.com/xxxxx119/rna-design-3/blob/main/RIGHTS.md",
+    "description": "Preserved upstream material retains its existing path-specific licenses. No additional license is granted for new material. See RIGHTS.md and UPSTREAM_FILES.json."
+  },
+  "manuscript_path": "paper/paper.pdf",
+  "standalone_pdf_name": "rna_design_3.pdf"
+}

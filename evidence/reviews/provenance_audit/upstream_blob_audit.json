@@ -1,0 +1,1473 @@
+{
+  "status": "PASS",
+  "commit": "bf7541f36d03d935f44745d4fc0a2ffc5f5e20be",
+  "github_metadata_url": "https://api.github.com/repos/ajogalekar/rna-at-most-two-short-helices/git/trees/bf7541f36d03d935f44745d4fc0a2ffc5f5e20be?recursive=1",
+  "upstream_regular_blobs_checked": 173,
+  "checks": [
+    {
+      "path": ".github/workflows/ci.yml",
+      "github_blob_sha": "fef59e620995b747140ed4efafd7748b79bfb398",
+      "computed_git_blob_sha": "fef59e620995b747140ed4efafd7748b79bfb398",
+      "bytes": 3328,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": ".github/workflows/clean-container-reproduction.yml",
+      "github_blob_sha": "b6327a767e12ebabd24b345a60799d54ecdbf19d",
+      "computed_git_blob_sha": "b6327a767e12ebabd24b345a60799d54ecdbf19d",
+      "bytes": 2210,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": ".gitignore",
+      "github_blob_sha": "7b4a552c6aa33d540a5ecf8d0c14b1c7c6ee1f80",
+      "computed_git_blob_sha": "7b4a552c6aa33d540a5ecf8d0c14b1c7c6ee1f80",
+      "bytes": 328,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": ".zenodo.json",
+      "github_blob_sha": "322124e678358e49ff0f0316a1374efed3bdf50a",
+      "computed_git_blob_sha": "322124e678358e49ff0f0316a1374efed3bdf50a",
+      "bytes": 2308,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "CITATION.cff",
+      "github_blob_sha": "cb371190bf7206db4193dfc87f3dfdc68dafa03f",
+      "computed_git_blob_sha": "cb371190bf7206db4193dfc87f3dfdc68dafa03f",
+      "bytes": 1085,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "LICENSE",
+      "github_blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "computed_git_blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "bytes": 11358,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "LICENSES.md",
+      "github_blob_sha": "3ac9e52b454b76be67f15264ec20d32635adda99",
+      "computed_git_blob_sha": "3ac9e52b454b76be67f15264ec20d32635adda99",
+      "bytes": 2407,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "LICENSES/CC-BY-4.0.txt",
+      "github_blob_sha": "da6ab6cc8f333d7e89a99812866df8f24374d47c",
+      "computed_git_blob_sha": "da6ab6cc8f333d7e89a99812866df8f24374d47c",
+      "bytes": 18657,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "LICENSES/OFL-1.1.txt",
+      "github_blob_sha": "e6d9705346105e625cbe82c0cb0189f568a79264",
+      "computed_git_blob_sha": "e6d9705346105e625cbe82c0cb0189f568a79264",
+      "bytes": 5181,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "README.md",
+      "github_blob_sha": "81475f135b56efb54aa67079ec5c8f99524fa2da",
+      "computed_git_blob_sha": "81475f135b56efb54aa67079ec5c8f99524fa2da",
+      "bytes": 7227,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RELEASE_NOTES.md",
+      "github_blob_sha": "8e660f4635a230ce537b92fb88fded4c5cdf13f8",
+      "computed_git_blob_sha": "8e660f4635a230ce537b92fb88fded4c5cdf13f8",
+      "bytes": 3199,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA.lean",
+      "github_blob_sha": "943194dcb1969a4a768f12abb584cc30be08bc79",
+      "computed_git_blob_sha": "943194dcb1969a4a768f12abb584cc30be08bc79",
+      "bytes": 1916,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/Alphabet.lean",
+      "github_blob_sha": "02f4363bb09ea2ab634d793a5456768ad09c3ede",
+      "computed_git_blob_sha": "02f4363bb09ea2ab634d793a5456768ad09c3ede",
+      "bytes": 3224,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/AtMostTwoShort/AxiomAudit.lean",
+      "github_blob_sha": "fcfcd56701da589d745d00524b055a45455cc9b6",
+      "computed_git_blob_sha": "fcfcd56701da589d745d00524b055a45455cc9b6",
+      "bytes": 2625,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/AtMostTwoShort/Designability.lean",
+      "github_blob_sha": "ad2bf514fa8a7d40266c5f46886d99106064e209",
+      "computed_git_blob_sha": "ad2bf514fa8a7d40266c5f46886d99106064e209",
+      "bytes": 5827,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/AtMostTwoShort/Examples.lean",
+      "github_blob_sha": "9bdf3c481edf7e8e9b7ff7f88b4979bf5f8877f5",
+      "computed_git_blob_sha": "9bdf3c481edf7e8e9b7ff7f88b4979bf5f8877f5",
+      "bytes": 32666,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/AtMostTwoShort/GlobalColoring.lean",
+      "github_blob_sha": "95dd3b6901fd6f1c192f4bc8692b7bcf73b010b3",
+      "computed_git_blob_sha": "95dd3b6901fd6f1c192f4bc8692b7bcf73b010b3",
+      "bytes": 10979,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/AtMostTwoShort/Interface.lean",
+      "github_blob_sha": "f84abdca050636f81dea4298cad6d6a7a7545fed",
+      "computed_git_blob_sha": "f84abdca050636f81dea4298cad6d6a7a7545fed",
+      "bytes": 8065,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/AtMostTwoShort/PublicationExamples.lean",
+      "github_blob_sha": "7e34b16ac471b102e43438ac385cbc0761989ac0",
+      "computed_git_blob_sha": "7e34b16ac471b102e43438ac385cbc0761989ac0",
+      "bytes": 21668,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/AtMostTwoShort/PublicationExamplesAxiomAudit.lean",
+      "github_blob_sha": "da74d20a355645dfb50778b41aabcfdba56566ae",
+      "computed_git_blob_sha": "da74d20a355645dfb50778b41aabcfdba56566ae",
+      "bytes": 2007,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/AtMostTwoShort/ResourceAllocations.lean",
+      "github_blob_sha": "0872683126d33a433f08e01e3e71974ff5650ea6",
+      "computed_git_blob_sha": "0872683126d33a433f08e01e3e71974ff5650ea6",
+      "bytes": 28957,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/AtMostTwoShort/ResourceCertificate.lean",
+      "github_blob_sha": "cbe6e9fb0a57024281e9f461f00bb0bcce8eab57",
+      "computed_git_blob_sha": "cbe6e9fb0a57024281e9f461f00bb0bcce8eab57",
+      "bytes": 5666,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/AtMostTwoShort/ResourceRoot.lean",
+      "github_blob_sha": "cba78092ba040249854bcf97e81815d40998b020",
+      "computed_git_blob_sha": "cba78092ba040249854bcf97e81815d40998b020",
+      "bytes": 26705,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/AtMostTwoShort/ShortCount.lean",
+      "github_blob_sha": "df4e3b441241fcff0c699dfa16274e3f4edd3088",
+      "computed_git_blob_sha": "df4e3b441241fcff0c699dfa16274e3f4edd3088",
+      "bytes": 16676,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/AtMostTwoShort/SubtreeConstruction.lean",
+      "github_blob_sha": "4d6486c1656bb3959281494aaf7e7303682e39b1",
+      "computed_git_blob_sha": "4d6486c1656bb3959281494aaf7e7303682e39b1",
+      "bytes": 16408,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/AtMostTwoShort/TargetClass.lean",
+      "github_blob_sha": "d5918ee4d46acf7a38bdef66262f1838391cb691",
+      "computed_git_blob_sha": "d5918ee4d46acf7a38bdef66262f1838391cb691",
+      "bytes": 6422,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/AtMostTwoShort/Transfers.lean",
+      "github_blob_sha": "beec2358ca3ba61766820bc28f9189d4af2d4924",
+      "computed_git_blob_sha": "beec2358ca3ba61766820bc28f9189d4af2d4924",
+      "bytes": 19949,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/AtomicDesign.lean",
+      "github_blob_sha": "fb394c7df1fe2e4d5e2078c497a9a982a250419c",
+      "computed_git_blob_sha": "fb394c7df1fe2e4d5e2078c497a9a982a250419c",
+      "bytes": 34114,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/AxiomAudit.lean",
+      "github_blob_sha": "1987c7e6f529e6e92a36cee5ed3ffca39243ffd5",
+      "computed_git_blob_sha": "1987c7e6f529e6e92a36cee5ed3ffca39243ffd5",
+      "bytes": 1260,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/Color.lean",
+      "github_blob_sha": "4d06a182c49efa3186191f0090c33575c12860e2",
+      "computed_git_blob_sha": "4d06a182c49efa3186191f0090c33575c12860e2",
+      "bytes": 7315,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/Coloring.lean",
+      "github_blob_sha": "658e562cd04f68fe3dbfe2947c30a23d0832c25d",
+      "computed_git_blob_sha": "658e562cd04f68fe3dbfe2947c30a23d0832c25d",
+      "bytes": 10009,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/Endpoint.lean",
+      "github_blob_sha": "ad55b136e3b428a48d926e3d1dff811f2f376c4e",
+      "computed_git_blob_sha": "ad55b136e3b428a48d926e3d1dff811f2f376c4e",
+      "bytes": 21678,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/Examples.lean",
+      "github_blob_sha": "1da430bcf4e2818e9ac82b1ed9d3a363f4030b34",
+      "computed_git_blob_sha": "1da430bcf4e2818e9ac82b1ed9d3a363f4030b34",
+      "bytes": 3460,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/FinalAxiomAudit.lean",
+      "github_blob_sha": "24d092652dc30a4d14b5147dcf9e94e389fdda4d",
+      "computed_git_blob_sha": "24d092652dc30a4d14b5147dcf9e94e389fdda4d",
+      "bytes": 2848,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/GlobalColoring.lean",
+      "github_blob_sha": "2eb230f1cb6b12863bf8866cda91a41ef4679add",
+      "computed_git_blob_sha": "2eb230f1cb6b12863bf8866cda91a41ef4679add",
+      "bytes": 9279,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/GlobalSequence.lean",
+      "github_blob_sha": "48b54d714a2d9758d16f521cb36c962091974485",
+      "computed_git_blob_sha": "48b54d714a2d9758d16f521cb36c962091974485",
+      "bytes": 6074,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/Helix.lean",
+      "github_blob_sha": "a64f30f0a7e75e08435eee41c3a057fff6371e4a",
+      "computed_git_blob_sha": "a64f30f0a7e75e08435eee41c3a057fff6371e4a",
+      "bytes": 11832,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/HelixPartition.lean",
+      "github_blob_sha": "4ad719921dfd9d7bb06327d4a8233d5e73517489",
+      "computed_git_blob_sha": "4ad719921dfd9d7bb06327d4a8233d5e73517489",
+      "bytes": 32175,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/HelixSubtree.lean",
+      "github_blob_sha": "e4de9fad1cb2ef8e0c403f09b4168eb4314c5acd",
+      "computed_git_blob_sha": "e4de9fad1cb2ef8e0c403f09b4168eb4314c5acd",
+      "bytes": 36854,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/HelixTransfer.lean",
+      "github_blob_sha": "c80040cbde35ffc0e9957d9725ac89ee7bce4f8a",
+      "computed_git_blob_sha": "c80040cbde35ffc0e9957d9725ac89ee7bce4f8a",
+      "bytes": 29335,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/HelixTransferBridge.lean",
+      "github_blob_sha": "1bac44b51f327522554bb089b5853ccf85230c60",
+      "computed_git_blob_sha": "1bac44b51f327522554bb089b5853ccf85230c60",
+      "bytes": 16763,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/IntervalTree.lean",
+      "github_blob_sha": "925531fff85b7876cdb69f858fdcbb1ff0d8b4ea",
+      "computed_git_blob_sha": "925531fff85b7876cdb69f858fdcbb1ff0d8b4ea",
+      "bytes": 13306,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/LevelImbalance.lean",
+      "github_blob_sha": "8fe6214ca40436077dfe0df411b9c94dee9d20c3",
+      "computed_git_blob_sha": "8fe6214ca40436077dfe0df411b9c94dee9d20c3",
+      "bytes": 13393,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/LocalAllocations.lean",
+      "github_blob_sha": "bdfccf6067e526be090cc18c737a5381ce3915cf",
+      "computed_git_blob_sha": "bdfccf6067e526be090cc18c737a5381ce3915cf",
+      "bytes": 52656,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/MatchingPartner.lean",
+      "github_blob_sha": "a27f4ce64937d541b0027e12249e867d4e95589a",
+      "computed_git_blob_sha": "a27f4ce64937d541b0027e12249e867d4e95589a",
+      "bytes": 5423,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/Milestone2AxiomAudit.lean",
+      "github_blob_sha": "579d4114c0e7a0555c540f7c0715919b5adafdc7",
+      "computed_git_blob_sha": "579d4114c0e7a0555c540f7c0715919b5adafdc7",
+      "bytes": 1746,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/Milestone2Examples.lean",
+      "github_blob_sha": "aa030d784f850c9c9bd32dbe5769f1a7367c24ba",
+      "computed_git_blob_sha": "aa030d784f850c9c9bd32dbe5769f1a7367c24ba",
+      "bytes": 9944,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/Milestone3AxiomAudit.lean",
+      "github_blob_sha": "1d21ffcbbe2f928138e40a617f3cd371cd86a734",
+      "computed_git_blob_sha": "1d21ffcbbe2f928138e40a617f3cd371cd86a734",
+      "bytes": 822,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/Milestone3Examples.lean",
+      "github_blob_sha": "4e639d3751bcb28aaace3c1e10e47cbfc267068e",
+      "computed_git_blob_sha": "4e639d3751bcb28aaace3c1e10e47cbfc267068e",
+      "bytes": 25499,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/Milestone3Local.lean",
+      "github_blob_sha": "064a27d8ca07360926d3829831ada3b88159ffa1",
+      "computed_git_blob_sha": "064a27d8ca07360926d3829831ada3b88159ffa1",
+      "bytes": 15377,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/Milestone4AxiomAudit.lean",
+      "github_blob_sha": "5f8ec804bc36178e1072fe5e6cd788ef16794100",
+      "computed_git_blob_sha": "5f8ec804bc36178e1072fe5e6cd788ef16794100",
+      "bytes": 1475,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/Milestone4Examples.lean",
+      "github_blob_sha": "f820f2dec3ff279ab4dcf174d14997eda59dbfc3",
+      "computed_git_blob_sha": "f820f2dec3ff279ab4dcf174d14997eda59dbfc3",
+      "bytes": 37884,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/Milestone5Examples.lean",
+      "github_blob_sha": "bafb95502c86b39949f4923642c83b27c3547531",
+      "computed_git_blob_sha": "bafb95502c86b39949f4923642c83b27c3547531",
+      "bytes": 14753,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/Motifs.lean",
+      "github_blob_sha": "c3c256b081ab19ec3b7e0b655094f27f23a7bed8",
+      "computed_git_blob_sha": "c3c256b081ab19ec3b7e0b655094f27f23a7bed8",
+      "bytes": 3594,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/NoTie.lean",
+      "github_blob_sha": "2a3cc93f12f873515d5a08dea3a6285689557ae7",
+      "computed_git_blob_sha": "2a3cc93f12f873515d5a08dea3a6285689557ae7",
+      "bytes": 3062,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/OneShortHelixDesignability.lean",
+      "github_blob_sha": "ac95029528b547848ca76634dc8d7f40c8f7c234",
+      "computed_git_blob_sha": "ac95029528b547848ca76634dc8d7f40c8f7c234",
+      "bytes": 1577,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/PairedRestriction.lean",
+      "github_blob_sha": "1c26708b310066d8f391d445f7e8deffe1b61e9f",
+      "computed_git_blob_sha": "1c26708b310066d8f391d445f7e8deffe1b61e9f",
+      "bytes": 35337,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/PairingInventory.lean",
+      "github_blob_sha": "2977b400c127a4fb5ef7e6a48e87bd1456f1064f",
+      "computed_git_blob_sha": "2977b400c127a4fb5ef7e6a48e87bd1456f1064f",
+      "bytes": 41178,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/PositionRole.lean",
+      "github_blob_sha": "7c15edae87c8fa7c3450ac34642df1346d6ae560",
+      "computed_git_blob_sha": "7c15edae87c8fa7c3450ac34642df1346d6ae560",
+      "bytes": 8070,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/PrefixBalance.lean",
+      "github_blob_sha": "78ac3d597ed93e2050bd30ca5f6e1ff61a0dd89c",
+      "computed_git_blob_sha": "78ac3d597ed93e2050bd30ca5f6e1ff61a0dd89c",
+      "bytes": 24075,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/Saturable.lean",
+      "github_blob_sha": "ef1164fb173635ff28615c89968d1390093ab854",
+      "computed_git_blob_sha": "ef1164fb173635ff28615c89968d1390093ab854",
+      "bytes": 32418,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/SaturatedUniqueness.lean",
+      "github_blob_sha": "4f8e8fb6d3648c57f53e40b7546fdafa553f2fef",
+      "computed_git_blob_sha": "4f8e8fb6d3648c57f53e40b7546fdafa553f2fef",
+      "bytes": 58236,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/SequenceAssignment.lean",
+      "github_blob_sha": "9599ce7ed4e5831d89f8897cb600a9ac6875d8d3",
+      "computed_git_blob_sha": "9599ce7ed4e5831d89f8897cb600a9ac6875d8d3",
+      "bytes": 16121,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/SequenceCertificate.lean",
+      "github_blob_sha": "f758601ccc0fc415da6bd38a5856251fa769d1f2",
+      "computed_git_blob_sha": "f758601ccc0fc415da6bd38a5856251fa769d1f2",
+      "bytes": 11245,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/Statement.lean",
+      "github_blob_sha": "afa896fcbaea28bf52d6242d779419f3fd853008",
+      "computed_git_blob_sha": "afa896fcbaea28bf52d6242d779419f3fd853008",
+      "bytes": 709,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/Structure.lean",
+      "github_blob_sha": "4a4cb416423f9a6b857857767023d892ebc702eb",
+      "computed_git_blob_sha": "4a4cb416423f9a6b857857767023d892ebc702eb",
+      "bytes": 12809,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/StructureOperations.lean",
+      "github_blob_sha": "3498fe9328789833c41002f13df627a87a98ef89",
+      "computed_git_blob_sha": "3498fe9328789833c41002f13df627a87a98ef89",
+      "bytes": 57627,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/StructureTransport.lean",
+      "github_blob_sha": "21876213ad44871fa42be36fe14c1fbe9406df02",
+      "computed_git_blob_sha": "21876213ad44871fa42be36fe14c1fbe9406df02",
+      "bytes": 14251,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/SubtreeColoring.lean",
+      "github_blob_sha": "63263de969f35d882d98111971e5679c1083e2b4",
+      "computed_git_blob_sha": "63263de969f35d882d98111971e5679c1083e2b4",
+      "bytes": 23654,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/SubtreeConstruction.lean",
+      "github_blob_sha": "c3efa12c5ae63d9e7051287586648e87cb7db74c",
+      "computed_git_blob_sha": "c3efa12c5ae63d9e7051287586648e87cb7db74c",
+      "bytes": 12533,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/TargetClass.lean",
+      "github_blob_sha": "5fb988b1c5da3ada12a13bef053f49f8fa9202b3",
+      "computed_git_blob_sha": "5fb988b1c5da3ada12a13bef053f49f8fa9202b3",
+      "bytes": 2114,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/TiedCompetitor.lean",
+      "github_blob_sha": "04ed624744f61a6aa72b3693d61e2c2ddce1358d",
+      "computed_git_blob_sha": "04ed624744f61a6aa72b3693d61e2c2ddce1358d",
+      "bytes": 4414,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "RNA/Word.lean",
+      "github_blob_sha": "3b0d0d8df008a4744e7efcc72ea38c58fc5c634f",
+      "computed_git_blob_sha": "3b0d0d8df008a4744e7efcc72ea38c58fc5c634f",
+      "bytes": 4524,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/AT_MOST_TWO_AXIOM_AUDIT.md",
+      "github_blob_sha": "aedc488b0855839ceb29322a7e78e3961ef1d050",
+      "computed_git_blob_sha": "aedc488b0855839ceb29322a7e78e3961ef1d050",
+      "bytes": 7527,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/AT_MOST_TWO_FINAL_STATEMENT_AUDIT.md",
+      "github_blob_sha": "5edac8be08afe0251cc8300779ac8f789d918470",
+      "computed_git_blob_sha": "5edac8be08afe0251cc8300779ac8f789d918470",
+      "bytes": 4323,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/AT_MOST_TWO_FORMALIZATION_DESIGN.md",
+      "github_blob_sha": "e12dc3d48fdc7389029a4795f3745e3f1f37729a",
+      "computed_git_blob_sha": "e12dc3d48fdc7389029a4795f3745e3f1f37729a",
+      "bytes": 2178,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/AT_MOST_TWO_FORMALIZATION_REPORT.md",
+      "github_blob_sha": "0f071593dba2974702e5e485a6f2e0bffb403f55",
+      "computed_git_blob_sha": "0f071593dba2974702e5e485a6f2e0bffb403f55",
+      "bytes": 20483,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/AT_MOST_TWO_RELEASE_MANIFEST.md",
+      "github_blob_sha": "de68a0c788fafec98405c25baf16b41872b6b1e2",
+      "computed_git_blob_sha": "de68a0c788fafec98405c25baf16b41872b6b1e2",
+      "bytes": 4318,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/AXIOM_AUDIT.md",
+      "github_blob_sha": "3c6e7257efb633e737213fd8dd95bcd886ad1990",
+      "computed_git_blob_sha": "3c6e7257efb633e737213fd8dd95bcd886ad1990",
+      "bytes": 2813,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/CANONICAL_AT_MOST_TWO_PROOF.md",
+      "github_blob_sha": "bb0ddf3730142f134c8045f802ae6e0a201ef9ee",
+      "computed_git_blob_sha": "bb0ddf3730142f134c8045f802ae6e0a201ef9ee",
+      "bytes": 10226,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/CANONICAL_AT_MOST_TWO_PROOF_SHA256.txt",
+      "github_blob_sha": "2db53e4a0644af4b9e335d1294b16f267f8bebae",
+      "computed_git_blob_sha": "2db53e4a0644af4b9e335d1294b16f267f8bebae",
+      "bytes": 97,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/CANONICAL_PROOF.md",
+      "github_blob_sha": "2ee1d4873dfc3b71d02eb4f1d7b1455f5c06225a",
+      "computed_git_blob_sha": "2ee1d4873dfc3b71d02eb4f1d7b1455f5c06225a",
+      "bytes": 40826,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/CANONICAL_PROOF_SHA256.txt",
+      "github_blob_sha": "bd37dd2f0a3205b691a4226a0b209c886abdb18a",
+      "computed_git_blob_sha": "bd37dd2f0a3205b691a4226a0b209c886abdb18a",
+      "bytes": 85,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/DESIGN_DECISIONS.md",
+      "github_blob_sha": "7835c5f6325151e0d2072a0e22362e8d60b591ea",
+      "computed_git_blob_sha": "7835c5f6325151e0d2072a0e22362e8d60b591ea",
+      "bytes": 5214,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/FINAL_AXIOM_AUDIT.md",
+      "github_blob_sha": "6895ba3ef49620b0b4e4fa932ab46a5692228ef1",
+      "computed_git_blob_sha": "6895ba3ef49620b0b4e4fa932ab46a5692228ef1",
+      "bytes": 3825,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/FINAL_AXIOM_OUTPUTS.txt",
+      "github_blob_sha": "e1da33d92aeab32c77a6f204c6fdc8cd97bf6639",
+      "computed_git_blob_sha": "e1da33d92aeab32c77a6f204c6fdc8cd97bf6639",
+      "bytes": 12127,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/FINAL_FORMAL_BUILD.log",
+      "github_blob_sha": "9a84c19ffd157f5b8fdb7da200821df4d227a84f",
+      "computed_git_blob_sha": "9a84c19ffd157f5b8fdb7da200821df4d227a84f",
+      "bytes": 220349,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/FINAL_HANDWRITTEN_TOKEN_AUDIT.txt",
+      "github_blob_sha": "bf605ae4c13beba3f2442784bc252eb6a9b83b3b",
+      "computed_git_blob_sha": "bf605ae4c13beba3f2442784bc252eb6a9b83b3b",
+      "bytes": 123,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/FINAL_RELEASE_MANIFEST.md",
+      "github_blob_sha": "6e7f7896460ec57e44995ede93f7f521add1e583",
+      "computed_git_blob_sha": "6e7f7896460ec57e44995ede93f7f521add1e583",
+      "bytes": 6323,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/FINAL_SOURCE_INTEGRITY_AUDIT.txt",
+      "github_blob_sha": "fcd79e44b7fc78a4e9b2b8530a6c75af073ff3ea",
+      "computed_git_blob_sha": "fcd79e44b7fc78a4e9b2b8530a6c75af073ff3ea",
+      "bytes": 836,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/FINAL_STATEMENT_AUDIT.md",
+      "github_blob_sha": "043c2b59969024fcd84f3a0ddedea125a4853618",
+      "computed_git_blob_sha": "043c2b59969024fcd84f3a0ddedea125a4853618",
+      "bytes": 5231,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/FINAL_THEOREM_PRINT.txt",
+      "github_blob_sha": "e2788673b82777490f08163fc425c3a004c30f11",
+      "computed_git_blob_sha": "e2788673b82777490f08163fc425c3a004c30f11",
+      "bytes": 619,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/FORMALIZATION_BLUEPRINT.md",
+      "github_blob_sha": "47112318870371f3e35009b4bb70050cb37a273e",
+      "computed_git_blob_sha": "47112318870371f3e35009b4bb70050cb37a273e",
+      "bytes": 18688,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/FORMALIZATION_METRICS.md",
+      "github_blob_sha": "7fc125ef7ce791428808207eb31a880d54e2b218",
+      "computed_git_blob_sha": "7fc125ef7ce791428808207eb31a880d54e2b218",
+      "bytes": 8906,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/MILESTONE_1_REPORT.md",
+      "github_blob_sha": "2fa70d0673a0a52d0f278d5624bae88405f52021",
+      "computed_git_blob_sha": "2fa70d0673a0a52d0f278d5624bae88405f52021",
+      "bytes": 6073,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/MILESTONE_2_AXIOM_AUDIT.md",
+      "github_blob_sha": "df833bd3b7400b79bf16887a8c87d11e7f1ad2c6",
+      "computed_git_blob_sha": "df833bd3b7400b79bf16887a8c87d11e7f1ad2c6",
+      "bytes": 2560,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/MILESTONE_2_BASE_COMMIT.txt",
+      "github_blob_sha": "59f92b8978b4582a0bf4a757f49329474693af0e",
+      "computed_git_blob_sha": "59f92b8978b4582a0bf4a757f49329474693af0e",
+      "bytes": 41,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/MILESTONE_2_DESIGN_DECISIONS.md",
+      "github_blob_sha": "242ab8f43824a7f4a160b1f6f4f5dbd4aadbd20f",
+      "computed_git_blob_sha": "242ab8f43824a7f4a160b1f6f4f5dbd4aadbd20f",
+      "bytes": 5177,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/MILESTONE_2_REPORT.md",
+      "github_blob_sha": "cd907edda4db243f9bbf82a47975b40c415d99be",
+      "computed_git_blob_sha": "cd907edda4db243f9bbf82a47975b40c415d99be",
+      "bytes": 13949,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/MILESTONE_3_ASSEMBLY_DESIGN.md",
+      "github_blob_sha": "2d56fc5f72de7e2389a23dbc8bff7892a03728d0",
+      "computed_git_blob_sha": "2d56fc5f72de7e2389a23dbc8bff7892a03728d0",
+      "bytes": 8332,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/MILESTONE_3_AXIOM_AUDIT.md",
+      "github_blob_sha": "ace6bbeaba8f822a33e608845d78ce61b98e3660",
+      "computed_git_blob_sha": "ace6bbeaba8f822a33e608845d78ce61b98e3660",
+      "bytes": 1928,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/MILESTONE_3_BASE_COMMIT.txt",
+      "github_blob_sha": "3b8718c7c4068ff8900cd652de0c6451e8fb4bfb",
+      "computed_git_blob_sha": "3b8718c7c4068ff8900cd652de0c6451e8fb4bfb",
+      "bytes": 41,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/MILESTONE_3_REPORT.md",
+      "github_blob_sha": "24b14e19cbcf4bb78cbd333e377a94806a0f6c25",
+      "computed_git_blob_sha": "24b14e19cbcf4bb78cbd333e377a94806a0f6c25",
+      "bytes": 11342,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/MILESTONE_4_AXIOM_AUDIT.md",
+      "github_blob_sha": "215e7d5ee336c81883514b5671c27634a1d461f8",
+      "computed_git_blob_sha": "215e7d5ee336c81883514b5671c27634a1d461f8",
+      "bytes": 2942,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/MILESTONE_4_BASE_COMMIT.txt",
+      "github_blob_sha": "12aa9cbfd4cc1952147f8802bc37b621ff2b3a01",
+      "computed_git_blob_sha": "12aa9cbfd4cc1952147f8802bc37b621ff2b3a01",
+      "bytes": 41,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/MILESTONE_4_PREFIX_BALANCE_DESIGN.md",
+      "github_blob_sha": "9b67e9fe6db12d7c10aeed45b60786437b9d1b1f",
+      "computed_git_blob_sha": "9b67e9fe6db12d7c10aeed45b60786437b9d1b1f",
+      "bytes": 3803,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/MILESTONE_4_REPORT.md",
+      "github_blob_sha": "6b973de5a57a97bb126726423345c39898885b99",
+      "computed_git_blob_sha": "6b973de5a57a97bb126726423345c39898885b99",
+      "bytes": 21102,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/MILESTONE_4_SEQUENCE_DESIGN.md",
+      "github_blob_sha": "b8df32d03fdd0cae3759119d857483f7cc16265d",
+      "computed_git_blob_sha": "b8df32d03fdd0cae3759119d857483f7cc16265d",
+      "bytes": 4973,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/MILESTONE_5_BASE_COMMIT.txt",
+      "github_blob_sha": "5ffc4c01a28e9b9f332b7bc571ac1e583b5cfc50",
+      "computed_git_blob_sha": "5ffc4c01a28e9b9f332b7bc571ac1e583b5cfc50",
+      "bytes": 41,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/MILESTONE_5_PROOF_DESIGN.md",
+      "github_blob_sha": "c90fb8748b0c7b36fa4fc93bc94c8f5cc9621ab7",
+      "computed_git_blob_sha": "c90fb8748b0c7b36fa4fc93bc94c8f5cc9621ab7",
+      "bytes": 9529,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/MILESTONE_5_REPORT.md",
+      "github_blob_sha": "5eed5e99cdecfeb5c30b99e67e130274bd5751e7",
+      "computed_git_blob_sha": "5eed5e99cdecfeb5c30b99e67e130274bd5751e7",
+      "bytes": 11256,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/MODEL_FIDELITY_AUDIT.md",
+      "github_blob_sha": "377a70b87d60f6756cf8418b2d36672528058a20",
+      "computed_git_blob_sha": "377a70b87d60f6756cf8418b2d36672528058a20",
+      "bytes": 21992,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/PUBLICATION_RELEASE_BUILD.log",
+      "github_blob_sha": "b191d69869e7d62dad9acfa01315fd98034a53ec",
+      "computed_git_blob_sha": "b191d69869e7d62dad9acfa01315fd98034a53ec",
+      "bytes": 204528,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/PUBLICATION_RELEASE_METRICS.md",
+      "github_blob_sha": "8e0f477e5973b7df865eb307fe121780d888b6fe",
+      "computed_git_blob_sha": "8e0f477e5973b7df865eb307fe121780d888b6fe",
+      "bytes": 10912,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/PUBLIC_REPOSITORY_REPRODUCTION.md",
+      "github_blob_sha": "c76ae5fc891995ab482957137ae22009da53d18a",
+      "computed_git_blob_sha": "c76ae5fc891995ab482957137ae22009da53d18a",
+      "bytes": 3084,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/THEOREM_CLOSURE_BASELINE.sha256",
+      "github_blob_sha": "542d9c0cecf9896224cda22312b9243447c24ff1",
+      "computed_git_blob_sha": "542d9c0cecf9896224cda22312b9243447c24ff1",
+      "bytes": 4237,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/THEOREM_CLOSURE_IDENTITY_REPORT.md",
+      "github_blob_sha": "f5971c569972636d6e6d2117161b88721dcf5ed6",
+      "computed_git_blob_sha": "f5971c569972636d6e6d2117161b88721dcf5ed6",
+      "bytes": 10882,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/final_dependency_closure.txt",
+      "github_blob_sha": "191bd85aa83d7a57e56b67f26ed9cdc80ced1ea6",
+      "computed_git_blob_sha": "191bd85aa83d7a57e56b67f26ed9cdc80ced1ea6",
+      "bytes": 1201,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/track_b_reference/COMPLETE_HELIX_TRANSITIONS.md",
+      "github_blob_sha": "64c803c59e3ff4b2b877972e256fa28f18871d55",
+      "computed_git_blob_sha": "64c803c59e3ff4b2b877972e256fa28f18871d55",
+      "bytes": 6733,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/track_b_reference/COMPLETE_LOOP_ALLOCATIONS.md",
+      "github_blob_sha": "7ef3daed4c13e1fccca2ec87c85282359a461750",
+      "computed_git_blob_sha": "7ef3daed4c13e1fccca2ec87c85282359a461750",
+      "bytes": 7658,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/track_b_reference/MODEL_LOCK.md",
+      "github_blob_sha": "610c57b5e2257e4041853252019417b124fa0eea",
+      "computed_git_blob_sha": "610c57b5e2257e4041853252019417b124fa0eea",
+      "bytes": 5400,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/track_b_reference/SHA256SUMS.txt",
+      "github_blob_sha": "b1f916bd82ad3436ae18a35c3b24180d883ec0d2",
+      "computed_git_blob_sha": "b1f916bd82ad3436ae18a35c3b24180d883ec0d2",
+      "bytes": 540,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/track_b_reference/STATE_DEFINITION.md",
+      "github_blob_sha": "ca1b390c3f878df1b4f1327fa1a14d61fb494e3a",
+      "computed_git_blob_sha": "ca1b390c3f878df1b4f1327fa1a14d61fb494e3a",
+      "bytes": 8830,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/track_b_reference/TRACK_B_FINAL_REPORT.md",
+      "github_blob_sha": "60e3c985bcf8fbbc394d861e2651c746fb0ddf2b",
+      "computed_git_blob_sha": "60e3c985bcf8fbbc394d861e2651c746fb0ddf2b",
+      "bytes": 11461,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "docs/track_b_reference/TWO_SHORT_HELIX_THEOREM.md",
+      "github_blob_sha": "a9b43014f3649235bed2999b7bbf91aaa333bc29",
+      "computed_git_blob_sha": "a9b43014f3649235bed2999b7bbf91aaa333bc29",
+      "bytes": 9419,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "lake-manifest.json",
+      "github_blob_sha": "6782ab9841be80a03096f6269e51390c0384f15f",
+      "computed_git_blob_sha": "6782ab9841be80a03096f6269e51390c0384f15f",
+      "bytes": 3166,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "lakefile.toml",
+      "github_blob_sha": "e502564d64ad381682edf2af740dbf012f81c454",
+      "computed_git_blob_sha": "e502564d64ad381682edf2af740dbf012f81c454",
+      "bytes": 499,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "lean-toolchain",
+      "github_blob_sha": "75def60936d3c4cf2f7edea699117d6cf7299a04",
+      "computed_git_blob_sha": "75def60936d3c4cf2f7edea699117d6cf7299a04",
+      "bytes": 29,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "paper/ARXIV_METADATA.md",
+      "github_blob_sha": "5d8c2eea8e08010b016afba72920e3fac1f0ea51",
+      "computed_git_blob_sha": "5d8c2eea8e08010b016afba72920e3fac1f0ea51",
+      "bytes": 2739,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "paper/DOT_BRACKET_LITERAL_AUDIT.txt",
+      "github_blob_sha": "2ed736726e40ad890f41f4e04960d5c0471f5e6d",
+      "computed_git_blob_sha": "2ed736726e40ad890f41f4e04960d5c0471f5e6d",
+      "bytes": 619,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "paper/Designability_of_RNA_Targets_with_Up_to_Two_Length_2_Helices.pdf",
+      "github_blob_sha": "356699911543352ebbf7aca8c487c287a3386089",
+      "computed_git_blob_sha": "356699911543352ebbf7aca8c487c287a3386089",
+      "bytes": 300173,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "paper/Designability_of_RNA_Targets_with_Up_to_Two_Length_2_Helices.tex",
+      "github_blob_sha": "2d6ab73682d18a9b2b9155ab1aeb55dec7c0b203",
+      "computed_git_blob_sha": "2d6ab73682d18a9b2b9155ab1aeb55dec7c0b203",
+      "bytes": 136930,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "paper/EXAMPLE_VERIFICATION.txt",
+      "github_blob_sha": "79ca771a64aa14e2ea1282ece16430c03ad0b349",
+      "computed_git_blob_sha": "79ca771a64aa14e2ea1282ece16430c03ad0b349",
+      "bytes": 716,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "paper/FINAL_CLAUDE_REVIEW.md",
+      "github_blob_sha": "3ef76a01a5c5e9a55eaf5240e8ec081dae1c4e06",
+      "computed_git_blob_sha": "3ef76a01a5c5e9a55eaf5240e8ec081dae1c4e06",
+      "bytes": 9270,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "paper/FINAL_REVISION_CHANGELOG.md",
+      "github_blob_sha": "d8497b529adaf0b10efb866094416e81f0b41ab0",
+      "computed_git_blob_sha": "d8497b529adaf0b10efb866094416e81f0b41ab0",
+      "bytes": 20625,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "paper/NOVELTY_ATTRIBUTION_AUDIT.md",
+      "github_blob_sha": "42701a6f6a35e4a5fbc323b8189b169382d364a2",
+      "computed_git_blob_sha": "42701a6f6a35e4a5fbc323b8189b169382d364a2",
+      "bytes": 5198,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "paper/README.md",
+      "github_blob_sha": "9f329fd84dc0b1d9f9b26823c726bc8e16a0543a",
+      "computed_git_blob_sha": "9f329fd84dc0b1d9f9b26823c726bc8e16a0543a",
+      "bytes": 4976,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "paper/RESPONSE_TO_FINAL_CLAUDE_REVIEW.md",
+      "github_blob_sha": "1e106a94f7ee8d50c73fd88c655c9dac207bfada",
+      "computed_git_blob_sha": "1e106a94f7ee8d50c73fd88c655c9dac207bfada",
+      "bytes": 12787,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "paper/SHA256SUMS.txt",
+      "github_blob_sha": "f99b7e3a941317ff24cdb85fcdcb12a2f0d0e66b",
+      "computed_git_blob_sha": "f99b7e3a941317ff24cdb85fcdcb12a2f0d0e66b",
+      "bytes": 3865,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "paper/TERMINOLOGY_NOTES.md",
+      "github_blob_sha": "7781248a4bf0c5ec62e5ee27ac63b6f0b4a53387",
+      "computed_git_blob_sha": "7781248a4bf0c5ec62e5ee27ac63b6f0b4a53387",
+      "bytes": 2208,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "paper/check_dot_bracket_literals.py",
+      "github_blob_sha": "027baf14f858c7669f7c8eeb3adf316f34c0444c",
+      "computed_git_blob_sha": "027baf14f858c7669f7c8eeb3adf316f34c0444c",
+      "bytes": 1955,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "paper/docs/CITATION_AUDIT.md",
+      "github_blob_sha": "465dd76f3c9974fab57aa346aa68a16e4347e4b5",
+      "computed_git_blob_sha": "465dd76f3c9974fab57aa346aa68a16e4347e4b5",
+      "bytes": 2521,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "paper/docs/FINAL_EXAMPLE_VERIFICATION.md",
+      "github_blob_sha": "6fe5bbf0dc11cb78f4b7293fab03e741dca0bf76",
+      "computed_git_blob_sha": "6fe5bbf0dc11cb78f4b7293fab03e741dca0bf76",
+      "bytes": 3508,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "paper/docs/FINAL_MANUSCRIPT_SOURCE_VALIDATION.txt",
+      "github_blob_sha": "3f40bcae776456017fc95d3c81733bc48ecd8d80",
+      "computed_git_blob_sha": "3f40bcae776456017fc95d3c81733bc48ecd8d80",
+      "bytes": 1730,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "paper/docs/FINAL_PDF_CONTENT_STABILITY.txt",
+      "github_blob_sha": "6902c413096accbaaeb376392fa0d7abba94895a",
+      "computed_git_blob_sha": "6902c413096accbaaeb376392fa0d7abba94895a",
+      "bytes": 653,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "paper/docs/INPUT_PROVENANCE.md",
+      "github_blob_sha": "3b56aab9a4a4b3cbb4247230c855438f3099bbb0",
+      "computed_git_blob_sha": "3b56aab9a4a4b3cbb4247230c855438f3099bbb0",
+      "bytes": 2570,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "paper/docs/PDF_VISUAL_INSPECTION.md",
+      "github_blob_sha": "2f9c9b18c53cf4f8ac3d368121d55973af78f239",
+      "computed_git_blob_sha": "2f9c9b18c53cf4f8ac3d368121d55973af78f239",
+      "bytes": 2663,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "paper/fonts/LICENSE.txt",
+      "github_blob_sha": "e6d9705346105e625cbe82c0cb0189f568a79264",
+      "computed_git_blob_sha": "e6d9705346105e625cbe82c0cb0189f568a79264",
+      "bytes": 5181,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "paper/fonts/README.md",
+      "github_blob_sha": "38cbcc41f3dd6a30d505d77accec7bb7b2e0cc65",
+      "computed_git_blob_sha": "38cbcc41f3dd6a30d505d77accec7bb7b2e0cc65",
+      "bytes": 1122,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "paper/fonts/STIXGeneral.otf",
+      "github_blob_sha": "ef6bc2798c8061d1f4cbe1d8e748bfff0c98b538",
+      "computed_git_blob_sha": "ef6bc2798c8061d1f4cbe1d8e748bfff0c98b538",
+      "bytes": 369156,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "paper/fonts/STIXGeneralBol.otf",
+      "github_blob_sha": "421db4bfa7d85664947251525a6f75604d5adcb3",
+      "computed_git_blob_sha": "421db4bfa7d85664947251525a6f75604d5adcb3",
+      "bytes": 186612,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "paper/fonts/STIXGeneralBolIta.otf",
+      "github_blob_sha": "35cb7901626ef2d7e483783278698d191455c30c",
+      "computed_git_blob_sha": "35cb7901626ef2d7e483783278698d191455c30c",
+      "bytes": 143764,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "paper/fonts/STIXGeneralItalic.otf",
+      "github_blob_sha": "e67b25369a0dcb0106491e082e2b09acd5fc6efb",
+      "computed_git_blob_sha": "e67b25369a0dcb0106491e082e2b09acd5fc6efb",
+      "bytes": 141844,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "paper/generated/publication_example_literals.tex",
+      "github_blob_sha": "e59afd9a5f855c80372eb997dbc75e7126acc09c",
+      "computed_git_blob_sha": "e59afd9a5f855c80372eb997dbc75e7126acc09c",
+      "bytes": 230,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "paper/paper_listings/01_core_model.lean",
+      "github_blob_sha": "dc679f837608eb8c6a7d189e06edf26bb32af900",
+      "computed_git_blob_sha": "dc679f837608eb8c6a7d189e06edf26bb32af900",
+      "bytes": 1391,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "paper/paper_listings/02_helix_target_class.lean",
+      "github_blob_sha": "e944fe95d02dda1bf10a96d0118fe2b5d94bc2ee",
+      "computed_git_blob_sha": "e944fe95d02dda1bf10a96d0118fe2b5d94bc2ee",
+      "bytes": 3009,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "paper/paper_listings/03_public_theorem.lean",
+      "github_blob_sha": "5df0c469268a7297f81492b421e5a85c3eb2675c",
+      "computed_git_blob_sha": "5df0c469268a7297f81492b421e5a85c3eb2675c",
+      "bytes": 467,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "paper/paper_listings/LEAN_LISTING_CHECKS.md",
+      "github_blob_sha": "adface91a8454549d5b7571a9032319f563bab56",
+      "computed_git_blob_sha": "adface91a8454549d5b7571a9032319f563bab56",
+      "bytes": 3397,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "paper/paper_listings/PaperLeanListingAudit.lean",
+      "github_blob_sha": "ad6a6c12655edff007b37eb6a034a68367b2e551",
+      "computed_git_blob_sha": "ad6a6c12655edff007b37eb6a034a68367b2e551",
+      "bytes": 1182,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "paper/paper_listings/SOURCE_MAP.tsv",
+      "github_blob_sha": "3abd1de56e1b7f3b3676c8de87dec61c5119d727",
+      "computed_git_blob_sha": "3abd1de56e1b7f3b3676c8de87dec61c5119d727",
+      "bytes": 9351,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "paper/scripts/ExportPublicationExampleLiterals.lean",
+      "github_blob_sha": "2eeb78f12b0ca35450959bc3930310ab42ea87c5",
+      "computed_git_blob_sha": "2eeb78f12b0ca35450959bc3930310ab42ea87c5",
+      "bytes": 649,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "paper/scripts/extract_paper_lean_listings.py",
+      "github_blob_sha": "265cc8b27b8468be82e157e72ceaac8096b2bec4",
+      "computed_git_blob_sha": "265cc8b27b8468be82e157e72ceaac8096b2bec4",
+      "bytes": 10405,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "paper/scripts/validate_manuscript_sources.sh",
+      "github_blob_sha": "4ff332e7ffc3952f1321993656ebd4f636ee6d3f",
+      "computed_git_blob_sha": "4ff332e7ffc3952f1321993656ebd4f636ee6d3f",
+      "bytes": 7425,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "paper/supplement/AT_MOST_TWO_AXIOM_AUDIT.md",
+      "github_blob_sha": "aedc488b0855839ceb29322a7e78e3961ef1d050",
+      "computed_git_blob_sha": "aedc488b0855839ceb29322a7e78e3961ef1d050",
+      "bytes": 7527,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "paper/supplement/AT_MOST_TWO_FINAL_STATEMENT_AUDIT.md",
+      "github_blob_sha": "5edac8be08afe0251cc8300779ac8f789d918470",
+      "computed_git_blob_sha": "5edac8be08afe0251cc8300779ac8f789d918470",
+      "bytes": 4323,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "paper/supplement/CANONICAL_AT_MOST_TWO_PROOF.md",
+      "github_blob_sha": "bb0ddf3730142f134c8045f802ae6e0a201ef9ee",
+      "computed_git_blob_sha": "bb0ddf3730142f134c8045f802ae6e0a201ef9ee",
+      "bytes": 10226,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "paper/supplement/CLAUDE_FIDELITY_AUDIT_REPORT.md",
+      "github_blob_sha": "3cda4c35b3af15cbd5b78e1f1ae7d2e4afebf8b6",
+      "computed_git_blob_sha": "3cda4c35b3af15cbd5b78e1f1ae7d2e4afebf8b6",
+      "bytes": 29681,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "paper/verify_examples.py",
+      "github_blob_sha": "69f928a9d06b052e989717bfa28b165133cd582e",
+      "computed_git_blob_sha": "69f928a9d06b052e989717bfa28b165133cd582e",
+      "bytes": 11865,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "reproducibility/Dockerfile",
+      "github_blob_sha": "96906241b5db27ee666e53149b573ea599e48c76",
+      "computed_git_blob_sha": "96906241b5db27ee666e53149b573ea599e48c76",
+      "bytes": 1615,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "reproducibility/README.md",
+      "github_blob_sha": "8a6f78adb1c48112aa9a4ef4f9625165ab634706",
+      "computed_git_blob_sha": "8a6f78adb1c48112aa9a4ef4f9625165ab634706",
+      "bytes": 1411,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "scripts/audit_handwritten_lean_tokens.py",
+      "github_blob_sha": "a6213914ba60498c53ec41922445c2d0cf728acd",
+      "computed_git_blob_sha": "a6213914ba60498c53ec41922445c2d0cf728acd",
+      "bytes": 3829,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "scripts/audit_source_integrity.py",
+      "github_blob_sha": "a748624ff1663e8ef825916f237fd2293470ce82",
+      "computed_git_blob_sha": "a748624ff1663e8ef825916f237fd2293470ce82",
+      "bytes": 5178,
+      "size_matches": true,
+      "blob_matches": true
+    },
+    {
+      "path": "scripts/measure_formalization.py",
+      "github_blob_sha": "58b0056e4285878629cd5b6ac70f8259dc4b563d",
+      "computed_git_blob_sha": "58b0056e4285878629cd5b6ac70f8259dc4b563d",
+      "bytes": 14805,
+      "size_matches": true,
+      "blob_matches": true
+    }
+  ],
+  "additional_paths_count": 78,
+  "additional_paths": [
+    "RNA/AtMostThree/ColorTransfer.lean",
+    "RNA/AtMostThree/Concrete.lean",
+    "RNA/AtMostThree/Concrete137.lean",
+    "RNA/AtMostThree/Concrete15.lean",
+    "RNA/AtMostThree/Concrete162.lean",
+    "RNA/AtMostThree/ConcreteOrder.lean",
+    "RNA/AtMostThree/ConcreteRows.lean",
+    "RNA/AtMostThree/ConcreteTree137.lean",
+    "RNA/AtMostThree/ConcreteTree15.lean",
+    "RNA/AtMostThree/ConcreteTree162.lean",
+    "RNA/AtMostThree/Designability.lean",
+    "RNA/AtMostThree/Finite.lean",
+    "RNA/AtMostThree/FiniteCheck.lean",
+    "RNA/AtMostThree/FiniteData.lean",
+    "RNA/AtMostThree/FiniteLookup.lean",
+    "RNA/AtMostThree/FiniteRoot00.lean",
+    "RNA/AtMostThree/FiniteRoot01.lean",
+    "RNA/AtMostThree/FiniteRoot02.lean",
+    "RNA/AtMostThree/FiniteRoot03.lean",
+    "RNA/AtMostThree/FiniteRoot04.lean",
+    "RNA/AtMostThree/FiniteRoot05.lean",
+    "RNA/AtMostThree/FiniteRoot06.lean",
+    "RNA/AtMostThree/FiniteRoot07.lean",
+    "RNA/AtMostThree/FiniteRoot08.lean",
+    "RNA/AtMostThree/FiniteRoot09.lean",
+    "RNA/AtMostThree/FiniteStack00.lean",
+    "RNA/AtMostThree/FiniteStack01.lean",
+    "RNA/AtMostThree/FiniteStack02.lean",
+    "RNA/AtMostThree/FiniteTerm00.lean",
+    "RNA/AtMostThree/FiniteTerm01.lean",
+    "RNA/AtMostThree/FiniteTerm02.lean",
+    "RNA/AtMostThree/FiniteTerm03.lean",
+    "RNA/AtMostThree/FiniteTerm04.lean",
+    "RNA/AtMostThree/FiniteTerm05.lean",
+    "RNA/AtMostThree/FiniteTerm06.lean",
+    "RNA/AtMostThree/FiniteTerm07.lean",
+    "RNA/AtMostThree/FiniteTerm08.lean",
+    "RNA/AtMostThree/FiniteTerm09.lean",
+    "RNA/AtMostThree/FiniteTerm10.lean",
+    "RNA/AtMostThree/FiniteTerm11.lean",
+    "RNA/AtMostThree/FiniteTerm12.lean",
+    "RNA/AtMostThree/FiniteTerm13.lean",
+    "RNA/AtMostThree/FiniteTerm14.lean",
+    "RNA/AtMostThree/FiniteTerm15.lean",
+    "RNA/AtMostThree/FiniteTerm16.lean",
+    "RNA/AtMostThree/FiniteVectors.lean",
+    "RNA/AtMostThree/Grammar.lean",
+    "RNA/AtMostThree/GrammarCoverage.lean",
+    "RNA/AtMostThree/GrammarInduction.lean",
+    "RNA/AtMostThree/Minimum.lean",
+    "RNA/AtMostThree/NegativeBridge.lean",
+    "RNA/AtMostThree/NegativeCases.lean",
+    "RNA/AtMostThree/NegativeDP.lean",
+    "RNA/AtMostThree/NegativeDPSemantics.lean",
+    "RNA/AtMostThree/NegativeMod1.lean",
+    "RNA/AtMostThree/NegativeMod2.lean",
+    "RNA/AtMostThree/NegativeMod3.lean",
+    "RNA/AtMostThree/NegativeMod4.lean",
+    "RNA/AtMostThree/NegativeMod5.lean",
+    "RNA/AtMostThree/NegativeMod6.lean",
+    "RNA/AtMostThree/NegativeMod7.lean",
+    "RNA/AtMostThree/NegativeTrees.lean",
+    "RNA/AtMostThree/Ports.lean",
+    "RNA/AtMostThree/Structure.lean",
+    "RNA/AtMostThree/StructurePorts.lean",
+    "RNA/AtMostThree/TargetClass.lean",
+    "input/RNA_DESIGN_3_RECONCILED_20261130.zip",
+    "input/counterexamples_minimal_modulus_8.json",
+    "input/m8_22_palette_certificate.json",
+    "input/m8_22_palette_transition_certificate.json",
+    "tools/audit_declarations.py",
+    "tools/check_statements.lean",
+    "tools/generate_concrete_targets.py",
+    "tools/generate_finite_data.py",
+    "tools/generate_finite_rows.py",
+    "tools/generate_negative_cases.py",
+    "tools/generate_negative_trees.py",
+    "tools/verify_generation.py"
+  ]
+}

@@ -1,0 +1,402 @@
+{
+  "upstream_commit": "bf7541f36d03d935f44745d4fc0a2ffc5f5e20be",
+  "python": "3.12.14",
+  "outer_archive": {
+    "name": "RNA_DESIGN_3_RECONCILED_20261130.zip",
+    "sha256": "ce0445cbe1d2192cd0f4300d0fd035e47c7d0b15b617226f625fca153d10cbe4"
+  },
+  "embedded_archive": {
+    "entry": "RNA_DESIGN_3_RECONCILED_20261130/source_bundles/RNA_DESIGN_3_MOD8_20261130.zip",
+    "sha256": "909756eb5bbffa85b4457bb6b929e2116a9af294737b4123c931c9c2b9d05729"
+  },
+  "inputs": {
+    "input/m8_22_palette_certificate.json": {
+      "archive": "embedded_archive",
+      "archive_entry": "RNA_DESIGN_3_MOD8_20261130/constructive/m8_22_palette_certificate.json",
+      "sha256": "3c0972173a19a99969de4fcd9afcb29f307298cc36a98eff95dae97de0dc172a"
+    },
+    "input/m8_22_palette_transition_certificate.json": {
+      "archive": "embedded_archive",
+      "archive_entry": "RNA_DESIGN_3_MOD8_20261130/constructive/m8_22_palette_transition_certificate.json",
+      "sha256": "7702df75b55c42c242d74d6c8b8e032a30f32f28ece417d97ca46b23c0af3731"
+    },
+    "input/counterexamples_minimal_modulus_8.json": {
+      "archive": "outer_archive",
+      "archive_entry": "RNA_DESIGN_3_RECONCILED_20261130/mod7/counterexamples_minimal_modulus_8.json",
+      "sha256": "e172066fbbe2b928f03cd35f4eac961e64071c60563874e2f20377f089ac07ba"
+    }
+  },
+  "generators": {
+    "tools/generate_finite_data.py": "4dff5243a55c8f1349d991e8736bb397ed28fee1bb755db2bf625c49900e457c",
+    "tools/generate_finite_rows.py": "54d0b48e134ac03495c69a53812fbba453894344c755dd4a6f8726588bbf822e",
+    "tools/generate_negative_trees.py": "ca1229a355bf144dca89c4098a1f4a5436948ed01d12f65f917a85f737f27f5e",
+    "tools/generate_negative_cases.py": "d4bfe7d50838ec92fd709627736cf57cb7414f47d55f6c47a3c8d22a51107a73",
+    "tools/generate_concrete_targets.py": "0dc26a69301175a139338af992e3a7c4fd7dd867ecca9d76d3362f8fe2825c5b"
+  },
+  "generator_inputs": {
+    "tools/generate_finite_data.py": [
+      "input/m8_22_palette_certificate.json"
+    ],
+    "tools/generate_finite_rows.py": [
+      "input/m8_22_palette_certificate.json",
+      "input/m8_22_palette_transition_certificate.json"
+    ],
+    "tools/generate_negative_trees.py": [
+      "input/counterexamples_minimal_modulus_8.json"
+    ],
+    "tools/generate_negative_cases.py": [
+      "input/counterexamples_minimal_modulus_8.json"
+    ],
+    "tools/generate_concrete_targets.py": [
+      "input/counterexamples_minimal_modulus_8.json"
+    ]
+  },
+  "verification_script": {
+    "path": "tools/verify_generation.py",
+    "sha256": "2989b203796f7c6cd2b079fc75631778c4eff661968dd11ad35add90e84b7d32"
+  },
+  "commands": [
+    {
+      "argv": [
+        "python",
+        "-B",
+        "tools/generate_finite_data.py"
+      ],
+      "cwd": "fresh project root",
+      "exit_code": 0,
+      "stdout": "59277922597fab9b0743fbcf1d40d3be79987b33ad41b32ca95ee8d5859dfa08 FiniteData.lean"
+    },
+    {
+      "argv": [
+        "python",
+        "-B",
+        "tools/generate_finite_rows.py"
+      ],
+      "cwd": "fresh project root",
+      "exit_code": 0,
+      "stdout": "233 intermediate signatures, 233 stack edges, 265 termini, 2261 helix rows, 699 roots"
+    },
+    {
+      "argv": [
+        "python",
+        "-B",
+        "tools/generate_negative_trees.py"
+      ],
+      "cwd": "fresh project root",
+      "exit_code": 0,
+      "stdout": "33 distinct ordered pair subtrees; 7098af3024c131482011edf1a7e6bb9186f302ebb0e752b25648dfd1a9ce7274"
+    },
+    {
+      "argv": [
+        "python",
+        "-B",
+        "tools/generate_negative_cases.py"
+      ],
+      "cwd": "fresh project root",
+      "exit_code": 0,
+      "stdout": "m=1: 2 distinct subtrees, 2 palettes, empty root\nm=2: 15 distinct subtrees, 4 palettes, empty root\nm=3: 15 distinct subtrees, 8 palettes, empty root\nm=4: 15 distinct subtrees, 16 palettes, empty root\nm=5: 15 distinct subtrees, 32 palettes, empty root\nm=6: 15 distinct subtrees, 64 palettes, empty root\nm=7: 24 distinct subtrees, 128 palettes, empty root"
+    },
+    {
+      "argv": [
+        "python",
+        "-B",
+        "tools/generate_concrete_targets.py"
+      ],
+      "cwd": "fresh project root",
+      "exit_code": 0,
+      "stdout": ""
+    }
+  ],
+  "generated_sources": {
+    "RNA/AtMostThree/Concrete137.lean": {
+      "generator": "tools/generate_concrete_targets.py",
+      "bytes": 10040,
+      "sha256": "11b50e8bc1f0e2ae5d06d42c3473fb7041153969404180cafe9b15c7197668e0",
+      "clean_regeneration_equal_bytes": true
+    },
+    "RNA/AtMostThree/Concrete15.lean": {
+      "generator": "tools/generate_concrete_targets.py",
+      "bytes": 1591,
+      "sha256": "599a0ee0b20d34be5f66eea75863a6aaef0fc7df138350bb5701d1e695a87a0d",
+      "clean_regeneration_equal_bytes": true
+    },
+    "RNA/AtMostThree/Concrete162.lean": {
+      "generator": "tools/generate_concrete_targets.py",
+      "bytes": 11802,
+      "sha256": "f48882bba274d104420aa981216281af38d0207b1b223b592c45d1314451ee35",
+      "clean_regeneration_equal_bytes": true
+    },
+    "RNA/AtMostThree/ConcreteTree137.lean": {
+      "generator": "tools/generate_concrete_targets.py",
+      "bytes": 38043,
+      "sha256": "eef881f1f1677d6116774526ec8f61cd20e8fa7271e7f39e36c8dfb0302f6d8f",
+      "clean_regeneration_equal_bytes": true
+    },
+    "RNA/AtMostThree/ConcreteTree15.lean": {
+      "generator": "tools/generate_concrete_targets.py",
+      "bytes": 5417,
+      "sha256": "c46082db3e5f88ed19e1e29d796e7941ef882c89b895e8764aa5acc2be2614c9",
+      "clean_regeneration_equal_bytes": true
+    },
+    "RNA/AtMostThree/ConcreteTree162.lean": {
+      "generator": "tools/generate_concrete_targets.py",
+      "bytes": 45237,
+      "sha256": "5a5bf39684032940e08cd1c28ceca4250f145aa05d199212656f257940d83c76",
+      "clean_regeneration_equal_bytes": true
+    },
+    "RNA/AtMostThree/FiniteData.lean": {
+      "generator": "tools/generate_finite_data.py",
+      "bytes": 3911,
+      "sha256": "59277922597fab9b0743fbcf1d40d3be79987b33ad41b32ca95ee8d5859dfa08",
+      "clean_regeneration_equal_bytes": true
+    },
+    "RNA/AtMostThree/FiniteLookup.lean": {
+      "generator": "tools/generate_finite_rows.py",
+      "bytes": 202213,
+      "sha256": "46abfa40f2930a29025b9f45893f929f88f3a7bd0d5cf40b2bb02737d8798dc8",
+      "clean_regeneration_equal_bytes": true
+    },
+    "RNA/AtMostThree/FiniteRoot00.lean": {
+      "generator": "tools/generate_finite_rows.py",
+      "bytes": 7949,
+      "sha256": "b70500b105f1c77c19a9f3e852a198c22c8a8bb54e79cac9863dd054997199ae",
+      "clean_regeneration_equal_bytes": true
+    },
+    "RNA/AtMostThree/FiniteRoot01.lean": {
+      "generator": "tools/generate_finite_rows.py",
+      "bytes": 8216,
+      "sha256": "27ff57b44d8c7f277d35d6c152bfc8e761887960cc6c0b27ca34a93768805676",
+      "clean_regeneration_equal_bytes": true
+    },
+    "RNA/AtMostThree/FiniteRoot02.lean": {
+      "generator": "tools/generate_finite_rows.py",
+      "bytes": 8605,
+      "sha256": "1e9669a312a2c3394f126db69c45ba437c3e190486f099720e599f9ee3714e9b",
+      "clean_regeneration_equal_bytes": true
+    },
+    "RNA/AtMostThree/FiniteRoot03.lean": {
+      "generator": "tools/generate_finite_rows.py",
+      "bytes": 8718,
+      "sha256": "188c3d5705bdfc4ee7d85aa1c30efe880aa0b8750eb045bfc9db2a60631a3d01",
+      "clean_regeneration_equal_bytes": true
+    },
+    "RNA/AtMostThree/FiniteRoot04.lean": {
+      "generator": "tools/generate_finite_rows.py",
+      "bytes": 8877,
+      "sha256": "79aae0ea73c5ba58626c0c348ecc29bfe3c519bb78d59181d5dc7e3c7f7c2767",
+      "clean_regeneration_equal_bytes": true
+    },
+    "RNA/AtMostThree/FiniteRoot05.lean": {
+      "generator": "tools/generate_finite_rows.py",
+      "bytes": 9175,
+      "sha256": "42c7f82d70d851276aa861c8120e8fb6b408720a4897ac95a1ebd853c4aedfd1",
+      "clean_regeneration_equal_bytes": true
+    },
+    "RNA/AtMostThree/FiniteRoot06.lean": {
+      "generator": "tools/generate_finite_rows.py",
+      "bytes": 9164,
+      "sha256": "ed73d863729265a9e7692762e09d31f93611e6bde1c51d00a5d52546895982b4",
+      "clean_regeneration_equal_bytes": true
+    },
+    "RNA/AtMostThree/FiniteRoot07.lean": {
+      "generator": "tools/generate_finite_rows.py",
+      "bytes": 9166,
+      "sha256": "b9f92ba075213b4e612180344501f1878e037384bb95169e465612b5747b745d",
+      "clean_regeneration_equal_bytes": true
+    },
+    "RNA/AtMostThree/FiniteRoot08.lean": {
+      "generator": "tools/generate_finite_rows.py",
+      "bytes": 9159,
+      "sha256": "d1503d3260260db4df09d55202974fddd397e3e926b919ce936b810b51f49707",
+      "clean_regeneration_equal_bytes": true
+    },
+    "RNA/AtMostThree/FiniteRoot09.lean": {
+      "generator": "tools/generate_finite_rows.py",
+      "bytes": 3071,
+      "sha256": "bc70236a68f4af45e471eb5b174329ff70f0b181c08f6439ee7dc4bd6c74da5d",
+      "clean_regeneration_equal_bytes": true
+    },
+    "RNA/AtMostThree/FiniteStack00.lean": {
+      "generator": "tools/generate_finite_rows.py",
+      "bytes": 10209,
+      "sha256": "d4e908987bc075796c95dbbf11fb50917028512495a3cbfc9dae6cb4f079b4a9",
+      "clean_regeneration_equal_bytes": true
+    },
+    "RNA/AtMostThree/FiniteStack01.lean": {
+      "generator": "tools/generate_finite_rows.py",
+      "bytes": 10536,
+      "sha256": "3a49279a56e1f5f82c721abb91ae40b8ae630a0ecd7e9237bcb53c83f79389cd",
+      "clean_regeneration_equal_bytes": true
+    },
+    "RNA/AtMostThree/FiniteStack02.lean": {
+      "generator": "tools/generate_finite_rows.py",
+      "bytes": 6303,
+      "sha256": "0b973ef2af9f416bc6c9090247fb18acf7a1c0a1e09f5fa03f53bbb2fd214414",
+      "clean_regeneration_equal_bytes": true
+    },
+    "RNA/AtMostThree/FiniteTerm00.lean": {
+      "generator": "tools/generate_finite_rows.py",
+      "bytes": 34615,
+      "sha256": "beb32d62981f91ca97c4984ac563acd76026b204fb6ed1a1e7f0c56fab42de4d",
+      "clean_regeneration_equal_bytes": true
+    },
+    "RNA/AtMostThree/FiniteTerm01.lean": {
+      "generator": "tools/generate_finite_rows.py",
+      "bytes": 36028,
+      "sha256": "5f5f1271aef7b00314adc36876ff5092fe42e8bd8a7e909d86e481e1ab0e1dbd",
+      "clean_regeneration_equal_bytes": true
+    },
+    "RNA/AtMostThree/FiniteTerm02.lean": {
+      "generator": "tools/generate_finite_rows.py",
+      "bytes": 36173,
+      "sha256": "da12f93f27c2a223e633ad7fdfa93a72815e44e941bab2d6bea9bc853921233d",
+      "clean_regeneration_equal_bytes": true
+    },
+    "RNA/AtMostThree/FiniteTerm03.lean": {
+      "generator": "tools/generate_finite_rows.py",
+      "bytes": 36128,
+      "sha256": "1078a8af8580f79221e03cb9071934010de9306877b65dd62c1aed5104e9af90",
+      "clean_regeneration_equal_bytes": true
+    },
+    "RNA/AtMostThree/FiniteTerm04.lean": {
+      "generator": "tools/generate_finite_rows.py",
+      "bytes": 35570,
+      "sha256": "8936eb6af7bca4dc611a4139ad89f06f3dd60898a3c2c7b62e9629d76d904556",
+      "clean_regeneration_equal_bytes": true
+    },
+    "RNA/AtMostThree/FiniteTerm05.lean": {
+      "generator": "tools/generate_finite_rows.py",
+      "bytes": 36888,
+      "sha256": "78f9e4d636b258b1eb2d04ee0b9bd91ae2b241029ddeafa910cbcf0b695fa64f",
+      "clean_regeneration_equal_bytes": true
+    },
+    "RNA/AtMostThree/FiniteTerm06.lean": {
+      "generator": "tools/generate_finite_rows.py",
+      "bytes": 37494,
+      "sha256": "f33ee35ad8dd397d2ae656fe02fc3569e0f5004d1da86ca8b4c9ccd5a0717528",
+      "clean_regeneration_equal_bytes": true
+    },
+    "RNA/AtMostThree/FiniteTerm07.lean": {
+      "generator": "tools/generate_finite_rows.py",
+      "bytes": 37619,
+      "sha256": "3cd6a0925deda0f5011b726402178c1b9e12317c4c922d57a82fb1ec34c2c33d",
+      "clean_regeneration_equal_bytes": true
+    },
+    "RNA/AtMostThree/FiniteTerm08.lean": {
+      "generator": "tools/generate_finite_rows.py",
+      "bytes": 37387,
+      "sha256": "6d64964b337dcfd7c04502ca34b25ea3c208c3e9228ed3b99d71d5cafc188449",
+      "clean_regeneration_equal_bytes": true
+    },
+    "RNA/AtMostThree/FiniteTerm09.lean": {
+      "generator": "tools/generate_finite_rows.py",
+      "bytes": 37352,
+      "sha256": "acbb0bd1b1f18307d21d1efab8af35639147bb8c141ae559a0c4340bdce822c6",
+      "clean_regeneration_equal_bytes": true
+    },
+    "RNA/AtMostThree/FiniteTerm10.lean": {
+      "generator": "tools/generate_finite_rows.py",
+      "bytes": 37832,
+      "sha256": "b92b22b072b66c7719550d9c9e1e29793c702514fe1e42ddc52957aaa273d3bc",
+      "clean_regeneration_equal_bytes": true
+    },
+    "RNA/AtMostThree/FiniteTerm11.lean": {
+      "generator": "tools/generate_finite_rows.py",
+      "bytes": 37302,
+      "sha256": "125e0f4acd5f71c1d53c8711d7d7750d265dfc52ba9d3ebfdb58650df91c8694",
+      "clean_regeneration_equal_bytes": true
+    },
+    "RNA/AtMostThree/FiniteTerm12.lean": {
+      "generator": "tools/generate_finite_rows.py",
+      "bytes": 37090,
+      "sha256": "bea4e6a5cabd631fdf0b28d1f043436ba10e709ce596fbef988e46a0e9d1fdbb",
+      "clean_regeneration_equal_bytes": true
+    },
+    "RNA/AtMostThree/FiniteTerm13.lean": {
+      "generator": "tools/generate_finite_rows.py",
+      "bytes": 37820,
+      "sha256": "26d857757a27eded30eb69fd677c8f6f77c7f77a5f906cb1408adb86972150f9",
+      "clean_regeneration_equal_bytes": true
+    },
+    "RNA/AtMostThree/FiniteTerm14.lean": {
+      "generator": "tools/generate_finite_rows.py",
+      "bytes": 37159,
+      "sha256": "3eddadb52eac5bbf8163223612018f11187e37d0850283f9221b64e72f07aeda",
+      "clean_regeneration_equal_bytes": true
+    },
+    "RNA/AtMostThree/FiniteTerm15.lean": {
+      "generator": "tools/generate_finite_rows.py",
+      "bytes": 36718,
+      "sha256": "0a2f351bbc739605cd232ecd78354ff77605cba227501f8282785232dd3bd17d",
+      "clean_regeneration_equal_bytes": true
+    },
+    "RNA/AtMostThree/FiniteTerm16.lean": {
+      "generator": "tools/generate_finite_rows.py",
+      "bytes": 20720,
+      "sha256": "d508bd1cb5edf4411673fc0590b766af84295a0283157d065863a43c47585014",
+      "clean_regeneration_equal_bytes": true
+    },
+    "RNA/AtMostThree/FiniteVectors.lean": {
+      "generator": "tools/generate_finite_rows.py",
+      "bytes": 11283,
+      "sha256": "6eb94cb22e5e2090fcd4dce08ec3f43a00693876c77d8d0838dbf9730d3d72d8",
+      "clean_regeneration_equal_bytes": true
+    },
+    "RNA/AtMostThree/NegativeCases.lean": {
+      "generator": "tools/generate_negative_cases.py",
+      "bytes": 252,
+      "sha256": "f63096988249efde6ddea22c45876280c8c5b5abccd1c2cf6d18a4283440218b",
+      "clean_regeneration_equal_bytes": true
+    },
+    "RNA/AtMostThree/NegativeMod1.lean": {
+      "generator": "tools/generate_negative_cases.py",
+      "bytes": 838,
+      "sha256": "14b0a146ff4a1f1da9cc98b67269405e5fac6a88b947ed9ea0d96e099b867bc0",
+      "clean_regeneration_equal_bytes": true
+    },
+    "RNA/AtMostThree/NegativeMod2.lean": {
+      "generator": "tools/generate_negative_cases.py",
+      "bytes": 3390,
+      "sha256": "7aca0666dc9d294df2f9a81df17e6085a59289097286196f06e1adbbcaaadf70",
+      "clean_regeneration_equal_bytes": true
+    },
+    "RNA/AtMostThree/NegativeMod3.lean": {
+      "generator": "tools/generate_negative_cases.py",
+      "bytes": 3712,
+      "sha256": "cc1292501024f44b43b418c70a7923e7f53cf8d7097a92dfe16f057390925c40",
+      "clean_regeneration_equal_bytes": true
+    },
+    "RNA/AtMostThree/NegativeMod4.lean": {
+      "generator": "tools/generate_negative_cases.py",
+      "bytes": 4103,
+      "sha256": "676cb9b4dad5ff60dc24ea7ca502cb2e9976631f156c3cfbf78dbe54ae5e7138",
+      "clean_regeneration_equal_bytes": true
+    },
+    "RNA/AtMostThree/NegativeMod5.lean": {
+      "generator": "tools/generate_negative_cases.py",
+      "bytes": 5406,
+      "sha256": "b2229b99788b866f6bac2af08334b20b3c19c0266957150ae753cf5b826a79be",
+      "clean_regeneration_equal_bytes": true
+    },
+    "RNA/AtMostThree/NegativeMod6.lean": {
+      "generator": "tools/generate_negative_cases.py",
+      "bytes": 8328,
+      "sha256": "730902d08c7c3f811da057c1c91b0805a5789549efb0826d29b2763e120968a2",
+      "clean_regeneration_equal_bytes": true
+    },
+    "RNA/AtMostThree/NegativeMod7.lean": {
+      "generator": "tools/generate_negative_cases.py",
+      "bytes": 21850,
+      "sha256": "8bbf9c7a4c42453a8803789854590ce7cb102dcfc3f62d939d566acb94d947b1",
+      "clean_regeneration_equal_bytes": true
+    },
+    "RNA/AtMostThree/NegativeTrees.lean": {
+      "generator": "tools/generate_negative_trees.py",
+      "bytes": 3137,
+      "sha256": "7098af3024c131482011edf1a7e6bb9186f302ebb0e752b25648dfd1a9ce7274",
+      "clean_regeneration_equal_bytes": true
+    }
+  },
+  "generated_file_count": 48,
+  "status": "PASS"
+}

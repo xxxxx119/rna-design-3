@@ -1,0 +1,277 @@
+{
+  "upstream": "bf7541f36d03d935f44745d4fc0a2ffc5f5e20be",
+  "pinned_tracked_regular_files_identical": 173,
+  "basis": "git ls-tree -rz at the specified revision; each raw Git blob ID and the clean build project were compared",
+  "new_lean_modules": 66,
+  "new_lean_sources_identical_to_clean_build_sources": [
+    {
+      "path": "RNA/AtMostThree/ColorTransfer.lean",
+      "sha256": "62534a1675c3afd513b5c61e9efcf0ba2cd266b8c2986bb07d06dc65767278f5"
+    },
+    {
+      "path": "RNA/AtMostThree/Concrete.lean",
+      "sha256": "a93f4a52d72ec5af927e75ac60d39f38127824e1646f00235563a41aa790891a"
+    },
+    {
+      "path": "RNA/AtMostThree/Concrete137.lean",
+      "sha256": "11b50e8bc1f0e2ae5d06d42c3473fb7041153969404180cafe9b15c7197668e0"
+    },
+    {
+      "path": "RNA/AtMostThree/Concrete15.lean",
+      "sha256": "599a0ee0b20d34be5f66eea75863a6aaef0fc7df138350bb5701d1e695a87a0d"
+    },
+    {
+      "path": "RNA/AtMostThree/Concrete162.lean",
+      "sha256": "f48882bba274d104420aa981216281af38d0207b1b223b592c45d1314451ee35"
+    },
+    {
+      "path": "RNA/AtMostThree/ConcreteOrder.lean",
+      "sha256": "dd3cba9df5f25e71bf073e546779509af669e881c1a0edc9a3aeb43d82c6eeff"
+    },
+    {
+      "path": "RNA/AtMostThree/ConcreteRows.lean",
+      "sha256": "9d92835e2bb3e14f0f48c41497893ec6a1aa31303a41082b649d0af9bf3ce8ef"
+    },
+    {
+      "path": "RNA/AtMostThree/ConcreteTree137.lean",
+      "sha256": "eef881f1f1677d6116774526ec8f61cd20e8fa7271e7f39e36c8dfb0302f6d8f"
+    },
+    {
+      "path": "RNA/AtMostThree/ConcreteTree15.lean",
+      "sha256": "c46082db3e5f88ed19e1e29d796e7941ef882c89b895e8764aa5acc2be2614c9"
+    },
+    {
+      "path": "RNA/AtMostThree/ConcreteTree162.lean",
+      "sha256": "5a5bf39684032940e08cd1c28ceca4250f145aa05d199212656f257940d83c76"
+    },
+    {
+      "path": "RNA/AtMostThree/Designability.lean",
+      "sha256": "da4c6d2f1ed096c472e594c6f29d859a278f53105a407c0aacaaf45396863618"
+    },
+    {
+      "path": "RNA/AtMostThree/Finite.lean",
+      "sha256": "e2a76b9f6ea8844789e9ddcbdfd4f60a71bf932204ab0c81dc1cd6d946524b74"
+    },
+    {
+      "path": "RNA/AtMostThree/FiniteCheck.lean",
+      "sha256": "5662f641d776dfc33244e571c80afb4ce0122b491c8fb85afa130a45aba2690f"
+    },
+    {
+      "path": "RNA/AtMostThree/FiniteData.lean",
+      "sha256": "59277922597fab9b0743fbcf1d40d3be79987b33ad41b32ca95ee8d5859dfa08"
+    },
+    {
+      "path": "RNA/AtMostThree/FiniteLookup.lean",
+      "sha256": "46abfa40f2930a29025b9f45893f929f88f3a7bd0d5cf40b2bb02737d8798dc8"
+    },
+    {
+      "path": "RNA/AtMostThree/FiniteRoot00.lean",
+      "sha256": "b70500b105f1c77c19a9f3e852a198c22c8a8bb54e79cac9863dd054997199ae"
+    },
+    {
+      "path": "RNA/AtMostThree/FiniteRoot01.lean",
+      "sha256": "27ff57b44d8c7f277d35d6c152bfc8e761887960cc6c0b27ca34a93768805676"
+    },
+    {
+      "path": "RNA/AtMostThree/FiniteRoot02.lean",
+      "sha256": "1e9669a312a2c3394f126db69c45ba437c3e190486f099720e599f9ee3714e9b"
+    },
+    {
+      "path": "RNA/AtMostThree/FiniteRoot03.lean",
+      "sha256": "188c3d5705bdfc4ee7d85aa1c30efe880aa0b8750eb045bfc9db2a60631a3d01"
+    },
+    {
+      "path": "RNA/AtMostThree/FiniteRoot04.lean",
+      "sha256": "79aae0ea73c5ba58626c0c348ecc29bfe3c519bb78d59181d5dc7e3c7f7c2767"
+    },
+    {
+      "path": "RNA/AtMostThree/FiniteRoot05.lean",
+      "sha256": "42c7f82d70d851276aa861c8120e8fb6b408720a4897ac95a1ebd853c4aedfd1"
+    },
+    {
+      "path": "RNA/AtMostThree/FiniteRoot06.lean",
+      "sha256": "ed73d863729265a9e7692762e09d31f93611e6bde1c51d00a5d52546895982b4"
+    },
+    {
+      "path": "RNA/AtMostThree/FiniteRoot07.lean",
+      "sha256": "b9f92ba075213b4e612180344501f1878e037384bb95169e465612b5747b745d"
+    },
+    {
+      "path": "RNA/AtMostThree/FiniteRoot08.lean",
+      "sha256": "d1503d3260260db4df09d55202974fddd397e3e926b919ce936b810b51f49707"
+    },
+    {
+      "path": "RNA/AtMostThree/FiniteRoot09.lean",
+      "sha256": "bc70236a68f4af45e471eb5b174329ff70f0b181c08f6439ee7dc4bd6c74da5d"
+    },
+    {
+      "path": "RNA/AtMostThree/FiniteStack00.lean",
+      "sha256": "d4e908987bc075796c95dbbf11fb50917028512495a3cbfc9dae6cb4f079b4a9"
+    },
+    {
+      "path": "RNA/AtMostThree/FiniteStack01.lean",
+      "sha256": "3a49279a56e1f5f82c721abb91ae40b8ae630a0ecd7e9237bcb53c83f79389cd"
+    },
+    {
+      "path": "RNA/AtMostThree/FiniteStack02.lean",
+      "sha256": "0b973ef2af9f416bc6c9090247fb18acf7a1c0a1e09f5fa03f53bbb2fd214414"
+    },
+    {
+      "path": "RNA/AtMostThree/FiniteTerm00.lean",
+      "sha256": "beb32d62981f91ca97c4984ac563acd76026b204fb6ed1a1e7f0c56fab42de4d"
+    },
+    {
+      "path": "RNA/AtMostThree/FiniteTerm01.lean",
+      "sha256": "5f5f1271aef7b00314adc36876ff5092fe42e8bd8a7e909d86e481e1ab0e1dbd"
+    },
+    {
+      "path": "RNA/AtMostThree/FiniteTerm02.lean",
+      "sha256": "da12f93f27c2a223e633ad7fdfa93a72815e44e941bab2d6bea9bc853921233d"
+    },
+    {
+      "path": "RNA/AtMostThree/FiniteTerm03.lean",
+      "sha256": "1078a8af8580f79221e03cb9071934010de9306877b65dd62c1aed5104e9af90"
+    },
+    {
+      "path": "RNA/AtMostThree/FiniteTerm04.lean",
+      "sha256": "8936eb6af7bca4dc611a4139ad89f06f3dd60898a3c2c7b62e9629d76d904556"
+    },
+    {
+      "path": "RNA/AtMostThree/FiniteTerm05.lean",
+      "sha256": "78f9e4d636b258b1eb2d04ee0b9bd91ae2b241029ddeafa910cbcf0b695fa64f"
+    },
+    {
+      "path": "RNA/AtMostThree/FiniteTerm06.lean",
+      "sha256": "f33ee35ad8dd397d2ae656fe02fc3569e0f5004d1da86ca8b4c9ccd5a0717528"
+    },
+    {
+      "path": "RNA/AtMostThree/FiniteTerm07.lean",
+      "sha256": "3cd6a0925deda0f5011b726402178c1b9e12317c4c922d57a82fb1ec34c2c33d"
+    },
+    {
+      "path": "RNA/AtMostThree/FiniteTerm08.lean",
+      "sha256": "6d64964b337dcfd7c04502ca34b25ea3c208c3e9228ed3b99d71d5cafc188449"
+    },
+    {
+      "path": "RNA/AtMostThree/FiniteTerm09.lean",
+      "sha256": "acbb0bd1b1f18307d21d1efab8af35639147bb8c141ae559a0c4340bdce822c6"
+    },
+    {
+      "path": "RNA/AtMostThree/FiniteTerm10.lean",
+      "sha256": "b92b22b072b66c7719550d9c9e1e29793c702514fe1e42ddc52957aaa273d3bc"
+    },
+    {
+      "path": "RNA/AtMostThree/FiniteTerm11.lean",
+      "sha256": "125e0f4acd5f71c1d53c8711d7d7750d265dfc52ba9d3ebfdb58650df91c8694"
+    },
+    {
+      "path": "RNA/AtMostThree/FiniteTerm12.lean",
+      "sha256": "bea4e6a5cabd631fdf0b28d1f043436ba10e709ce596fbef988e46a0e9d1fdbb"
+    },
+    {
+      "path": "RNA/AtMostThree/FiniteTerm13.lean",
+      "sha256": "26d857757a27eded30eb69fd677c8f6f77c7f77a5f906cb1408adb86972150f9"
+    },
+    {
+      "path": "RNA/AtMostThree/FiniteTerm14.lean",
+      "sha256": "3eddadb52eac5bbf8163223612018f11187e37d0850283f9221b64e72f07aeda"
+    },
+    {
+      "path": "RNA/AtMostThree/FiniteTerm15.lean",
+      "sha256": "0a2f351bbc739605cd232ecd78354ff77605cba227501f8282785232dd3bd17d"
+    },
+    {
+      "path": "RNA/AtMostThree/FiniteTerm16.lean",
+      "sha256": "d508bd1cb5edf4411673fc0590b766af84295a0283157d065863a43c47585014"
+    },
+    {
+      "path": "RNA/AtMostThree/FiniteVectors.lean",
+      "sha256": "6eb94cb22e5e2090fcd4dce08ec3f43a00693876c77d8d0838dbf9730d3d72d8"
+    },
+    {
+      "path": "RNA/AtMostThree/Grammar.lean",
+      "sha256": "727edc922c7c48f41ec6d3781f4f6d83293b4aa16628c3f02ff390db26368fc5"
+    },
+    {
+      "path": "RNA/AtMostThree/GrammarCoverage.lean",
+      "sha256": "c3e9cfe52711951fb60209ef5ab54e61638c57d1e224d1dfc6102993d02dfed3"
+    },
+    {
+      "path": "RNA/AtMostThree/GrammarInduction.lean",
+      "sha256": "a26fca399cbf7910de0bda50e9541ed508699cecbedfb3cbe44fd8e07753bc02"
+    },
+    {
+      "path": "RNA/AtMostThree/Minimum.lean",
+      "sha256": "42f1614b4d8132095bf0c6e2abec9bbbcdf134c7a6216b38ba7eae09864c60c3"
+    },
+    {
+      "path": "RNA/AtMostThree/NegativeBridge.lean",
+      "sha256": "125711b9bbfe8f2e1dcb9d2be795277adc7d37cc269baffd3ab1ab4d787c9a79"
+    },
+    {
+      "path": "RNA/AtMostThree/NegativeCases.lean",
+      "sha256": "f63096988249efde6ddea22c45876280c8c5b5abccd1c2cf6d18a4283440218b"
+    },
+    {
+      "path": "RNA/AtMostThree/NegativeDP.lean",
+      "sha256": "8ca6ed7a742eedca4be7a67f7563f1064cebbe32b06ae01d2b768867aba42184"
+    },
+    {
+      "path": "RNA/AtMostThree/NegativeDPSemantics.lean",
+      "sha256": "2c6abdaa712302820ff10d09c72ba5933a2fdab7e101fc9600ef8b21aec4c840"
+    },
+    {
+      "path": "RNA/AtMostThree/NegativeMod1.lean",
+      "sha256": "14b0a146ff4a1f1da9cc98b67269405e5fac6a88b947ed9ea0d96e099b867bc0"
+    },
+    {
+      "path": "RNA/AtMostThree/NegativeMod2.lean",
+      "sha256": "7aca0666dc9d294df2f9a81df17e6085a59289097286196f06e1adbbcaaadf70"
+    },
+    {
+      "path": "RNA/AtMostThree/NegativeMod3.lean",
+      "sha256": "cc1292501024f44b43b418c70a7923e7f53cf8d7097a92dfe16f057390925c40"
+    },
+    {
+      "path": "RNA/AtMostThree/NegativeMod4.lean",
+      "sha256": "676cb9b4dad5ff60dc24ea7ca502cb2e9976631f156c3cfbf78dbe54ae5e7138"
+    },
+    {
+      "path": "RNA/AtMostThree/NegativeMod5.lean",
+      "sha256": "b2229b99788b866f6bac2af08334b20b3c19c0266957150ae753cf5b826a79be"
+    },
+    {
+      "path": "RNA/AtMostThree/NegativeMod6.lean",
+      "sha256": "730902d08c7c3f811da057c1c91b0805a5789549efb0826d29b2763e120968a2"
+    },
+    {
+      "path": "RNA/AtMostThree/NegativeMod7.lean",
+      "sha256": "8bbf9c7a4c42453a8803789854590ce7cb102dcfc3f62d939d566acb94d947b1"
+    },
+    {
+      "path": "RNA/AtMostThree/NegativeTrees.lean",
+      "sha256": "7098af3024c131482011edf1a7e6bb9186f302ebb0e752b25648dfd1a9ce7274"
+    },
+    {
+      "path": "RNA/AtMostThree/Ports.lean",
+      "sha256": "cb23190fa7dd9823135fcbbfce931166253addbe24687c71afd22a5dc9015877"
+    },
+    {
+      "path": "RNA/AtMostThree/Structure.lean",
+      "sha256": "a42ac1d0137225df7e29557e8f4ebcc786c93017d97ac36a1f372219a9dad415"
+    },
+    {
+      "path": "RNA/AtMostThree/StructurePorts.lean",
+      "sha256": "89fa3e29228c1d8021ea44dfde108c8d905ab06b0f9f3438197674f84ccc12b3"
+    },
+    {
+      "path": "RNA/AtMostThree/TargetClass.lean",
+      "sha256": "ad8e77110a45f1531e3690f47f1ec2dfa8904fda0ab3854ff9ca5f460edbbee4"
+    }
+  ],
+  "build_pins_sha256": {
+    "lean-toolchain": "cdbc6c372a2b37ad94430a6cec69cedfa4d36f255bfd968773fd91bf7a1746bf",
+    "lakefile.toml": "b3fb64f136ce5a3c46e1f3863e99f871c8b1e8fc9374f5dde5cfb28d4640f2ea",
+    "lake-manifest.json": "46d8242f5e4baa7fda3b9a0283f996cde8926d10c721513fc1e95f6a50653e25"
+  }
+}

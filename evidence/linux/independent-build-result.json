@@ -1,0 +1,20 @@
+{
+  "command": [
+    "<WORKSPACE>/rna_lean_audit_20261201/runtime/lean-4.34.0-rc1-linux/bin/lake",
+    "--no-ansi",
+    "build",
+    "RNA",
+    "+RNA.AtMostThree.Designability",
+    "+RNA.AtMostThree.Minimum"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 514.4600228189993,
+  "project_oleans_before": 0,
+  "new_source_modules": 66,
+  "new_built_modules": 66,
+  "new_modules_missing_olean": [],
+  "sources_unchanged": true,
+  "LEAN_NUM_THREADS": "4",
+  "dependency_cache_result": "PASS",
+  "free_bytes_after": 541573120
+}

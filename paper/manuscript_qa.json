@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "date": "2026-12-01",
+  "pdf_pages": 12,
+  "paper_size": "A4",
+  "pdf_engine": "Tectonic 0.17.0",
+  "source_generator": "pandoc 3.1.11.1",
+  "bundle": "https://data1.fullyjustified.net/tlextras-2022.0r0.tar",
+  "latex_exit_code": 0,
+  "warning_lines": [],
+  "visual_review": {
+    "all_pages_reviewed": true,
+    "pages_1_through_9": "Contact sheets, plus full-size inspection of pages 1 and 6; these pages were unaffected by the final page-10 text correction and bibliography-size adjustment.",
+    "pages_10_through_12": "Final rendered PDF, individually inspected.",
+    "issues_resolved": [
+      "Long theorem identifiers moved to a three-line code block to avoid overflow.",
+      "Bibliography reduced to 10 pt to prevent a final DOI alone on page 13."
+    ],
+    "remaining_visible_issues": []
+  },
+  "content_review": {
+    "three_named_semantic_clarifications": "Applied to the canonical source and regenerated both outputs.",
+    "lean_thread_statement": "States that LEAN_NUM_THREADS=4 was set in the environment, not that four threads were measured.",
+    "independent_peer_check": "The 45 state integers, 15 exact costs, and the three concatenated target literals were checked against Lean sources by the independent reviewer."
+  },
+  "pdftex_branch": "Standard pdfLaTeX branch is present, but pdflatex was not built in this environment because its local LaTeX format files are absent. The reported successful build used Tectonic/XeTeX.",
+  "artifacts": {
+    "paper.pdf": {
+      "bytes": 106290,
+      "sha256": "1ee63457d6d2033bcbc6e2364b52ee75de4bfca4935af4340a45dd3a0148b206"
+    },
+    "paper.tex": {
+      "bytes": 44744,
+      "sha256": "7e995737fb3586b1b491c09d5f07be3379031c1e0acffc204d5bbb362adb1124"
+    },
+    "paper.md": {
+      "bytes": 37896,
+      "sha256": "b4af74a534a3900c40b4b287643179f7f91c80e5ec3e71f92792f19644895e82"
+    },
+    "paper-source.md": {
+      "bytes": 33862,
+      "sha256": "8a328a17d9cb66accbbc0cc0a9a10306d68907a2c3015530c2ca4f565b31fdbd"
+    },
+    "references.bib": {
+      "bytes": 3149,
+      "sha256": "62ebf766ba3cae79a97be35a2b011a44c78be1e4bd437b00b348ca700d8b357c"
+    },
+    "build_manuscript.py": {
+      "bytes": 3500,
+      "sha256": "3cee86390c1a637a1817dc7d0475e4cda6e987dd395878555774ac88a7e7bfbc"
+    }
+  }
+}

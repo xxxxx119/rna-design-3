@@ -1,0 +1,13 @@
+@RNA.atMostThreeShortHelices_modEightSeparated : ∀ {n : ℕ} (T : RNA.SecondaryStructure n),
+  RNA.InTargetClassKLeThree T → ∃ χ, RNA.ProperColoring χ ∧ RNA.ModuloSeparated 8 χ
+'RNA.atMostThreeShortHelices_modEightSeparated' depends on axioms: [propext, Classical.choice, Quot.sound]
+@RNA.atMostThreeShortHelixDesignability : ∀ {n : ℕ} (T : RNA.SecondaryStructure n),
+  RNA.InTargetClassKLeThree T → ∃ w, RNA.UniqueDesigns w T
+'RNA.atMostThreeShortHelixDesignability' depends on axioms: [propext, Classical.choice, Quot.sound]
+RNA.minimumUniversalModulusEight : RNA.UniversalModuloSeparated 8 ∧
+  ∀ (m : ℕ), 1 ≤ m → m < 8 → ¬RNA.UniversalModuloSeparated m
+'RNA.minimumUniversalModulusEight' depends on axioms: [propext, Classical.choice, Quot.sound]
+RNA.case137_long_count : {H ∈ RNA.maximalHelices RNA.Mod8.Concrete.Case137.target | 3 ≤ H.length}.card = 17
+'RNA.case137_long_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+exit_code=0

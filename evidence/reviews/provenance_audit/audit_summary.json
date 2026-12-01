@@ -1,0 +1,91 @@
+{
+  "manifest_and_inputs": {
+    "status": "PASS",
+    "uploaded_archive_sha256": "a820e270fcc2c7fd217b589e5c7cbb31da86da579c070a711ec05fccc6c50b7a",
+    "zip_files": 311,
+    "manifest_entries": 310
+  },
+  "upstream": {
+    "status": "PASS",
+    "upstream_regular_blobs_checked": 173,
+    "additional_paths_count": 78
+  },
+  "lean_scan": {
+    "status": "REVIEW_REQUIRED",
+    "lean_files_scanned": 134,
+    "new_at_most_three_modules": 66,
+    "raw_token_counts": {
+      "partial": 25,
+      "run_cmd": 1,
+      "axiom": 1,
+      "constant": 1
+    },
+    "actual_code_token_counts": {
+      "run_cmd": 1
+    },
+    "option_summary": [
+      {
+        "option": "autoImplicit",
+        "value": "false",
+        "occurrences": 64
+      },
+      {
+        "option": "maxHeartbeats",
+        "value": "0",
+        "occurrences": 48
+      },
+      {
+        "option": "maxHeartbeats",
+        "value": "1000000",
+        "occurrences": 1
+      },
+      {
+        "option": "maxHeartbeats",
+        "value": "2000000",
+        "occurrences": 1
+      },
+      {
+        "option": "maxHeartbeats",
+        "value": "800000",
+        "occurrences": 5
+      },
+      {
+        "option": "maxRecDepth",
+        "value": "10000",
+        "occurrences": 1
+      },
+      {
+        "option": "maxRecDepth",
+        "value": "100000",
+        "occurrences": 12
+      },
+      {
+        "option": "maxRecDepth",
+        "value": "65536",
+        "occurrences": 40
+      },
+      {
+        "option": "maxRecDepth",
+        "value": "8192",
+        "occurrences": 1
+      }
+    ],
+    "at_most_three_occurrences": {
+      "decide": 9227,
+      "decide +kernel": 1617,
+      "set_option": 99
+    }
+  },
+  "regeneration": {
+    "status": "PASS",
+    "generated_file_count": 48,
+    "current_python": "3.12.14",
+    "attached_python": "3.14.2",
+    "generator_and_input_metadata_equal_attached": true,
+    "all_generated_source_metadata_equal_attached": true,
+    "source_integrity_new_lean_hashes_checked": 66,
+    "build_pin_hashes_checked": 3,
+    "original_and_workcopy_identical_after_check": true,
+    "copied_files": 251
+  }
+}

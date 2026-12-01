@@ -1,0 +1,44 @@
+{
+  "result": "PASS",
+  "checks": [
+    {
+      "check": "provided_statement_check",
+      "exit_code": 0,
+      "elapsed_seconds": 7.431886548998591
+    },
+    {
+      "check": "fresh_axiom_audit",
+      "exit_code": 0,
+      "elapsed_seconds": 3.4157079809992865
+    },
+    {
+      "check": "independent_expanded_model_check",
+      "exit_code": 0,
+      "elapsed_seconds": 3.477297004999855
+    }
+  ],
+  "fresh_transitive_axioms": {
+    "RNA.atMostThreeShortHelices_modEightSeparated": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RNA.atMostThreeShortHelixDesignability": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RNA.minimumUniversalModulusEight": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RNA.case137_long_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "source_files_unchanged": true,
+  "independent_audit_source_sha256": "787020aea2d7f3232aeb3be9fb6e07be58182b524f7071d99fa12b994ce8e418"
+}

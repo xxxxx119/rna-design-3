@@ -1,0 +1,46 @@
+Final manuscript-source validation
+Date: 2026-08-25
+Result: PASS
+
+Command:
+  bash paper/scripts/validate_manuscript_sources.sh .
+
+Validated operations:
+  - regenerated 42 exact Lean declaration blocks from seven frozen source files;
+  - resolved every displayed declaration with pinned Lean/Mathlib;
+  - built RNA.AtMostTwoShort.Designability (3,053 Lake graph jobs);
+  - evaluated the actual Lean `w1` and `w2` values and compared their generated
+    TeX macros byte-for-byte with the file imported by the manuscript;
+  - compared the exact worked-example checker output with its pinned record;
+  - extracted and parsed every manuscript dot-bracket literal and compared the
+    result with its pinned record;
+  - checked terminology, release wording, labels, and cross-references;
+  - built the PDF with Tectonic; and
+  - found no undefined citation, undefined reference, overfull box, missing
+    manuscript glyph, or TeX error.
+
+Final source facts:
+  labels=53
+  references=79
+  missing_labels=0
+  duplicate_labels=0
+  bibliography_entries=16
+  citation_commands=31
+  unique_cited_keys=16
+  undefined_citation_keys=0
+  uncited_bibliography_entries=0
+
+Final files:
+  TeX SHA-256:
+    dfa42437ec41ab9ed14e6b3555d3a301b0081eabd34449da2e9e4e2865df23e4
+  PDF SHA-256:
+    7964ee23dbdfc89f996c72edc231d6e689cb8043392ef2ddd87ea9909a1f49e2
+  Lean-derived TeX macro SHA-256:
+    df0d6462028ff1abe1f7ffcd0c3944933ef9f0e21c426422e9d025ca35a52eb5
+  PDF pages: 39
+  PDF figures: 7
+
+The Tectonic log contains eight harmless underfull-box warnings in wrapped
+identifier/table material. Three invalid-byte replacements originate in
+comments inside Tectonic's bundled algorithm2e.sty; the algorithm and every
+manuscript glyph render correctly.

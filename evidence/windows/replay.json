@@ -1,0 +1,635 @@
+{
+  "result": "PASS",
+  "source_archive_sha256": {
+    "RNA_DESIGN_3_MOD8_20261130.zip": "909756eb5bbffa85b4457bb6b929e2116a9af294737b4123c931c9c2b9d05729",
+    "rna_audit.zip": "997b08553b5740d20f645b0191de6190260b5d6b778816295592fbd8cf1c55e0",
+    "rna_audit_log.txt": "09e012a6b7c97579add7e283eced30e32f556e575aed1dd3d521f53cbf541dc2"
+  },
+  "incoming_sources_match_supplied_zip": true,
+  "checks": [
+    {
+      "check": "original_universal_mod8_proof",
+      "returncode": 0,
+      "seconds": 6.618163400038611
+    },
+    {
+      "check": "external_closure_990_bit_comparison",
+      "returncode": 0,
+      "seconds": 2.109203699976206
+    },
+    {
+      "check": "all_lower_modulus_obstructions",
+      "returncode": 0,
+      "seconds": 0.6300823999918066
+    },
+    {
+      "check": "random_sample_identity_and_count_reconciliation",
+      "returncode": 0,
+      "seconds": 1.1300251999637112
+    }
+  ],
+  "seconds": 10.557654599950183,
+  "original_mod8_proof": {
+    "status": "PASS",
+    "fixed_input_sha256": {
+      "results/hard_full_m8.json": "852b2e306294180cb39a25cedc6fc2a1feabaf2f1ab7317880412fa8e084f2eb",
+      "theory/mod8_certificate.json": "bf7c268dcbeeba77a582d98df049447e6c827847e456f50f11038c4fbc70942a"
+    },
+    "checks": [
+      {
+        "check": "ordered_induction",
+        "returncode": 0,
+        "seconds": 4.89293249999173
+      },
+      {
+        "check": "raw_witnesses_and_orbits",
+        "returncode": 0,
+        "seconds": 1.2412996000493877
+      },
+      {
+        "check": "palette22_set_certificate",
+        "returncode": 0,
+        "seconds": 0.14143649995094165
+      },
+      {
+        "check": "eight_concrete_designs",
+        "returncode": 0,
+        "seconds": 0.24359610001556575
+      }
+    ],
+    "elapsed_seconds": 6.519430499989539,
+    "scope": "Exact finite certificate checks plus concrete design probes; not Lean or external review."
+  },
+  "closure_comparison": {
+    "result": "PASS",
+    "incoming_source_sha256_before_and_after": "b5c8a0d5ccd0aa28c29d6ce813d993309582a9acadc37968a8f152cf97c96f41",
+    "incoming_unchanged": true,
+    "stage2_certificate_sha256": "3c0972173a19a99969de4fcd9afcb29f307298cc36a98eff95dae97de0dc172a",
+    "fixed_source_sha256": "8f56f026361e5c416b0ed5b716fa406ce8764f7c612e00123e4e1da69a224ca6",
+    "fixed_source_change": {
+      "old": "key = (children, unp)",
+      "new": "key = (children, unp, s)",
+      "occurrences": 1
+    },
+    "family": "0,4;0,2,5;0,1,2,5;0,2,4,6",
+    "state_counts": [
+      3,
+      4,
+      4,
+      4
+    ],
+    "full_bit_comparisons": {
+      "original": {
+        "palette_exact_match": true,
+        "states_exact_match_by_cost": true,
+        "state_count": 15,
+        "bits_per_state": 66,
+        "total_state_bit_positions_compared": 990,
+        "by_cost": [
+          {
+            "exact_short_cost": 0,
+            "matches": true,
+            "states": [
+              {
+                "audit_index": 0,
+                "stage2_name": "S0b",
+                "all_66_bits_equal": true,
+                "hex": "29fff7ff7f77db4fb"
+              },
+              {
+                "audit_index": 1,
+                "stage2_name": "S0c",
+                "all_66_bits_equal": true,
+                "hex": "39fe512c7bf7db4f3"
+              },
+              {
+                "audit_index": 2,
+                "stage2_name": "S0a",
+                "all_66_bits_equal": true,
+                "hex": "2bf7f7ff7f67db6fb"
+              }
+            ]
+          },
+          {
+            "exact_short_cost": 1,
+            "matches": true,
+            "states": [
+              {
+                "audit_index": 0,
+                "stage2_name": "S1a",
+                "all_66_bits_equal": true,
+                "hex": "a9651247964c0260"
+              },
+              {
+                "audit_index": 1,
+                "stage2_name": "S1c",
+                "all_66_bits_equal": true,
+                "hex": "21f2d0067a421b480"
+              },
+              {
+                "audit_index": 2,
+                "stage2_name": "S1d",
+                "all_66_bits_equal": true,
+                "hex": "39fe410473f61b4c0"
+              },
+              {
+                "audit_index": 3,
+                "stage2_name": "S1b",
+                "all_66_bits_equal": true,
+                "hex": "29ff67fd7777db4fb"
+              }
+            ]
+          },
+          {
+            "exact_short_cost": 2,
+            "matches": true,
+            "states": [
+              {
+                "audit_index": 0,
+                "stage2_name": "S2a",
+                "all_66_bits_equal": true,
+                "hex": "209090026a4000000"
+              },
+              {
+                "audit_index": 1,
+                "stage2_name": "S2b",
+                "all_66_bits_equal": true,
+                "hex": "a864104712400240"
+              },
+              {
+                "audit_index": 2,
+                "stage2_name": "S2d",
+                "all_66_bits_equal": true,
+                "hex": "e00000600000000"
+              },
+              {
+                "audit_index": 3,
+                "stage2_name": "S2c",
+                "all_66_bits_equal": true,
+                "hex": "9471e87c67c30f3"
+              }
+            ]
+          },
+          {
+            "exact_short_cost": 3,
+            "matches": true,
+            "states": [
+              {
+                "audit_index": 0,
+                "stage2_name": "S3a",
+                "all_66_bits_equal": true,
+                "hex": "800000600000000"
+              },
+              {
+                "audit_index": 1,
+                "stage2_name": "S3b",
+                "all_66_bits_equal": true,
+                "hex": "217d60d9167303498"
+              },
+              {
+                "audit_index": 2,
+                "stage2_name": "S3c",
+                "all_66_bits_equal": true,
+                "hex": "44100102400040"
+              },
+              {
+                "audit_index": 3,
+                "stage2_name": "S3d",
+                "all_66_bits_equal": true,
+                "hex": "105000184203080"
+              }
+            ]
+          }
+        ]
+      },
+      "cost_cache_fixed": {
+        "palette_exact_match": true,
+        "states_exact_match_by_cost": true,
+        "state_count": 15,
+        "bits_per_state": 66,
+        "total_state_bit_positions_compared": 990,
+        "by_cost": [
+          {
+            "exact_short_cost": 0,
+            "matches": true,
+            "states": [
+              {
+                "audit_index": 0,
+                "stage2_name": "S0b",
+                "all_66_bits_equal": true,
+                "hex": "29fff7ff7f77db4fb"
+              },
+              {
+                "audit_index": 1,
+                "stage2_name": "S0c",
+                "all_66_bits_equal": true,
+                "hex": "39fe512c7bf7db4f3"
+              },
+              {
+                "audit_index": 2,
+                "stage2_name": "S0a",
+                "all_66_bits_equal": true,
+                "hex": "2bf7f7ff7f67db6fb"
+              }
+            ]
+          },
+          {
+            "exact_short_cost": 1,
+            "matches": true,
+            "states": [
+              {
+                "audit_index": 0,
+                "stage2_name": "S1a",
+                "all_66_bits_equal": true,
+                "hex": "a9651247964c0260"
+              },
+              {
+                "audit_index": 1,
+                "stage2_name": "S1c",
+                "all_66_bits_equal": true,
+                "hex": "21f2d0067a421b480"
+              },
+              {
+                "audit_index": 2,
+                "stage2_name": "S1d",
+                "all_66_bits_equal": true,
+                "hex": "39fe410473f61b4c0"
+              },
+              {
+                "audit_index": 3,
+                "stage2_name": "S1b",
+                "all_66_bits_equal": true,
+                "hex": "29ff67fd7777db4fb"
+              }
+            ]
+          },
+          {
+            "exact_short_cost": 2,
+            "matches": true,
+            "states": [
+              {
+                "audit_index": 0,
+                "stage2_name": "S2a",
+                "all_66_bits_equal": true,
+                "hex": "209090026a4000000"
+              },
+              {
+                "audit_index": 1,
+                "stage2_name": "S2b",
+                "all_66_bits_equal": true,
+                "hex": "a864104712400240"
+              },
+              {
+                "audit_index": 2,
+                "stage2_name": "S2d",
+                "all_66_bits_equal": true,
+                "hex": "e00000600000000"
+              },
+              {
+                "audit_index": 3,
+                "stage2_name": "S2c",
+                "all_66_bits_equal": true,
+                "hex": "9471e87c67c30f3"
+              }
+            ]
+          },
+          {
+            "exact_short_cost": 3,
+            "matches": true,
+            "states": [
+              {
+                "audit_index": 0,
+                "stage2_name": "S3a",
+                "all_66_bits_equal": true,
+                "hex": "800000600000000"
+              },
+              {
+                "audit_index": 1,
+                "stage2_name": "S3b",
+                "all_66_bits_equal": true,
+                "hex": "217d60d9167303498"
+              },
+              {
+                "audit_index": 2,
+                "stage2_name": "S3c",
+                "all_66_bits_equal": true,
+                "hex": "44100102400040"
+              },
+              {
+                "audit_index": 3,
+                "stage2_name": "S3d",
+                "all_66_bits_equal": true,
+                "hex": "105000184203080"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "fixed_run_final_families_unchanged": true,
+    "runs": {
+      "original": {
+        "rounds": 5,
+        "terminal_cache_size": 363,
+        "cache_audit": {
+          "includes_exact_short_cost": false,
+          "terminal_contexts_attempted_with_repetition": 700,
+          "distinct_exact_contexts_observed": 363,
+          "distinct_exact_contexts_processed": 363,
+          "projected_keys_observed_at_multiple_costs": 0,
+          "distinct_exact_contexts_suppressed_by_wrong_cost_cache_hit": 0,
+          "suppressed_contexts": []
+        },
+        "seconds_with_trace": 0.9251369000412524
+      },
+      "cost_cache_fixed": {
+        "rounds": 5,
+        "terminal_cache_size": 363,
+        "cache_audit": {
+          "includes_exact_short_cost": true,
+          "terminal_contexts_attempted_with_repetition": 700,
+          "distinct_exact_contexts_observed": 363,
+          "distinct_exact_contexts_processed": 363,
+          "projected_keys_observed_at_multiple_costs": 0,
+          "distinct_exact_contexts_suppressed_by_wrong_cost_cache_hit": 0,
+          "suppressed_contexts": []
+        },
+        "seconds_with_trace": 0.9219465999631211
+      }
+    },
+    "root_enumeration": {
+      "original": {
+        "nonempty_root_cases": 697,
+        "including_zero_child_cases": 699,
+        "counts_by_cost_nonempty": {
+          "0": 43,
+          "1": 96,
+          "2": 206,
+          "3": 352
+        },
+        "counts_by_cost_all": {
+          "0": 45,
+          "1": 96,
+          "2": 206,
+          "3": 352
+        },
+        "two_omitted_cases": [
+          {
+            "children": [],
+            "unpaired": false,
+            "short_cost": 0,
+            "passes": true,
+            "allowed_mask_witness": 17
+          },
+          {
+            "children": [],
+            "unpaired": true,
+            "short_cost": 0,
+            "passes": true,
+            "allowed_mask_witness": 17
+          }
+        ],
+        "failures": []
+      },
+      "cost_cache_fixed": {
+        "nonempty_root_cases": 697,
+        "including_zero_child_cases": 699,
+        "counts_by_cost_nonempty": {
+          "0": 43,
+          "1": 96,
+          "2": 206,
+          "3": 352
+        },
+        "counts_by_cost_all": {
+          "0": 45,
+          "1": 96,
+          "2": 206,
+          "3": 352
+        },
+        "two_omitted_cases": [
+          {
+            "children": [],
+            "unpaired": false,
+            "short_cost": 0,
+            "passes": true,
+            "allowed_mask_witness": 17
+          },
+          {
+            "children": [],
+            "unpaired": true,
+            "short_cost": 0,
+            "passes": true,
+            "allowed_mask_witness": 17
+          }
+        ],
+        "failures": []
+      }
+    },
+    "fresh_final_closure_without_discovery_cache": {
+      "original": {
+        "passes": true,
+        "terminal_multisets": 265,
+        "short_outputs": 141,
+        "long_distinct_orbit_outputs": 544,
+        "max_orbit_size": 6,
+        "all_long_lengths": "Finite deterministic stack orbit repeated for every terminal context."
+      },
+      "cost_cache_fixed": {
+        "passes": true,
+        "terminal_multisets": 265,
+        "short_outputs": 141,
+        "long_distinct_orbit_outputs": 544,
+        "max_orbit_size": 6,
+        "all_long_lengths": "Finite deterministic stack orbit repeated for every terminal context."
+      }
+    },
+    "interpretation": {
+      "generic_cache_key": "Exact-cost closure enumeration must distinguish (children,unpaired,short_sum), unless cost uniqueness of every encountered signature is separately established.",
+      "certificate_logic": "A verified finite lower-bound family plus exact-cost monotone composition and root acceptance is independent of the procedure used to discover it.",
+      "lean": "No new Lean formalization is claimed."
+    }
+  },
+  "minimum_modulus": {
+    "result": "PASS",
+    "external_source_sha256": "c6e45e188f1a15613ec37f841afcd490204d37d45ccef59dd28b998a0346c16e",
+    "external_source_unchanged": true,
+    "control_file_sha256": "e172066fbbe2b928f03cd35f4eac961e64071c60563874e2f20377f089ac07ba",
+    "results": [
+      {
+        "name": "m1_control",
+        "length": 15,
+        "pairs": 6,
+        "in_class_le_3": true,
+        "short_count": 3,
+        "colorability": {
+          "1": {
+            "exists": false,
+            "mask": null
+          }
+        }
+      },
+      {
+        "name": "m2_to_m6_control",
+        "length": 162,
+        "pairs": 72,
+        "in_class_le_3": true,
+        "short_count": 3,
+        "colorability": {
+          "2": {
+            "exists": false,
+            "mask": null
+          },
+          "3": {
+            "exists": false,
+            "mask": null
+          },
+          "4": {
+            "exists": false,
+            "mask": null
+          },
+          "5": {
+            "exists": false,
+            "mask": null
+          },
+          "6": {
+            "exists": false,
+            "mask": null
+          }
+        }
+      },
+      {
+        "name": "m7_reduced_control",
+        "length": 137,
+        "pairs": 60,
+        "in_class_le_3": true,
+        "short_count": 3,
+        "colorability": {
+          "7": {
+            "exists": false,
+            "mask": null
+          }
+        },
+        "positive_design": {
+          "modulus": 8,
+          "U_mask": 82,
+          "sequence": "CCAGGAGAGGGACCCCUUGAGGGACCCCAGGGGGGAGAAGAGACUCAGGACCUCCCAGGGUUCCCCACCACCAGAGAGGAGACUCCCUCAGGAGGAGACUCCCCUCCCACCACAGUGGGGGUGGGGUUCCAGGACCC",
+          "maximum_pairs": 60,
+          "optimal_structure_count": 1,
+          "coloring_and_target_compatibility_verified": true
+        }
+      }
+    ],
+    "seconds": 0.4993567999918014,
+    "logical_conclusion": "P(m) is false for every positive m<8. The separate universal modulo-8 proof establishes P(8), so the least universal modulus is 8.",
+    "minimality_scope": "Modulus minimality only; no smallest-target claim."
+  },
+  "random_sample_reconciliation": {
+    "result": "PASS",
+    "per_run": [
+      {
+        "seed": 1,
+        "mode": "WC",
+        "accepted_draws": 150,
+        "generated_candidates": 273,
+        "distinct_within_run": 145,
+        "target_list_sha1_prefix": "026b4c611a4c",
+        "length_min": 4,
+        "length_max": 169,
+        "length_median": 57.5
+      },
+      {
+        "seed": 2,
+        "mode": "WC",
+        "accepted_draws": 400,
+        "generated_candidates": 759,
+        "distinct_within_run": 393,
+        "target_list_sha1_prefix": "932b2fb78b0a",
+        "length_min": 4,
+        "length_max": 169,
+        "length_median": 53.0
+      },
+      {
+        "seed": 3,
+        "mode": "WC",
+        "accepted_draws": 400,
+        "generated_candidates": 781,
+        "distinct_within_run": 386,
+        "target_list_sha1_prefix": "5193ee7288aa",
+        "length_min": 4,
+        "length_max": 169,
+        "length_median": 53.0
+      },
+      {
+        "seed": 4,
+        "mode": "WC",
+        "accepted_draws": 400,
+        "generated_candidates": 750,
+        "distinct_within_run": 388,
+        "target_list_sha1_prefix": "4a6506e9314a",
+        "length_min": 4,
+        "length_max": 170,
+        "length_median": 52.0
+      },
+      {
+        "seed": 5,
+        "mode": "GU",
+        "accepted_draws": 400,
+        "generated_candidates": 737,
+        "distinct_within_run": 382,
+        "target_list_sha1_prefix": "d33a9d29b18e",
+        "length_min": 4,
+        "length_max": 170,
+        "length_median": 53.0
+      },
+      {
+        "seed": 6,
+        "mode": "GU",
+        "accepted_draws": 400,
+        "generated_candidates": 820,
+        "distinct_within_run": 393,
+        "target_list_sha1_prefix": "63b6678499c4",
+        "length_min": 4,
+        "length_max": 170,
+        "length_median": 57.0
+      }
+    ],
+    "WC": {
+      "accepted_draws": 1350,
+      "sum_of_within_run_distinct_counts": 1312,
+      "distinct_across_all_wc_runs": 1280,
+      "within_run_duplicate_occurrences": 38,
+      "cross_run_duplicate_occurrences_after_per_run_dedup": 32,
+      "total_duplicate_occurrences": 70,
+      "length_at_least_100": 334,
+      "exactly_three_short_helices": 859,
+      "no_mod2_coloring": 447,
+      "sorted_distinct_target_list_sha256": "b9ca27af144552755fe14518fb2f50fcb1fa5977c13e6c3772322dcd1c03bdbd"
+    },
+    "GU": {
+      "accepted_draws": 800,
+      "sum_of_within_run_distinct_counts": 775,
+      "distinct_across_all_gu_runs": 766,
+      "within_run_duplicate_occurrences": 25,
+      "cross_run_duplicate_occurrences_after_per_run_dedup": 9,
+      "total_duplicate_occurrences": 34,
+      "sorted_distinct_target_list_sha256": "4cf0b7f2c82d732d9fbdbf71aaefd09e275b456edccb07dec13d12feabf20ff9"
+    },
+    "wc_gu_intersection_distinct": 39,
+    "wc_gu_union_distinct": 2007,
+    "seconds": 1.0200538000208326,
+    "source_hashes": {
+      "random_check.py": "d92ed565c7bd6d60cf619ad9ae67ff2478aa3e33ac327e9bf9a9dca50beea566",
+      "rna.py": "c6e45e188f1a15613ec37f841afcd490204d37d45ccef59dd28b998a0346c16e",
+      "random_runs.log": "eb923ffd0b3662a576fcbec6a498f794856a6d2aa5b820f0655d1080f75c4f13",
+      "rna_audit_log.txt": "09e012a6b7c97579add7e283eced30e32f556e575aed1dd3d521f53cbf541dc2"
+    },
+    "scope": "Generator identities, filtering and counts reproduced; modulus-2 aggregate rechecked. Modulus-8 and Nussinov random batches were not rerun."
+  },
+  "scope": {
+    "all_random_mod8_and_folding_batches_rerun": false,
+    "new_lean_formalization": false,
+    "human_expert_review": false,
+    "priority_determined": false,
+    "source_records_modified_by_replay": false
+  }
+}

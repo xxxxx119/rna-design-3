@@ -1,0 +1,11 @@
+# Local build output; no verified source is excluded.
+formal/.lake/
+__pycache__/
+*.pyc
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.toc
+formal/generation-local.json
+generation-local.json
+

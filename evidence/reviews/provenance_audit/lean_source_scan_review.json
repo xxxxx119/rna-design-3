@@ -1,0 +1,26 @@
+{
+  "status": "PASS_AFTER_MANUAL_REVIEW",
+  "raw_scan_status": "REVIEW_REQUIRED",
+  "actual_code_hits_reviewed": [
+    {
+      "path": "RNA/AtMostTwoShort/Examples.lean",
+      "line": 764,
+      "token": "run_cmd"
+    }
+  ],
+  "reviewed_upstream_command": {
+    "path": "RNA/AtMostTwoShort/Examples.lean",
+    "line": 764,
+    "source_sha256": "d11a358ceea0db8dc0954c44ff33eee5301f22129fe2bfa7d5c79e7a34dfffb7",
+    "github_url": "https://github.com/ajogalekar/rna-at-most-two-short-helices/blob/bf7541f36d03d935f44745d4fc0a2ffc5f5e20be/RNA/AtMostTwoShort/Examples.lean",
+    "action": "Collect local declaration-name components and add them to Lean.LibrarySuggestions.nameDenyListExt.",
+    "assessment": "Existing upstream command, byte-identical to the independently fetched Git blob. It changes the library-suggestion premise deny-list; it does not add constants, axioms, or proofs and does not disable kernel checking."
+  },
+  "new_at_most_three_code_hits": [],
+  "option_assessment": {
+    "autoImplicit false": "Disables implicit undeclared-variable inference; no weakening of proof checking.",
+    "maxHeartbeats": "Computation resource limit, including 0 for unlimited heartbeats; no disabling of the kernel.",
+    "maxRecDepth": "Recursion resource limit; no disabling of the kernel."
+  },
+  "limits": "This resolves source-level screening only. Actual kernel compilation and transitive-axiom inspection are audited separately by the parent agent."
+}

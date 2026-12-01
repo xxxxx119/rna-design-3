@@ -1,0 +1,22 @@
+@checked_A1 : ∀ {n : ℕ} (T : SecondaryStructure n),
+  InTargetClassKLeThree T → ∃ χ, ProperColoring χ ∧ ModuloSeparated 8 χ
+@checked_A2 : ∀ {n : ℕ} (T : SecondaryStructure n),
+  InTargetClassKLeThree T →
+    ∃ w,
+      StructureCompatible w T ∧
+        ∀ (S : SecondaryStructure n), StructureCompatible w S → S ≠ T → pairCount S < pairCount T
+RNAIndependentAudit.checked_B :
+  (∀ {n : ℕ} (T : SecondaryStructure n), InTargetClassKLeThree T → ∃ χ, ProperColoring χ ∧ ModuloSeparated 8 χ) ∧
+    ∀ (m : ℕ),
+      1 ≤ m →
+        m < 8 →
+          ¬∀ {n : ℕ} (T : SecondaryStructure n), InTargetClassKLeThree T → ∃ χ, ProperColoring χ ∧ ModuloSeparated m χ
+'RNAIndependentAudit.checked_A1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RNAIndependentAudit.checked_A2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RNAIndependentAudit.checked_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RNAIndependentAudit.exact_target_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RNAIndependentAudit.exact_unique_design' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RNAIndependentAudit.exact_modulo_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RNAIndependentAudit.exact_universal_predicate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+exit_code=0

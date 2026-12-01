@@ -1,0 +1,28 @@
+@atMostThreeShortHelices_modEightSeparated : ∀ {n : ℕ} (T : SecondaryStructure n),
+  InTargetClassKLeThree T → ∃ χ, ProperColoring χ ∧ ModuloSeparated 8 χ
+@atMostThreeShortHelixDesignability : ∀ {n : ℕ} (T : SecondaryStructure n),
+  InTargetClassKLeThree T → ∃ w, UniqueDesigns w T
+RNA.minimumUniversalModulusEight : UniversalModuloSeparated 8 ∧ ∀ (m : ℕ), 1 ≤ m → m < 8 → ¬UniversalModuloSeparated m
+def RNA.InTargetClassKLeThree : {n : ℕ} → SecondaryStructure n → Prop :=
+fun {n} T =>
+  shortHelixCount T ≤ 3 ∧
+    (∀ (H : MaximalHelix T), H.length ≠ 1) ∧
+      (∀ (H : MaximalHelix T), H.length ≠ 2 → 3 ≤ H.length) ∧ ¬HasM5 T ∧ ¬HasM3Dot T
+def RNA.ModuloSeparated : {n : ℕ} → {T : SecondaryStructure n} → ℕ → Coloring T → Prop :=
+fun {n} {T} m χ =>
+  ∀ (g : PairedNode T), χ g = Color.grey → ∀ (u : UnpairedPosition T), pairedLevel χ g % ↑m ≠ unpairedLevel χ u % ↑m
+def RNA.UniversalModuloSeparated : ℕ → Prop :=
+fun m => ∀ {n : ℕ} (T : SecondaryStructure n), InTargetClassKLeThree T → ∃ χ, ProperColoring χ ∧ ModuloSeparated m χ
+'RNA.atMostThreeShortHelices_modEightSeparated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RNA.atMostThreeShortHelixDesignability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RNA.minimumUniversalModulusEight' depends on axioms: [propext, Classical.choice, Quot.sound]
+RNA.Mod8.Concrete.Case15.decoded :
+  Mod8.case15DBN.length = 15 ∧ decode Mod8.case15DBN = some (List.map (fun a => (↑a.left, ↑a.right)) Case15.arcs)
+RNA.Mod8.Concrete.Case162.decoded :
+  Mod8.case162DBN.length = 162 ∧ decode Mod8.case162DBN = some (List.map (fun a => (↑a.left, ↑a.right)) Case162.arcs)
+RNA.Mod8.Concrete.Case137.decoded :
+  Mod8.case137DBN.length = 137 ∧ decode Mod8.case137DBN = some (List.map (fun a => (↑a.left, ↑a.right)) Case137.arcs)
+RNA.Mod8.Concrete.Case137.pair_count : pairCount Case137.target = 60
+RNA.Mod8.Concrete.Case137.short_count : shortHelixCount Case137.target = 3
+RNA.case137_long_count : {H ∈ maximalHelices Mod8.Concrete.Case137.target | 3 ≤ H.length}.card = 17
+exit_code=0

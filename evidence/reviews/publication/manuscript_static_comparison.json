@@ -1,0 +1,17 @@
+{
+  "result": "PASS",
+  "paper_md_sha256": "1dc6c2c83c3167a58f5cdc4c384ed9887a33ada075895d35a573008491dd2f3c",
+  "table_states_checked": 15,
+  "state_column_values_checked": 45,
+  "state_costs_checked": 15,
+  "dot_bracket_lengths": [
+    15,
+    162,
+    137
+  ],
+  "dot_brackets_match_formal_literals": true,
+  "public_author_handle_only": true,
+  "modulo_separation_precision_corrected": true,
+  "root_dot_implication_precision_corrected": true,
+  "scope": "Static source/text/data comparison; no Lean rebuild or independent literature verification in this step."
+}

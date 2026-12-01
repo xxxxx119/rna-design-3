@@ -1,0 +1,4624 @@
+{
+  "scope": "UTF-8 text and recursively nested ZIP members; no binaries OCR, no secret values emitted.",
+  "archives": [
+    {
+      "archive": "RNA_DESIGN_3_LEAN_VERIFIED.zip",
+      "file_count": 311,
+      "file_bytes": 5479551,
+      "files": [
+        {
+          "path": "\u691c\u8a3c\u5831\u544a.md",
+          "bytes": 9059
+        },
+        {
+          "path": "\u518d\u73fe\u3068\u5f15\u304d\u7d99\u304e.md",
+          "bytes": 3687
+        },
+        {
+          "path": "evidence/a1-a2-axioms.log",
+          "bytes": 565
+        },
+        {
+          "path": "evidence/a1-a2-explicit.log",
+          "bytes": 13
+        },
+        {
+          "path": "evidence/baseline.log",
+          "bytes": 8033
+        },
+        {
+          "path": "evidence/build-three.log",
+          "bytes": 6982
+        },
+        {
+          "path": "evidence/cache.log",
+          "bytes": 13562
+        },
+        {
+          "path": "evidence/checkout-status.log",
+          "bytes": 63
+        },
+        {
+          "path": "evidence/color-transfer-audit.log",
+          "bytes": 725
+        },
+        {
+          "path": "evidence/final-axioms.log",
+          "bytes": 1002
+        },
+        {
+          "path": "evidence/finite/Finite.log",
+          "bytes": 389
+        },
+        {
+          "path": "evidence/finite/FiniteLookup.log",
+          "bytes": 400
+        },
+        {
+          "path": "evidence/finite/FiniteRoot00.log",
+          "bytes": 400
+        },
+        {
+          "path": "evidence/finite/FiniteRoot01.log",
+          "bytes": 400
+        },
+        {
+          "path": "evidence/finite/FiniteRoot02.log",
+          "bytes": 400
+        },
+        {
+          "path": "evidence/finite/FiniteRoot03.log",
+          "bytes": 400
+        },
+        {
+          "path": "evidence/finite/FiniteRoot04.log",
+          "bytes": 400
+        },
+        {
+          "path": "evidence/finite/FiniteRoot05.log",
+          "bytes": 400
+        },
+        {
+          "path": "evidence/finite/FiniteRoot06.log",
+          "bytes": 400
+        },
+        {
+          "path": "evidence/finite/FiniteRoot07.log",
+          "bytes": 400
+        },
+        {
+          "path": "evidence/finite/FiniteRoot08.log",
+          "bytes": 400
+        },
+        {
+          "path": "evidence/finite/FiniteRoot09.log",
+          "bytes": 400
+        },
+        {
+          "path": "evidence/finite/FiniteStack00.log",
+          "bytes": 402
+        },
+        {
+          "path": "evidence/finite/FiniteStack01.log",
+          "bytes": 402
+        },
+        {
+          "path": "evidence/finite/FiniteStack02.log",
+          "bytes": 402
+        },
+        {
+          "path": "evidence/finite/FiniteTerm00.log",
+          "bytes": 400
+        },
+        {
+          "path": "evidence/finite/FiniteTerm01.log",
+          "bytes": 400
+        },
+        {
+          "path": "evidence/finite/FiniteTerm02.log",
+          "bytes": 400
+        },
+        {
+          "path": "evidence/finite/FiniteTerm03.log",
+          "bytes": 400
+        },
+        {
+          "path": "evidence/finite/FiniteTerm04.log",
+          "bytes": 400
+        },
+        {
+          "path": "evidence/finite/FiniteTerm05.log",
+          "bytes": 400
+        },
+        {
+          "path": "evidence/finite/FiniteTerm06.log",
+          "bytes": 400
+        },
+        {
+          "path": "evidence/finite/FiniteTerm07.log",
+          "bytes": 400
+        },
+        {
+          "path": "evidence/finite/FiniteTerm08.log",
+          "bytes": 400
+        },
+        {
+          "path": "evidence/finite/FiniteTerm09.log",
+          "bytes": 400
+        },
+        {
+          "path": "evidence/finite/FiniteTerm10.log",
+          "bytes": 400
+        },
+        {
+          "path": "evidence/finite/FiniteTerm11.log",
+          "bytes": 400
+        },
+        {
+          "path": "evidence/finite/FiniteTerm12.log",
+          "bytes": 400
+        },
+        {
+          "path": "evidence/finite/FiniteTerm13.log",
+          "bytes": 400
+        },
+        {
+          "path": "evidence/finite/FiniteTerm14.log",
+          "bytes": 400
+        },
+        {
+          "path": "evidence/finite/FiniteTerm15.log",
+          "bytes": 400
+        },
+        {
+          "path": "evidence/finite/FiniteTerm16.log",
+          "bytes": 400
+        },
+        {
+          "path": "evidence/finite/FiniteVectors.log",
+          "bytes": 402
+        },
+        {
+          "path": "evidence/finite-axioms.log",
+          "bytes": 876
+        },
+        {
+          "path": "evidence/finite-provenance.json",
+          "bytes": 4979
+        },
+        {
+          "path": "evidence/generation.json",
+          "bytes": 16452
+        },
+        {
+          "path": "evidence/negative-cases-axioms.log",
+          "bytes": 1548
+        },
+        {
+          "path": "evidence/negative-cases-build.log",
+          "bytes": 823
+        },
+        {
+          "path": "evidence/negative-dp-axioms.log",
+          "bytes": 2351
+        },
+        {
+          "path": "evidence/negative-provenance.json",
+          "bytes": 1510
+        },
+        {
+          "path": "evidence/negative-trees-build.log",
+          "bytes": 107
+        },
+        {
+          "path": "evidence/pins.log",
+          "bytes": 677
+        },
+        {
+          "path": "evidence/release-build.log",
+          "bytes": 18095
+        },
+        {
+          "path": "evidence/replay-console.log",
+          "bytes": 683
+        },
+        {
+          "path": "evidence/replay-details.log",
+          "bytes": 9363
+        },
+        {
+          "path": "evidence/replay.json",
+          "bytes": 20059
+        },
+        {
+          "path": "evidence/source-integrity.json",
+          "bytes": 10316
+        },
+        {
+          "path": "evidence/statements.log",
+          "bytes": 2206
+        },
+        {
+          "path": "evidence/structure-audit.log",
+          "bytes": 570
+        },
+        {
+          "path": "formal/.github/workflows/ci.yml",
+          "bytes": 3328
+        },
+        {
+          "path": "formal/.github/workflows/clean-container-reproduction.yml",
+          "bytes": 2210
+        },
+        {
+          "path": "formal/.gitignore",
+          "bytes": 328
+        },
+        {
+          "path": "formal/.zenodo.json",
+          "bytes": 2308
+        },
+        {
+          "path": "formal/CITATION.cff",
+          "bytes": 1085
+        },
+        {
+          "path": "formal/docs/AT_MOST_TWO_AXIOM_AUDIT.md",
+          "bytes": 7527
+        },
+        {
+          "path": "formal/docs/AT_MOST_TWO_FINAL_STATEMENT_AUDIT.md",
+          "bytes": 4323
+        },
+        {
+          "path": "formal/docs/AT_MOST_TWO_FORMALIZATION_DESIGN.md",
+          "bytes": 2178
+        },
+        {
+          "path": "formal/docs/AT_MOST_TWO_FORMALIZATION_REPORT.md",
+          "bytes": 20483
+        },
+        {
+          "path": "formal/docs/AT_MOST_TWO_RELEASE_MANIFEST.md",
+          "bytes": 4318
+        },
+        {
+          "path": "formal/docs/AXIOM_AUDIT.md",
+          "bytes": 2813
+        },
+        {
+          "path": "formal/docs/CANONICAL_AT_MOST_TWO_PROOF.md",
+          "bytes": 10226
+        },
+        {
+          "path": "formal/docs/CANONICAL_AT_MOST_TWO_PROOF_SHA256.txt",
+          "bytes": 97
+        },
+        {
+          "path": "formal/docs/CANONICAL_PROOF.md",
+          "bytes": 40826
+        },
+        {
+          "path": "formal/docs/CANONICAL_PROOF_SHA256.txt",
+          "bytes": 85
+        },
+        {
+          "path": "formal/docs/DESIGN_DECISIONS.md",
+          "bytes": 5214
+        },
+        {
+          "path": "formal/docs/FINAL_AXIOM_AUDIT.md",
+          "bytes": 3825
+        },
+        {
+          "path": "formal/docs/FINAL_AXIOM_OUTPUTS.txt",
+          "bytes": 12127
+        },
+        {
+          "path": "formal/docs/final_dependency_closure.txt",
+          "bytes": 1201
+        },
+        {
+          "path": "formal/docs/FINAL_FORMAL_BUILD.log",
+          "bytes": 220349
+        },
+        {
+          "path": "formal/docs/FINAL_HANDWRITTEN_TOKEN_AUDIT.txt",
+          "bytes": 123
+        },
+        {
+          "path": "formal/docs/FINAL_RELEASE_MANIFEST.md",
+          "bytes": 6323
+        },
+        {
+          "path": "formal/docs/FINAL_SOURCE_INTEGRITY_AUDIT.txt",
+          "bytes": 836
+        },
+        {
+          "path": "formal/docs/FINAL_STATEMENT_AUDIT.md",
+          "bytes": 5231
+        },
+        {
+          "path": "formal/docs/FINAL_THEOREM_PRINT.txt",
+          "bytes": 619
+        },
+        {
+          "path": "formal/docs/FORMALIZATION_BLUEPRINT.md",
+          "bytes": 18688
+        },
+        {
+          "path": "formal/docs/FORMALIZATION_METRICS.md",
+          "bytes": 8906
+        },
+        {
+          "path": "formal/docs/MILESTONE_1_REPORT.md",
+          "bytes": 6073
+        },
+        {
+          "path": "formal/docs/MILESTONE_2_AXIOM_AUDIT.md",
+          "bytes": 2560
+        },
+        {
+          "path": "formal/docs/MILESTONE_2_BASE_COMMIT.txt",
+          "bytes": 41
+        },
+        {
+          "path": "formal/docs/MILESTONE_2_DESIGN_DECISIONS.md",
+          "bytes": 5177
+        },
+        {
+          "path": "formal/docs/MILESTONE_2_REPORT.md",
+          "bytes": 13949
+        },
+        {
+          "path": "formal/docs/MILESTONE_3_ASSEMBLY_DESIGN.md",
+          "bytes": 8332
+        },
+        {
+          "path": "formal/docs/MILESTONE_3_AXIOM_AUDIT.md",
+          "bytes": 1928
+        },
+        {
+          "path": "formal/docs/MILESTONE_3_BASE_COMMIT.txt",
+          "bytes": 41
+        },
+        {
+          "path": "formal/docs/MILESTONE_3_REPORT.md",
+          "bytes": 11342
+        },
+        {
+          "path": "formal/docs/MILESTONE_4_AXIOM_AUDIT.md",
+          "bytes": 2942
+        },
+        {
+          "path": "formal/docs/MILESTONE_4_BASE_COMMIT.txt",
+          "bytes": 41
+        },
+        {
+          "path": "formal/docs/MILESTONE_4_PREFIX_BALANCE_DESIGN.md",
+          "bytes": 3803
+        },
+        {
+          "path": "formal/docs/MILESTONE_4_REPORT.md",
+          "bytes": 21102
+        },
+        {
+          "path": "formal/docs/MILESTONE_4_SEQUENCE_DESIGN.md",
+          "bytes": 4973
+        },
+        {
+          "path": "formal/docs/MILESTONE_5_BASE_COMMIT.txt",
+          "bytes": 41
+        },
+        {
+          "path": "formal/docs/MILESTONE_5_PROOF_DESIGN.md",
+          "bytes": 9529
+        },
+        {
+          "path": "formal/docs/MILESTONE_5_REPORT.md",
+          "bytes": 11256
+        },
+        {
+          "path": "formal/docs/MODEL_FIDELITY_AUDIT.md",
+          "bytes": 21992
+        },
+        {
+          "path": "formal/docs/PUBLIC_REPOSITORY_REPRODUCTION.md",
+          "bytes": 3084
+        },
+        {
+          "path": "formal/docs/PUBLICATION_RELEASE_BUILD.log",
+          "bytes": 204528
+        },
+        {
+          "path": "formal/docs/PUBLICATION_RELEASE_METRICS.md",
+          "bytes": 10912
+        },
+        {
+          "path": "formal/docs/THEOREM_CLOSURE_BASELINE.sha256",
+          "bytes": 4237
+        },
+        {
+          "path": "formal/docs/THEOREM_CLOSURE_IDENTITY_REPORT.md",
+          "bytes": 10882
+        },
+        {
+          "path": "formal/docs/track_b_reference/COMPLETE_HELIX_TRANSITIONS.md",
+          "bytes": 6733
+        },
+        {
+          "path": "formal/docs/track_b_reference/COMPLETE_LOOP_ALLOCATIONS.md",
+          "bytes": 7658
+        },
+        {
+          "path": "formal/docs/track_b_reference/MODEL_LOCK.md",
+          "bytes": 5400
+        },
+        {
+          "path": "formal/docs/track_b_reference/SHA256SUMS.txt",
+          "bytes": 540
+        },
+        {
+          "path": "formal/docs/track_b_reference/STATE_DEFINITION.md",
+          "bytes": 8830
+        },
+        {
+          "path": "formal/docs/track_b_reference/TRACK_B_FINAL_REPORT.md",
+          "bytes": 11461
+        },
+        {
+          "path": "formal/docs/track_b_reference/TWO_SHORT_HELIX_THEOREM.md",
+          "bytes": 9419
+        },
+        {
+          "path": "formal/input/counterexamples_minimal_modulus_8.json",
+          "bytes": 1196
+        },
+        {
+          "path": "formal/input/m8_22_palette_certificate.json",
+          "bytes": 7092
+        },
+        {
+          "path": "formal/input/m8_22_palette_transition_certificate.json",
+          "bytes": 570774
+        },
+        {
+          "path": "formal/input/RNA_DESIGN_3_RECONCILED_20261130.zip",
+          "bytes": 186554
+        },
+        {
+          "path": "formal/lake-manifest.json",
+          "bytes": 3166
+        },
+        {
+          "path": "formal/lakefile.toml",
+          "bytes": 499
+        },
+        {
+          "path": "formal/lean-toolchain",
+          "bytes": 29
+        },
+        {
+          "path": "formal/LICENSE",
+          "bytes": 11358
+        },
+        {
+          "path": "formal/LICENSES/CC-BY-4.0.txt",
+          "bytes": 18657
+        },
+        {
+          "path": "formal/LICENSES/OFL-1.1.txt",
+          "bytes": 5181
+        },
+        {
+          "path": "formal/LICENSES.md",
+          "bytes": 2407
+        },
+        {
+          "path": "formal/paper/ARXIV_METADATA.md",
+          "bytes": 2739
+        },
+        {
+          "path": "formal/paper/check_dot_bracket_literals.py",
+          "bytes": 1955
+        },
+        {
+          "path": "formal/paper/Designability_of_RNA_Targets_with_Up_to_Two_Length_2_Helices.pdf",
+          "bytes": 300173
+        },
+        {
+          "path": "formal/paper/Designability_of_RNA_Targets_with_Up_to_Two_Length_2_Helices.tex",
+          "bytes": 136930
+        },
+        {
+          "path": "formal/paper/docs/CITATION_AUDIT.md",
+          "bytes": 2521
+        },
+        {
+          "path": "formal/paper/docs/FINAL_EXAMPLE_VERIFICATION.md",
+          "bytes": 3508
+        },
+        {
+          "path": "formal/paper/docs/FINAL_MANUSCRIPT_SOURCE_VALIDATION.txt",
+          "bytes": 1730
+        },
+        {
+          "path": "formal/paper/docs/FINAL_PDF_CONTENT_STABILITY.txt",
+          "bytes": 653
+        },
+        {
+          "path": "formal/paper/docs/INPUT_PROVENANCE.md",
+          "bytes": 2570
+        },
+        {
+          "path": "formal/paper/docs/PDF_VISUAL_INSPECTION.md",
+          "bytes": 2663
+        },
+        {
+          "path": "formal/paper/DOT_BRACKET_LITERAL_AUDIT.txt",
+          "bytes": 619
+        },
+        {
+          "path": "formal/paper/EXAMPLE_VERIFICATION.txt",
+          "bytes": 716
+        },
+        {
+          "path": "formal/paper/FINAL_CLAUDE_REVIEW.md",
+          "bytes": 9270
+        },
+        {
+          "path": "formal/paper/FINAL_REVISION_CHANGELOG.md",
+          "bytes": 20625
+        },
+        {
+          "path": "formal/paper/fonts/LICENSE.txt",
+          "bytes": 5181
+        },
+        {
+          "path": "formal/paper/fonts/README.md",
+          "bytes": 1122
+        },
+        {
+          "path": "formal/paper/fonts/STIXGeneral.otf",
+          "bytes": 369156
+        },
+        {
+          "path": "formal/paper/fonts/STIXGeneralBol.otf",
+          "bytes": 186612
+        },
+        {
+          "path": "formal/paper/fonts/STIXGeneralBolIta.otf",
+          "bytes": 143764
+        },
+        {
+          "path": "formal/paper/fonts/STIXGeneralItalic.otf",
+          "bytes": 141844
+        },
+        {
+          "path": "formal/paper/generated/publication_example_literals.tex",
+          "bytes": 230
+        },
+        {
+          "path": "formal/paper/NOVELTY_ATTRIBUTION_AUDIT.md",
+          "bytes": 5198
+        },
+        {
+          "path": "formal/paper/paper_listings/01_core_model.lean",
+          "bytes": 1391
+        },
+        {
+          "path": "formal/paper/paper_listings/02_helix_target_class.lean",
+          "bytes": 3009
+        },
+        {
+          "path": "formal/paper/paper_listings/03_public_theorem.lean",
+          "bytes": 467
+        },
+        {
+          "path": "formal/paper/paper_listings/LEAN_LISTING_CHECKS.md",
+          "bytes": 3397
+        },
+        {
+          "path": "formal/paper/paper_listings/PaperLeanListingAudit.lean",
+          "bytes": 1182
+        },
+        {
+          "path": "formal/paper/paper_listings/SOURCE_MAP.tsv",
+          "bytes": 9351
+        },
+        {
+          "path": "formal/paper/README.md",
+          "bytes": 4976
+        },
+        {
+          "path": "formal/paper/RESPONSE_TO_FINAL_CLAUDE_REVIEW.md",
+          "bytes": 12787
+        },
+        {
+          "path": "formal/paper/scripts/ExportPublicationExampleLiterals.lean",
+          "bytes": 649
+        },
+        {
+          "path": "formal/paper/scripts/extract_paper_lean_listings.py",
+          "bytes": 10405
+        },
+        {
+          "path": "formal/paper/scripts/validate_manuscript_sources.sh",
+          "bytes": 7425
+        },
+        {
+          "path": "formal/paper/SHA256SUMS.txt",
+          "bytes": 3865
+        },
+        {
+          "path": "formal/paper/supplement/AT_MOST_TWO_AXIOM_AUDIT.md",
+          "bytes": 7527
+        },
+        {
+          "path": "formal/paper/supplement/AT_MOST_TWO_FINAL_STATEMENT_AUDIT.md",
+          "bytes": 4323
+        },
+        {
+          "path": "formal/paper/supplement/CANONICAL_AT_MOST_TWO_PROOF.md",
+          "bytes": 10226
+        },
+        {
+          "path": "formal/paper/supplement/CLAUDE_FIDELITY_AUDIT_REPORT.md",
+          "bytes": 29681
+        },
+        {
+          "path": "formal/paper/TERMINOLOGY_NOTES.md",
+          "bytes": 2208
+        },
+        {
+          "path": "formal/paper/verify_examples.py",
+          "bytes": 11865
+        },
+        {
+          "path": "formal/README.md",
+          "bytes": 7227
+        },
+        {
+          "path": "formal/RELEASE_NOTES.md",
+          "bytes": 3199
+        },
+        {
+          "path": "formal/reproducibility/Dockerfile",
+          "bytes": 1615
+        },
+        {
+          "path": "formal/reproducibility/README.md",
+          "bytes": 1411
+        },
+        {
+          "path": "formal/RNA/Alphabet.lean",
+          "bytes": 3224
+        },
+        {
+          "path": "formal/RNA/AtMostThree/ColorTransfer.lean",
+          "bytes": 4559
+        },
+        {
+          "path": "formal/RNA/AtMostThree/Concrete.lean",
+          "bytes": 4749
+        },
+        {
+          "path": "formal/RNA/AtMostThree/Concrete137.lean",
+          "bytes": 10040
+        },
+        {
+          "path": "formal/RNA/AtMostThree/Concrete15.lean",
+          "bytes": 1591
+        },
+        {
+          "path": "formal/RNA/AtMostThree/Concrete162.lean",
+          "bytes": 11802
+        },
+        {
+          "path": "formal/RNA/AtMostThree/ConcreteOrder.lean",
+          "bytes": 1077
+        },
+        {
+          "path": "formal/RNA/AtMostThree/ConcreteRows.lean",
+          "bytes": 3528
+        },
+        {
+          "path": "formal/RNA/AtMostThree/ConcreteTree137.lean",
+          "bytes": 38043
+        },
+        {
+          "path": "formal/RNA/AtMostThree/ConcreteTree15.lean",
+          "bytes": 5417
+        },
+        {
+          "path": "formal/RNA/AtMostThree/ConcreteTree162.lean",
+          "bytes": 45237
+        },
+        {
+          "path": "formal/RNA/AtMostThree/Designability.lean",
+          "bytes": 1207
+        },
+        {
+          "path": "formal/RNA/AtMostThree/Finite.lean",
+          "bytes": 330
+        },
+        {
+          "path": "formal/RNA/AtMostThree/FiniteCheck.lean",
+          "bytes": 4774
+        },
+        {
+          "path": "formal/RNA/AtMostThree/FiniteData.lean",
+          "bytes": 3911
+        },
+        {
+          "path": "formal/RNA/AtMostThree/FiniteLookup.lean",
+          "bytes": 202213
+        },
+        {
+          "path": "formal/RNA/AtMostThree/FiniteRoot00.lean",
+          "bytes": 7949
+        },
+        {
+          "path": "formal/RNA/AtMostThree/FiniteRoot01.lean",
+          "bytes": 8216
+        },
+        {
+          "path": "formal/RNA/AtMostThree/FiniteRoot02.lean",
+          "bytes": 8605
+        },
+        {
+          "path": "formal/RNA/AtMostThree/FiniteRoot03.lean",
+          "bytes": 8718
+        },
+        {
+          "path": "formal/RNA/AtMostThree/FiniteRoot04.lean",
+          "bytes": 8877
+        },
+        {
+          "path": "formal/RNA/AtMostThree/FiniteRoot05.lean",
+          "bytes": 9175
+        },
+        {
+          "path": "formal/RNA/AtMostThree/FiniteRoot06.lean",
+          "bytes": 9164
+        },
+        {
+          "path": "formal/RNA/AtMostThree/FiniteRoot07.lean",
+          "bytes": 9166
+        },
+        {
+          "path": "formal/RNA/AtMostThree/FiniteRoot08.lean",
+          "bytes": 9159
+        },
+        {
+          "path": "formal/RNA/AtMostThree/FiniteRoot09.lean",
+          "bytes": 3071
+        },
+        {
+          "path": "formal/RNA/AtMostThree/FiniteStack00.lean",
+          "bytes": 10209
+        },
+        {
+          "path": "formal/RNA/AtMostThree/FiniteStack01.lean",
+          "bytes": 10536
+        },
+        {
+          "path": "formal/RNA/AtMostThree/FiniteStack02.lean",
+          "bytes": 6303
+        },
+        {
+          "path": "formal/RNA/AtMostThree/FiniteTerm00.lean",
+          "bytes": 34615
+        },
+        {
+          "path": "formal/RNA/AtMostThree/FiniteTerm01.lean",
+          "bytes": 36028
+        },
+        {
+          "path": "formal/RNA/AtMostThree/FiniteTerm02.lean",
+          "bytes": 36173
+        },
+        {
+          "path": "formal/RNA/AtMostThree/FiniteTerm03.lean",
+          "bytes": 36128
+        },
+        {
+          "path": "formal/RNA/AtMostThree/FiniteTerm04.lean",
+          "bytes": 35570
+        },
+        {
+          "path": "formal/RNA/AtMostThree/FiniteTerm05.lean",
+          "bytes": 36888
+        },
+        {
+          "path": "formal/RNA/AtMostThree/FiniteTerm06.lean",
+          "bytes": 37494
+        },
+        {
+          "path": "formal/RNA/AtMostThree/FiniteTerm07.lean",
+          "bytes": 37619
+        },
+        {
+          "path": "formal/RNA/AtMostThree/FiniteTerm08.lean",
+          "bytes": 37387
+        },
+        {
+          "path": "formal/RNA/AtMostThree/FiniteTerm09.lean",
+          "bytes": 37352
+        },
+        {
+          "path": "formal/RNA/AtMostThree/FiniteTerm10.lean",
+          "bytes": 37832
+        },
+        {
+          "path": "formal/RNA/AtMostThree/FiniteTerm11.lean",
+          "bytes": 37302
+        },
+        {
+          "path": "formal/RNA/AtMostThree/FiniteTerm12.lean",
+          "bytes": 37090
+        },
+        {
+          "path": "formal/RNA/AtMostThree/FiniteTerm13.lean",
+          "bytes": 37820
+        },
+        {
+          "path": "formal/RNA/AtMostThree/FiniteTerm14.lean",
+          "bytes": 37159
+        },
+        {
+          "path": "formal/RNA/AtMostThree/FiniteTerm15.lean",
+          "bytes": 36718
+        },
+        {
+          "path": "formal/RNA/AtMostThree/FiniteTerm16.lean",
+          "bytes": 20720
+        },
+        {
+          "path": "formal/RNA/AtMostThree/FiniteVectors.lean",
+          "bytes": 11283
+        },
+        {
+          "path": "formal/RNA/AtMostThree/Grammar.lean",
+          "bytes": 8010
+        },
+        {
+          "path": "formal/RNA/AtMostThree/GrammarCoverage.lean",
+          "bytes": 7639
+        },
+        {
+          "path": "formal/RNA/AtMostThree/GrammarInduction.lean",
+          "bytes": 4444
+        },
+        {
+          "path": "formal/RNA/AtMostThree/Minimum.lean",
+          "bytes": 2924
+        },
+        {
+          "path": "formal/RNA/AtMostThree/NegativeBridge.lean",
+          "bytes": 6663
+        },
+        {
+          "path": "formal/RNA/AtMostThree/NegativeCases.lean",
+          "bytes": 252
+        },
+        {
+          "path": "formal/RNA/AtMostThree/NegativeDP.lean",
+          "bytes": 5468
+        },
+        {
+          "path": "formal/RNA/AtMostThree/NegativeDPSemantics.lean",
+          "bytes": 1067
+        },
+        {
+          "path": "formal/RNA/AtMostThree/NegativeMod1.lean",
+          "bytes": 838
+        },
+        {
+          "path": "formal/RNA/AtMostThree/NegativeMod2.lean",
+          "bytes": 3390
+        },
+        {
+          "path": "formal/RNA/AtMostThree/NegativeMod3.lean",
+          "bytes": 3712
+        },
+        {
+          "path": "formal/RNA/AtMostThree/NegativeMod4.lean",
+          "bytes": 4103
+        },
+        {
+          "path": "formal/RNA/AtMostThree/NegativeMod5.lean",
+          "bytes": 5406
+        },
+        {
+          "path": "formal/RNA/AtMostThree/NegativeMod6.lean",
+          "bytes": 8328
+        },
+        {
+          "path": "formal/RNA/AtMostThree/NegativeMod7.lean",
+          "bytes": 21850
+        },
+        {
+          "path": "formal/RNA/AtMostThree/NegativeTrees.lean",
+          "bytes": 3137
+        },
+        {
+          "path": "formal/RNA/AtMostThree/Ports.lean",
+          "bytes": 820
+        },
+        {
+          "path": "formal/RNA/AtMostThree/Structure.lean",
+          "bytes": 5595
+        },
+        {
+          "path": "formal/RNA/AtMostThree/StructurePorts.lean",
+          "bytes": 6111
+        },
+        {
+          "path": "formal/RNA/AtMostThree/TargetClass.lean",
+          "bytes": 1207
+        },
+        {
+          "path": "formal/RNA/AtMostTwoShort/AxiomAudit.lean",
+          "bytes": 2625
+        },
+        {
+          "path": "formal/RNA/AtMostTwoShort/Designability.lean",
+          "bytes": 5827
+        },
+        {
+          "path": "formal/RNA/AtMostTwoShort/Examples.lean",
+          "bytes": 32666
+        },
+        {
+          "path": "formal/RNA/AtMostTwoShort/GlobalColoring.lean",
+          "bytes": 10979
+        },
+        {
+          "path": "formal/RNA/AtMostTwoShort/Interface.lean",
+          "bytes": 8065
+        },
+        {
+          "path": "formal/RNA/AtMostTwoShort/PublicationExamples.lean",
+          "bytes": 21668
+        },
+        {
+          "path": "formal/RNA/AtMostTwoShort/PublicationExamplesAxiomAudit.lean",
+          "bytes": 2007
+        },
+        {
+          "path": "formal/RNA/AtMostTwoShort/ResourceAllocations.lean",
+          "bytes": 28957
+        },
+        {
+          "path": "formal/RNA/AtMostTwoShort/ResourceCertificate.lean",
+          "bytes": 5666
+        },
+        {
+          "path": "formal/RNA/AtMostTwoShort/ResourceRoot.lean",
+          "bytes": 26705
+        },
+        {
+          "path": "formal/RNA/AtMostTwoShort/ShortCount.lean",
+          "bytes": 16676
+        },
+        {
+          "path": "formal/RNA/AtMostTwoShort/SubtreeConstruction.lean",
+          "bytes": 16408
+        },
+        {
+          "path": "formal/RNA/AtMostTwoShort/TargetClass.lean",
+          "bytes": 6422
+        },
+        {
+          "path": "formal/RNA/AtMostTwoShort/Transfers.lean",
+          "bytes": 19949
+        },
+        {
+          "path": "formal/RNA/AtomicDesign.lean",
+          "bytes": 34114
+        },
+        {
+          "path": "formal/RNA/AxiomAudit.lean",
+          "bytes": 1260
+        },
+        {
+          "path": "formal/RNA/Color.lean",
+          "bytes": 7315
+        },
+        {
+          "path": "formal/RNA/Coloring.lean",
+          "bytes": 10009
+        },
+        {
+          "path": "formal/RNA/Endpoint.lean",
+          "bytes": 21678
+        },
+        {
+          "path": "formal/RNA/Examples.lean",
+          "bytes": 3460
+        },
+        {
+          "path": "formal/RNA/FinalAxiomAudit.lean",
+          "bytes": 2848
+        },
+        {
+          "path": "formal/RNA/GlobalColoring.lean",
+          "bytes": 9279
+        },
+        {
+          "path": "formal/RNA/GlobalSequence.lean",
+          "bytes": 6074
+        },
+        {
+          "path": "formal/RNA/Helix.lean",
+          "bytes": 11832
+        },
+        {
+          "path": "formal/RNA/HelixPartition.lean",
+          "bytes": 32175
+        },
+        {
+          "path": "formal/RNA/HelixSubtree.lean",
+          "bytes": 36854
+        },
+        {
+          "path": "formal/RNA/HelixTransfer.lean",
+          "bytes": 29335
+        },
+        {
+          "path": "formal/RNA/HelixTransferBridge.lean",
+          "bytes": 16763
+        },
+        {
+          "path": "formal/RNA/IntervalTree.lean",
+          "bytes": 13306
+        },
+        {
+          "path": "formal/RNA/LevelImbalance.lean",
+          "bytes": 13393
+        },
+        {
+          "path": "formal/RNA/LocalAllocations.lean",
+          "bytes": 52656
+        },
+        {
+          "path": "formal/RNA/MatchingPartner.lean",
+          "bytes": 5423
+        },
+        {
+          "path": "formal/RNA/Milestone2AxiomAudit.lean",
+          "bytes": 1746
+        },
+        {
+          "path": "formal/RNA/Milestone2Examples.lean",
+          "bytes": 9944
+        },
+        {
+          "path": "formal/RNA/Milestone3AxiomAudit.lean",
+          "bytes": 822
+        },
+        {
+          "path": "formal/RNA/Milestone3Examples.lean",
+          "bytes": 25499
+        },
+        {
+          "path": "formal/RNA/Milestone3Local.lean",
+          "bytes": 15377
+        },
+        {
+          "path": "formal/RNA/Milestone4AxiomAudit.lean",
+          "bytes": 1475
+        },
+        {
+          "path": "formal/RNA/Milestone4Examples.lean",
+          "bytes": 37884
+        },
+        {
+          "path": "formal/RNA/Milestone5Examples.lean",
+          "bytes": 14753
+        },
+        {
+          "path": "formal/RNA/Motifs.lean",
+          "bytes": 3594
+        },
+        {
+          "path": "formal/RNA/NoTie.lean",
+          "bytes": 3062
+        },
+        {
+          "path": "formal/RNA/OneShortHelixDesignability.lean",
+          "bytes": 1577
+        },
+        {
+          "path": "formal/RNA/PairedRestriction.lean",
+          "bytes": 35337
+        },
+        {
+          "path": "formal/RNA/PairingInventory.lean",
+          "bytes": 41178
+        },
+        {
+          "path": "formal/RNA/PositionRole.lean",
+          "bytes": 8070
+        },
+        {
+          "path": "formal/RNA/PrefixBalance.lean",
+          "bytes": 24075
+        },
+        {
+          "path": "formal/RNA/Saturable.lean",
+          "bytes": 32418
+        },
+        {
+          "path": "formal/RNA/SaturatedUniqueness.lean",
+          "bytes": 58236
+        },
+        {
+          "path": "formal/RNA/SequenceAssignment.lean",
+          "bytes": 16121
+        },
+        {
+          "path": "formal/RNA/SequenceCertificate.lean",
+          "bytes": 11245
+        },
+        {
+          "path": "formal/RNA/Statement.lean",
+          "bytes": 709
+        },
+        {
+          "path": "formal/RNA/Structure.lean",
+          "bytes": 12809
+        },
+        {
+          "path": "formal/RNA/StructureOperations.lean",
+          "bytes": 57627
+        },
+        {
+          "path": "formal/RNA/StructureTransport.lean",
+          "bytes": 14251
+        },
+        {
+          "path": "formal/RNA/SubtreeColoring.lean",
+          "bytes": 23654
+        },
+        {
+          "path": "formal/RNA/SubtreeConstruction.lean",
+          "bytes": 12533
+        },
+        {
+          "path": "formal/RNA/TargetClass.lean",
+          "bytes": 2114
+        },
+        {
+          "path": "formal/RNA/TiedCompetitor.lean",
+          "bytes": 4414
+        },
+        {
+          "path": "formal/RNA/Word.lean",
+          "bytes": 4524
+        },
+        {
+          "path": "formal/RNA.lean",
+          "bytes": 1916
+        },
+        {
+          "path": "formal/scripts/audit_handwritten_lean_tokens.py",
+          "bytes": 3829
+        },
+        {
+          "path": "formal/scripts/audit_source_integrity.py",
+          "bytes": 5178
+        },
+        {
+          "path": "formal/scripts/measure_formalization.py",
+          "bytes": 14805
+        },
+        {
+          "path": "formal/tools/audit_declarations.py",
+          "bytes": 1841
+        },
+        {
+          "path": "formal/tools/check_statements.lean",
+          "bytes": 1620
+        },
+        {
+          "path": "formal/tools/generate_concrete_targets.py",
+          "bytes": 6326
+        },
+        {
+          "path": "formal/tools/generate_finite_data.py",
+          "bytes": 3600
+        },
+        {
+          "path": "formal/tools/generate_finite_rows.py",
+          "bytes": 8533
+        },
+        {
+          "path": "formal/tools/generate_negative_cases.py",
+          "bytes": 4079
+        },
+        {
+          "path": "formal/tools/generate_negative_trees.py",
+          "bytes": 2507
+        },
+        {
+          "path": "formal/tools/verify_generation.py",
+          "bytes": 6011
+        },
+        {
+          "path": "SHA256SUMS.txt",
+          "bytes": 32108
+        }
+      ],
+      "findings": [
+        {
+          "path": "evidence/finite/Finite.log",
+          "kind": "windows_personal_path",
+          "count": 3,
+          "lines": [
+            1,
+            2
+          ],
+          "sensitive_candidate": false
+        },
+        {
+          "path": "evidence/finite/FiniteLookup.log",
+          "kind": "windows_personal_path",
+          "count": 3,
+          "lines": [
+            1,
+            2
+          ],
+          "sensitive_candidate": false
+        },
+        {
+          "path": "evidence/finite/FiniteRoot00.log",
+          "kind": "windows_personal_path",
+          "count": 3,
+          "lines": [
+            1,
+            2
+          ],
+          "sensitive_candidate": false
+        },
+        {
+          "path": "evidence/finite/FiniteRoot01.log",
+          "kind": "windows_personal_path",
+          "count": 3,
+          "lines": [
+            1,
+            2
+          ],
+          "sensitive_candidate": false
+        },
+        {
+          "path": "evidence/finite/FiniteRoot02.log",
+          "kind": "windows_personal_path",
+          "count": 3,
+          "lines": [
+            1,
+            2
+          ],
+          "sensitive_candidate": false
+        },
+        {
+          "path": "evidence/finite/FiniteRoot03.log",
+          "kind": "windows_personal_path",
+          "count": 3,
+          "lines": [
+            1,
+            2
+          ],
+          "sensitive_candidate": false
+        },
+        {
+          "path": "evidence/finite/FiniteRoot04.log",
+          "kind": "windows_personal_path",
+          "count": 3,
+          "lines": [
+            1,
+            2
+          ],
+          "sensitive_candidate": false
+        },
+        {
+          "path": "evidence/finite/FiniteRoot05.log",
+          "kind": "windows_personal_path",
+          "count": 3,
+          "lines": [
+            1,
+            2
+          ],
+          "sensitive_candidate": false
+        },
+        {
+          "path": "evidence/finite/FiniteRoot06.log",
+          "kind": "windows_personal_path",
+          "count": 3,
+          "lines": [
+            1,
+            2
+          ],
+          "sensitive_candidate": false
+        },
+        {
+          "path": "evidence/finite/FiniteRoot07.log",
+          "kind": "windows_personal_path",
+          "count": 3,
+          "lines": [
+            1,
+            2
+          ],
+          "sensitive_candidate": false
+        },
+        {
+          "path": "evidence/finite/FiniteRoot08.log",
+          "kind": "windows_personal_path",
+          "count": 3,
+          "lines": [
+            1,
+            2
+          ],
+          "sensitive_candidate": false
+        },
+        {
+          "path": "evidence/finite/FiniteRoot09.log",
+          "kind": "windows_personal_path",
+          "count": 3,
+          "lines": [
+            1,
+            2
+          ],
+          "sensitive_candidate": false
+        },
+        {
+          "path": "evidence/finite/FiniteStack00.log",
+          "kind": "windows_personal_path",
+          "count": 3,
+          "lines": [
+            1,
+            2
+          ],
+          "sensitive_candidate": false
+        },
+        {
+          "path": "evidence/finite/FiniteStack01.log",
+          "kind": "windows_personal_path",
+          "count": 3,
+          "lines": [
+            1,
+            2
+          ],
+          "sensitive_candidate": false
+        },
+        {
+          "path": "evidence/finite/FiniteStack02.log",
+          "kind": "windows_personal_path",
+          "count": 3,
+          "lines": [
+            1,
+            2
+          ],
+          "sensitive_candidate": false
+        },
+        {
+          "path": "evidence/finite/FiniteTerm00.log",
+          "kind": "windows_personal_path",
+          "count": 3,
+          "lines": [
+            1,
+            2
+          ],
+          "sensitive_candidate": false
+        },
+        {
+          "path": "evidence/finite/FiniteTerm01.log",
+          "kind": "windows_personal_path",
+          "count": 3,
+          "lines": [
+            1,
+            2
+          ],
+          "sensitive_candidate": false
+        },
+        {
+          "path": "evidence/finite/FiniteTerm02.log",
+          "kind": "windows_personal_path",
+          "count": 3,
+          "lines": [
+            1,
+            2
+          ],
+          "sensitive_candidate": false
+        },
+        {
+          "path": "evidence/finite/FiniteTerm03.log",
+          "kind": "windows_personal_path",
+          "count": 3,
+          "lines": [
+            1,
+            2
+          ],
+          "sensitive_candidate": false
+        },
+        {
+          "path": "evidence/finite/FiniteTerm04.log",
+          "kind": "windows_personal_path",
+          "count": 3,
+          "lines": [
+            1,
+            2
+          ],
+          "sensitive_candidate": false
+        },
+        {
+          "path": "evidence/finite/FiniteTerm05.log",
+          "kind": "windows_personal_path",
+          "count": 3,
+          "lines": [
+            1,
+            2
+          ],
+          "sensitive_candidate": false
+        },
+        {
+          "path": "evidence/finite/FiniteTerm06.log",
+          "kind": "windows_personal_path",
+          "count": 3,
+          "lines": [
+            1,
+            2
+          ],
+          "sensitive_candidate": false
+        },
+        {
+          "path": "evidence/finite/FiniteTerm07.log",
+          "kind": "windows_personal_path",
+          "count": 3,
+          "lines": [
+            1,
+            2
+          ],
+          "sensitive_candidate": false
+        },
+        {
+          "path": "evidence/finite/FiniteTerm08.log",
+          "kind": "windows_personal_path",
+          "count": 3,
+          "lines": [
+            1,
+            2
+          ],
+          "sensitive_candidate": false
+        },
+        {
+          "path": "evidence/finite/FiniteTerm09.log",
+          "kind": "windows_personal_path",
+          "count": 3,
+          "lines": [
+            1,
+            2
+          ],
+          "sensitive_candidate": false
+        },
+        {
+          "path": "evidence/finite/FiniteTerm10.log",
+          "kind": "windows_personal_path",
+          "count": 3,
+          "lines": [
+            1,
+            2
+          ],
+          "sensitive_candidate": false
+        },
+        {
+          "path": "evidence/finite/FiniteTerm11.log",
+          "kind": "windows_personal_path",
+          "count": 3,
+          "lines": [
+            1,
+            2
+          ],
+          "sensitive_candidate": false
+        },
+        {
+          "path": "evidence/finite/FiniteTerm12.log",
+          "kind": "windows_personal_path",
+          "count": 3,
+          "lines": [
+            1,
+            2
+          ],
+          "sensitive_candidate": false
+        },
+        {
+          "path": "evidence/finite/FiniteTerm13.log",
+          "kind": "windows_personal_path",
+          "count": 3,
+          "lines": [
+            1,
+            2
+          ],
+          "sensitive_candidate": false
+        },
+        {
+          "path": "evidence/finite/FiniteTerm14.log",
+          "kind": "windows_personal_path",
+          "count": 3,
+          "lines": [
+            1,
+            2
+          ],
+          "sensitive_candidate": false
+        },
+        {
+          "path": "evidence/finite/FiniteTerm15.log",
+          "kind": "windows_personal_path",
+          "count": 3,
+          "lines": [
+            1,
+            2
+          ],
+          "sensitive_candidate": false
+        },
+        {
+          "path": "evidence/finite/FiniteTerm16.log",
+          "kind": "windows_personal_path",
+          "count": 3,
+          "lines": [
+            1,
+            2
+          ],
+          "sensitive_candidate": false
+        },
+        {
+          "path": "evidence/finite/FiniteVectors.log",
+          "kind": "windows_personal_path",
+          "count": 3,
+          "lines": [
+            1,
+            2
+          ],
+          "sensitive_candidate": false
+        },
+        {
+          "path": "evidence/pins.log",
+          "kind": "windows_personal_path",
+          "count": 3,
+          "lines": [
+            4,
+            5,
+            6
+          ],
+          "sensitive_candidate": false
+        },
+        {
+          "path": "formal/docs/AT_MOST_TWO_RELEASE_MANIFEST.md",
+          "kind": "unix_user_path",
+          "count": 1,
+          "lines": [
+            86
+          ],
+          "sensitive_candidate": false
+        },
+        {
+          "path": "formal/docs/AXIOM_AUDIT.md",
+          "kind": "unix_user_path",
+          "count": 1,
+          "lines": [
+            6
+          ],
+          "sensitive_candidate": false
+        },
+        {
+          "path": "formal/docs/FINAL_RELEASE_MANIFEST.md",
+          "kind": "unix_user_path",
+          "count": 3,
+          "lines": [
+            109,
+            126,
+            130
+          ],
+          "sensitive_candidate": false
+        },
+        {
+          "path": "formal/docs/FORMALIZATION_METRICS.md",
+          "kind": "unix_user_path",
+          "count": 1,
+          "lines": [
+            19
+          ],
+          "sensitive_candidate": false
+        },
+        {
+          "path": "formal/docs/MILESTONE_1_REPORT.md",
+          "kind": "unix_user_path",
+          "count": 2,
+          "lines": [
+            144,
+            145
+          ],
+          "sensitive_candidate": false
+        },
+        {
+          "path": "formal/docs/MILESTONE_2_REPORT.md",
+          "kind": "unix_user_path",
+          "count": 1,
+          "lines": [
+            19
+          ],
+          "sensitive_candidate": false
+        },
+        {
+          "path": "formal/docs/MILESTONE_3_REPORT.md",
+          "kind": "unix_user_path",
+          "count": 1,
+          "lines": [
+            20
+          ],
+          "sensitive_candidate": false
+        },
+        {
+          "path": "formal/docs/MILESTONE_5_REPORT.md",
+          "kind": "unix_user_path",
+          "count": 1,
+          "lines": [
+            265
+          ],
+          "sensitive_candidate": false
+        },
+        {
+          "path": "formal/docs/PUBLICATION_RELEASE_BUILD.log",
+          "kind": "unix_user_path",
+          "count": 1,
+          "lines": [
+            5
+          ],
+          "sensitive_candidate": false
+        },
+        {
+          "path": "formal/docs/PUBLICATION_RELEASE_METRICS.md",
+          "kind": "unix_user_path",
+          "count": 3,
+          "lines": [
+            14,
+            74,
+            89
+          ],
+          "sensitive_candidate": false
+        },
+        {
+          "path": "formal/docs/THEOREM_CLOSURE_IDENTITY_REPORT.md",
+          "kind": "unix_user_path",
+          "count": 2,
+          "lines": [
+            24,
+            28
+          ],
+          "sensitive_candidate": false
+        },
+        {
+          "path": "formal/paper/Designability_of_RNA_Targets_with_Up_to_Two_Length_2_Helices.tex",
+          "kind": "email_address",
+          "count": 1,
+          "lines": [
+            130
+          ],
+          "sensitive_candidate": false
+        },
+        {
+          "path": "formal/paper/docs/INPUT_PROVENANCE.md",
+          "kind": "unix_user_path",
+          "count": 1,
+          "lines": [
+            13
+          ],
+          "sensitive_candidate": false
+        }
+      ],
+      "nested": [
+        {
+          "archive": "RNA_DESIGN_3_LEAN_VERIFIED.zip!/formal/input/RNA_DESIGN_3_RECONCILED_20261130.zip",
+          "file_count": 49,
+          "file_bytes": 454377,
+          "files": [
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/MANIFEST.json",
+              "bytes": 7625
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/PROVENANCE.json",
+              "bytes": 1718
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/README.txt",
+              "bytes": 2663
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/REPLAY.py",
+              "bytes": 5841
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/REPLAY_LOG.txt",
+              "bytes": 9044
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/REPLAY_RECEIPT.json",
+              "bytes": 19427
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/REPORT_JA.txt",
+              "bytes": 12122
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/incoming/rna_audit/calib.log",
+              "bytes": 859
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/incoming/rna_audit/calib.py",
+              "bytes": 1040
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/incoming/rna_audit/closure.py",
+              "bytes": 5602
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/incoming/rna_audit/closure_f.py",
+              "bytes": 6034
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/incoming/rna_audit/closure_family_m8.log",
+              "bytes": 451
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/incoming/rna_audit/closure_full_m2.log",
+              "bytes": 861
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/incoming/rna_audit/closure_full_m4.log",
+              "bytes": 920
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/incoming/rna_audit/closure_meet.py",
+              "bytes": 1924
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/incoming/rna_audit/closure_ops.py",
+              "bytes": 3012
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/incoming/rna_audit/killed_closure_full_m6.partial.log",
+              "bytes": 178
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/incoming/rna_audit/killed_closure_full_m7.partial.log",
+              "bytes": 181
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/incoming/rna_audit/killed_closure_full_m8.partial.log",
+              "bytes": 114
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/incoming/rna_audit/random_check.py",
+              "bytes": 3813
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/incoming/rna_audit/random_runs.log",
+              "bytes": 1285
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/incoming/rna_audit/rna.py",
+              "bytes": 8628
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/incoming/rna_audit/rna_audit_log.txt",
+              "bytes": 8976
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/independent/audit_closure_cache.py",
+              "bytes": 11570
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/independent/closure_audit_comparison.json",
+              "bytes": 10961
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/independent/closure_audit_findings.md",
+              "bytes": 4767
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/independent/closure_cost_cache_m8.json",
+              "bytes": 9726
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/independent/closure_cost_cache_m8.log",
+              "bytes": 451
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/independent/closure_f_cost_cache.py",
+              "bytes": 6037
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/independent/closure_original_m8.json",
+              "bytes": 9723
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/independent/closure_original_m8.log",
+              "bytes": 451
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/literature_audit/claude_random_gu_lean_audit.md",
+              "bytes": 10064
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/literature_audit/gu_distinct_targets.txt",
+              "bytes": 56044
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/literature_audit/gu_extension_primary_source.json",
+              "bytes": 1100
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/literature_audit/primary_lean_source_metadata.json",
+              "bytes": 1472
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/literature_audit/random_sample_reproduction_results.json",
+              "bytes": 3186
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/literature_audit/reproduce_random_sample_counts.py",
+              "bytes": 5420
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/literature_audit/wc_distinct_targets.txt",
+              "bytes": 90673
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/mod7/MINIMUM_UNIVERSAL_MODULUS.md",
+              "bytes": 4121
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/mod7/counterexamples_minimal_modulus_8.json",
+              "bytes": 1196
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/mod7/external_original_controls_verified.json",
+              "bytes": 4149
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/mod7/minimum_modulus_external_replay.json",
+              "bytes": 1941
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/mod7/mod7_counterexample_137.dbn",
+              "bytes": 138
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/mod7/mod7_counterexample_137_mod8_sequence.txt",
+              "bytes": 138
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/mod7/mod7_reduced_external_verified.json",
+              "bytes": 3130
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/mod7/reproduce_minimum_modulus.py",
+              "bytes": 3416
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/source_bundles/RNA_DESIGN_3_MOD8_20261130.zip",
+              "bytes": 83423
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/source_bundles/rna_audit.zip",
+              "bytes": 19786
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/source_bundles/rna_audit_log.txt",
+              "bytes": 8976
+            }
+          ],
+          "findings": [
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/independent/closure_cost_cache_m8.json",
+              "kind": "ephemeral_workspace_path",
+              "count": 1,
+              "lines": [
+                2
+              ],
+              "sensitive_candidate": false
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/independent/closure_original_m8.json",
+              "kind": "ephemeral_workspace_path",
+              "count": 1,
+              "lines": [
+                2
+              ],
+              "sensitive_candidate": false
+            },
+            {
+              "path": "RNA_DESIGN_3_RECONCILED_20261130/mod7/external_original_controls_verified.json",
+              "kind": "ephemeral_workspace_path",
+              "count": 1,
+              "lines": [
+                2
+              ],
+              "sensitive_candidate": false
+            }
+          ],
+          "nested": [
+            {
+              "archive": "RNA_DESIGN_3_LEAN_VERIFIED.zip!/formal/input/RNA_DESIGN_3_RECONCILED_20261130.zip!/RNA_DESIGN_3_RECONCILED_20261130/source_bundles/RNA_DESIGN_3_MOD8_20261130.zip",
+              "file_count": 35,
+              "file_bytes": 1111011,
+              "files": [
+                {
+                  "path": "RNA_DESIGN_3_MOD8_20261130/MANIFEST.json",
+                  "bytes": 6009
+                },
+                {
+                  "path": "RNA_DESIGN_3_MOD8_20261130/MATHEMATICAL_AUDIT.txt",
+                  "bytes": 1748
+                },
+                {
+                  "path": "RNA_DESIGN_3_MOD8_20261130/README.txt",
+                  "bytes": 4205
+                },
+                {
+                  "path": "RNA_DESIGN_3_MOD8_20261130/REPLAY.py",
+                  "bytes": 2403
+                },
+                {
+                  "path": "RNA_DESIGN_3_MOD8_20261130/REPORT_JA.txt",
+                  "bytes": 9446
+                },
+                {
+                  "path": "RNA_DESIGN_3_MOD8_20261130/appendix/canonical_gluing_counterexample_minimized.json",
+                  "bytes": 3964
+                },
+                {
+                  "path": "RNA_DESIGN_3_MOD8_20261130/appendix/colored_counterexample_audit.json",
+                  "bytes": 5173
+                },
+                {
+                  "path": "RNA_DESIGN_3_MOD8_20261130/appendix/fixed_U_16_counterexample.json",
+                  "bytes": 2887
+                },
+                {
+                  "path": "RNA_DESIGN_3_MOD8_20261130/appendix/gluing_counterexample_22nt.json",
+                  "bytes": 1139
+                },
+                {
+                  "path": "RNA_DESIGN_3_MOD8_20261130/appendix/gluing_limit_report.md",
+                  "bytes": 4140
+                },
+                {
+                  "path": "RNA_DESIGN_3_MOD8_20261130/appendix/partition_profiles.json",
+                  "bytes": 48245
+                },
+                {
+                  "path": "RNA_DESIGN_3_MOD8_20261130/constructive/check_m8_22_palette_certificate.py",
+                  "bytes": 5540
+                },
+                {
+                  "path": "RNA_DESIGN_3_MOD8_20261130/constructive/m8_22_palette_certificate.json",
+                  "bytes": 7092
+                },
+                {
+                  "path": "RNA_DESIGN_3_MOD8_20261130/constructive/m8_22_palette_check_results.json",
+                  "bytes": 544
+                },
+                {
+                  "path": "RNA_DESIGN_3_MOD8_20261130/constructive/m8_22_palette_transition_certificate.json",
+                  "bytes": 570774
+                },
+                {
+                  "path": "RNA_DESIGN_3_MOD8_20261130/constructive/mod8_22_palette_certificate_explained.md",
+                  "bytes": 14092
+                },
+                {
+                  "path": "RNA_DESIGN_3_MOD8_20261130/independent/checker.py",
+                  "bytes": 12953
+                },
+                {
+                  "path": "RNA_DESIGN_3_MOD8_20261130/independent/full_m8_independent_verification.json",
+                  "bytes": 278668
+                },
+                {
+                  "path": "RNA_DESIGN_3_MOD8_20261130/independent/m8_probe_inputs.json",
+                  "bytes": 1457
+                },
+                {
+                  "path": "RNA_DESIGN_3_MOD8_20261130/independent/m8_probe_results.json",
+                  "bytes": 19888
+                },
+                {
+                  "path": "RNA_DESIGN_3_MOD8_20261130/independent/probe_m8.py",
+                  "bytes": 1950
+                },
+                {
+                  "path": "RNA_DESIGN_3_MOD8_20261130/independent/verify_full_m8.py",
+                  "bytes": 9955
+                },
+                {
+                  "path": "RNA_DESIGN_3_MOD8_20261130/replay.log",
+                  "bytes": 2992
+                },
+                {
+                  "path": "RNA_DESIGN_3_MOD8_20261130/replay_results.json",
+                  "bytes": 874
+                },
+                {
+                  "path": "RNA_DESIGN_3_MOD8_20261130/results/hard_full_m8.json",
+                  "bytes": 51665
+                },
+                {
+                  "path": "RNA_DESIGN_3_MOD8_20261130/results/hard_full_m8.log",
+                  "bytes": 1144
+                },
+                {
+                  "path": "RNA_DESIGN_3_MOD8_20261130/results/small_modulus_controls_verified.json",
+                  "bytes": 2847
+                },
+                {
+                  "path": "RNA_DESIGN_3_MOD8_20261130/root/bits256.hpp",
+                  "bytes": 1592
+                },
+                {
+                  "path": "RNA_DESIGN_3_MOD8_20261130/root/hard_full_search.cpp",
+                  "bytes": 6911
+                },
+                {
+                  "path": "RNA_DESIGN_3_MOD8_20261130/theory/mod8_certificate.json",
+                  "bytes": 3967
+                },
+                {
+                  "path": "RNA_DESIGN_3_MOD8_20261130/theory/mod8_certificate_verification.json",
+                  "bytes": 1412
+                },
+                {
+                  "path": "RNA_DESIGN_3_MOD8_20261130/theory/mod8_compact_certificate_verification.json",
+                  "bytes": 1406
+                },
+                {
+                  "path": "RNA_DESIGN_3_MOD8_20261130/theory/mod8_search_dump_verification.json",
+                  "bytes": 1404
+                },
+                {
+                  "path": "RNA_DESIGN_3_MOD8_20261130/theory/mod8_universal_certificate_proof.md",
+                  "bytes": 15622
+                },
+                {
+                  "path": "RNA_DESIGN_3_MOD8_20261130/theory/verify_mod8_certificate.py",
+                  "bytes": 6903
+                }
+              ],
+              "findings": [
+                {
+                  "path": "RNA_DESIGN_3_MOD8_20261130/independent/full_m8_independent_verification.json",
+                  "kind": "ephemeral_workspace_path",
+                  "count": 1,
+                  "lines": [
+                    2
+                  ],
+                  "sensitive_candidate": false
+                },
+                {
+                  "path": "RNA_DESIGN_3_MOD8_20261130/replay.log",
+                  "kind": "ephemeral_workspace_path",
+                  "count": 1,
+                  "lines": [
+                    4
+                  ],
+                  "sensitive_candidate": false
+                },
+                {
+                  "path": "RNA_DESIGN_3_MOD8_20261130/theory/mod8_certificate_verification.json",
+                  "kind": "ephemeral_workspace_path",
+                  "count": 1,
+                  "lines": [
+                    3
+                  ],
+                  "sensitive_candidate": false
+                },
+                {
+                  "path": "RNA_DESIGN_3_MOD8_20261130/theory/mod8_compact_certificate_verification.json",
+                  "kind": "ephemeral_workspace_path",
+                  "count": 1,
+                  "lines": [
+                    3
+                  ],
+                  "sensitive_candidate": false
+                },
+                {
+                  "path": "RNA_DESIGN_3_MOD8_20261130/theory/mod8_search_dump_verification.json",
+                  "kind": "ephemeral_workspace_path",
+                  "count": 1,
+                  "lines": [
+                    3
+                  ],
+                  "sensitive_candidate": false
+                }
+              ],
+              "nested": []
+            },
+            {
+              "archive": "RNA_DESIGN_3_LEAN_VERIFIED.zip!/formal/input/RNA_DESIGN_3_RECONCILED_20261130.zip!/RNA_DESIGN_3_RECONCILED_20261130/source_bundles/rna_audit.zip",
+              "file_count": 16,
+              "file_bytes": 43878,
+              "files": [
+                {
+                  "path": "rna_audit/calib.log",
+                  "bytes": 859
+                },
+                {
+                  "path": "rna_audit/random_check.py",
+                  "bytes": 3813
+                },
+                {
+                  "path": "rna_audit/random_runs.log",
+                  "bytes": 1285
+                },
+                {
+                  "path": "rna_audit/closure_full_m4.log",
+                  "bytes": 920
+                },
+                {
+                  "path": "rna_audit/closure_f.py",
+                  "bytes": 6034
+                },
+                {
+                  "path": "rna_audit/closure_family_m8.log",
+                  "bytes": 451
+                },
+                {
+                  "path": "rna_audit/killed_closure_full_m8.partial.log",
+                  "bytes": 114
+                },
+                {
+                  "path": "rna_audit/closure_ops.py",
+                  "bytes": 3012
+                },
+                {
+                  "path": "rna_audit/closure.py",
+                  "bytes": 5602
+                },
+                {
+                  "path": "rna_audit/killed_closure_full_m6.partial.log",
+                  "bytes": 178
+                },
+                {
+                  "path": "rna_audit/rna_audit_log.txt",
+                  "bytes": 8976
+                },
+                {
+                  "path": "rna_audit/closure_full_m2.log",
+                  "bytes": 861
+                },
+                {
+                  "path": "rna_audit/killed_closure_full_m7.partial.log",
+                  "bytes": 181
+                },
+                {
+                  "path": "rna_audit/rna.py",
+                  "bytes": 8628
+                },
+                {
+                  "path": "rna_audit/closure_meet.py",
+                  "bytes": 1924
+                },
+                {
+                  "path": "rna_audit/calib.py",
+                  "bytes": 1040
+                }
+              ],
+              "findings": [],
+              "nested": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "archive": "RNA_DESIGN_3_LEAN_INDEPENDENT_AUDIT_20261201.zip",
+      "file_count": 32,
+      "file_bytes": 2350408,
+      "files": [
+        {
+          "path": "RNA_DESIGN_3_LEAN_INDEPENDENT_AUDIT_20261201/AUDIT_RESULT.json",
+          "bytes": 2135
+        },
+        {
+          "path": "RNA_DESIGN_3_LEAN_INDEPENDENT_AUDIT_20261201/IndependentModelAudit.lean",
+          "bytes": 2764
+        },
+        {
+          "path": "RNA_DESIGN_3_LEAN_INDEPENDENT_AUDIT_20261201/MANIFEST.json",
+          "bytes": 4979
+        },
+        {
+          "path": "RNA_DESIGN_3_LEAN_INDEPENDENT_AUDIT_20261201/README.txt",
+          "bytes": 2408
+        },
+        {
+          "path": "RNA_DESIGN_3_LEAN_INDEPENDENT_AUDIT_20261201/REPORT_JA.txt",
+          "bytes": 9340
+        },
+        {
+          "path": "RNA_DESIGN_3_LEAN_INDEPENDENT_AUDIT_20261201/a1a2_audit/A1_A2_SEMANTIC_AUDIT.md",
+          "bytes": 14510
+        },
+        {
+          "path": "RNA_DESIGN_3_LEAN_INDEPENDENT_AUDIT_20261201/a1a2_audit/audited_source_manifest.json",
+          "bytes": 6551
+        },
+        {
+          "path": "RNA_DESIGN_3_LEAN_INDEPENDENT_AUDIT_20261201/b_audit/B_MINIMUM_MODULUS_STATIC_AUDIT_JA.md",
+          "bytes": 10301
+        },
+        {
+          "path": "RNA_DESIGN_3_LEAN_INDEPENDENT_AUDIT_20261201/b_audit/check_static_target_identity.py",
+          "bytes": 7923
+        },
+        {
+          "path": "RNA_DESIGN_3_LEAN_INDEPENDENT_AUDIT_20261201/b_audit/static_target_identity.json",
+          "bytes": 7608
+        },
+        {
+          "path": "RNA_DESIGN_3_LEAN_INDEPENDENT_AUDIT_20261201/build_evidence/dependency-cache-result.json",
+          "bytes": 262
+        },
+        {
+          "path": "RNA_DESIGN_3_LEAN_INDEPENDENT_AUDIT_20261201/build_evidence/dependency-cache.log",
+          "bytes": 32439
+        },
+        {
+          "path": "RNA_DESIGN_3_LEAN_INDEPENDENT_AUDIT_20261201/build_evidence/final_audit_result.json",
+          "bytes": 1033
+        },
+        {
+          "path": "RNA_DESIGN_3_LEAN_INDEPENDENT_AUDIT_20261201/build_evidence/fresh_axiom_audit.log",
+          "bytes": 991
+        },
+        {
+          "path": "RNA_DESIGN_3_LEAN_INDEPENDENT_AUDIT_20261201/build_evidence/independent-build-result.json",
+          "bytes": 539
+        },
+        {
+          "path": "RNA_DESIGN_3_LEAN_INDEPENDENT_AUDIT_20261201/build_evidence/independent-build.log",
+          "bytes": 17569
+        },
+        {
+          "path": "RNA_DESIGN_3_LEAN_INDEPENDENT_AUDIT_20261201/build_evidence/independent_expanded_model_check.log",
+          "bytes": 1424
+        },
+        {
+          "path": "RNA_DESIGN_3_LEAN_INDEPENDENT_AUDIT_20261201/build_evidence/project-sources-before.json",
+          "bytes": 26421
+        },
+        {
+          "path": "RNA_DESIGN_3_LEAN_INDEPENDENT_AUDIT_20261201/build_evidence/provided_statement_check.log",
+          "bytes": 2179
+        },
+        {
+          "path": "RNA_DESIGN_3_LEAN_INDEPENDENT_AUDIT_20261201/provenance_audit/PROVENANCE_AUDIT.md",
+          "bytes": 10295
+        },
+        {
+          "path": "RNA_DESIGN_3_LEAN_INDEPENDENT_AUDIT_20261201/provenance_audit/audit_sources.py",
+          "bytes": 12503
+        },
+        {
+          "path": "RNA_DESIGN_3_LEAN_INDEPENDENT_AUDIT_20261201/provenance_audit/audit_summary.json",
+          "bytes": 2117
+        },
+        {
+          "path": "RNA_DESIGN_3_LEAN_INDEPENDENT_AUDIT_20261201/provenance_audit/input_and_manifest_audit.json",
+          "bytes": 147445
+        },
+        {
+          "path": "RNA_DESIGN_3_LEAN_INDEPENDENT_AUDIT_20261201/provenance_audit/lean_source_scan.json",
+          "bytes": 27850
+        },
+        {
+          "path": "RNA_DESIGN_3_LEAN_INDEPENDENT_AUDIT_20261201/provenance_audit/lean_source_scan_review.json",
+          "bytes": 1462
+        },
+        {
+          "path": "RNA_DESIGN_3_LEAN_INDEPENDENT_AUDIT_20261201/provenance_audit/regeneration_independent_summary.json",
+          "bytes": 387
+        },
+        {
+          "path": "RNA_DESIGN_3_LEAN_INDEPENDENT_AUDIT_20261201/provenance_audit/regeneration_result.json",
+          "bytes": 16453
+        },
+        {
+          "path": "RNA_DESIGN_3_LEAN_INDEPENDENT_AUDIT_20261201/provenance_audit/upstream_blob_audit.json",
+          "bytes": 52295
+        },
+        {
+          "path": "RNA_DESIGN_3_LEAN_INDEPENDENT_AUDIT_20261201/provenance_audit/upstream_tree_metadata.json",
+          "bytes": 28311
+        },
+        {
+          "path": "RNA_DESIGN_3_LEAN_INDEPENDENT_AUDIT_20261201/source/RNA_DESIGN_3_LEAN_VERIFIED.zip",
+          "bytes": 1898755
+        },
+        {
+          "path": "RNA_DESIGN_3_LEAN_INDEPENDENT_AUDIT_20261201/toolchain/lean_release_asset.json",
+          "bytes": 359
+        },
+        {
+          "path": "RNA_DESIGN_3_LEAN_INDEPENDENT_AUDIT_20261201/toolchain/setup_result.json",
+          "bytes": 800
+        }
+      ],
+      "findings": [
+        {
+          "path": "RNA_DESIGN_3_LEAN_INDEPENDENT_AUDIT_20261201/AUDIT_RESULT.json",
+          "kind": "ephemeral_workspace_path",
+          "count": 1,
+          "lines": [
+            12
+          ],
+          "sensitive_candidate": false
+        },
+        {
+          "path": "RNA_DESIGN_3_LEAN_INDEPENDENT_AUDIT_20261201/build_evidence/dependency-cache-result.json",
+          "kind": "ephemeral_workspace_path",
+          "count": 1,
+          "lines": [
+            3
+          ],
+          "sensitive_candidate": false
+        },
+        {
+          "path": "RNA_DESIGN_3_LEAN_INDEPENDENT_AUDIT_20261201/build_evidence/independent-build-result.json",
+          "kind": "ephemeral_workspace_path",
+          "count": 1,
+          "lines": [
+            3
+          ],
+          "sensitive_candidate": false
+        },
+        {
+          "path": "RNA_DESIGN_3_LEAN_INDEPENDENT_AUDIT_20261201/toolchain/setup_result.json",
+          "kind": "ephemeral_workspace_path",
+          "count": 3,
+          "lines": [
+            12,
+            13,
+            14
+          ],
+          "sensitive_candidate": false
+        }
+      ],
+      "nested": [
+        {
+          "archive": "RNA_DESIGN_3_LEAN_INDEPENDENT_AUDIT_20261201.zip!/RNA_DESIGN_3_LEAN_INDEPENDENT_AUDIT_20261201/source/RNA_DESIGN_3_LEAN_VERIFIED.zip",
+          "file_count": 311,
+          "file_bytes": 5479551,
+          "files": [
+            {
+              "path": "\u691c\u8a3c\u5831\u544a.md",
+              "bytes": 9059
+            },
+            {
+              "path": "\u518d\u73fe\u3068\u5f15\u304d\u7d99\u304e.md",
+              "bytes": 3687
+            },
+            {
+              "path": "evidence/a1-a2-axioms.log",
+              "bytes": 565
+            },
+            {
+              "path": "evidence/a1-a2-explicit.log",
+              "bytes": 13
+            },
+            {
+              "path": "evidence/baseline.log",
+              "bytes": 8033
+            },
+            {
+              "path": "evidence/build-three.log",
+              "bytes": 6982
+            },
+            {
+              "path": "evidence/cache.log",
+              "bytes": 13562
+            },
+            {
+              "path": "evidence/checkout-status.log",
+              "bytes": 63
+            },
+            {
+              "path": "evidence/color-transfer-audit.log",
+              "bytes": 725
+            },
+            {
+              "path": "evidence/final-axioms.log",
+              "bytes": 1002
+            },
+            {
+              "path": "evidence/finite/Finite.log",
+              "bytes": 389
+            },
+            {
+              "path": "evidence/finite/FiniteLookup.log",
+              "bytes": 400
+            },
+            {
+              "path": "evidence/finite/FiniteRoot00.log",
+              "bytes": 400
+            },
+            {
+              "path": "evidence/finite/FiniteRoot01.log",
+              "bytes": 400
+            },
+            {
+              "path": "evidence/finite/FiniteRoot02.log",
+              "bytes": 400
+            },
+            {
+              "path": "evidence/finite/FiniteRoot03.log",
+              "bytes": 400
+            },
+            {
+              "path": "evidence/finite/FiniteRoot04.log",
+              "bytes": 400
+            },
+            {
+              "path": "evidence/finite/FiniteRoot05.log",
+              "bytes": 400
+            },
+            {
+              "path": "evidence/finite/FiniteRoot06.log",
+              "bytes": 400
+            },
+            {
+              "path": "evidence/finite/FiniteRoot07.log",
+              "bytes": 400
+            },
+            {
+              "path": "evidence/finite/FiniteRoot08.log",
+              "bytes": 400
+            },
+            {
+              "path": "evidence/finite/FiniteRoot09.log",
+              "bytes": 400
+            },
+            {
+              "path": "evidence/finite/FiniteStack00.log",
+              "bytes": 402
+            },
+            {
+              "path": "evidence/finite/FiniteStack01.log",
+              "bytes": 402
+            },
+            {
+              "path": "evidence/finite/FiniteStack02.log",
+              "bytes": 402
+            },
+            {
+              "path": "evidence/finite/FiniteTerm00.log",
+              "bytes": 400
+            },
+            {
+              "path": "evidence/finite/FiniteTerm01.log",
+              "bytes": 400
+            },
+            {
+              "path": "evidence/finite/FiniteTerm02.log",
+              "bytes": 400
+            },
+            {
+              "path": "evidence/finite/FiniteTerm03.log",
+              "bytes": 400
+            },
+            {
+              "path": "evidence/finite/FiniteTerm04.log",
+              "bytes": 400
+            },
+            {
+              "path": "evidence/finite/FiniteTerm05.log",
+              "bytes": 400
+            },
+            {
+              "path": "evidence/finite/FiniteTerm06.log",
+              "bytes": 400
+            },
+            {
+              "path": "evidence/finite/FiniteTerm07.log",
+              "bytes": 400
+            },
+            {
+              "path": "evidence/finite/FiniteTerm08.log",
+              "bytes": 400
+            },
+            {
+              "path": "evidence/finite/FiniteTerm09.log",
+              "bytes": 400
+            },
+            {
+              "path": "evidence/finite/FiniteTerm10.log",
+              "bytes": 400
+            },
+            {
+              "path": "evidence/finite/FiniteTerm11.log",
+              "bytes": 400
+            },
+            {
+              "path": "evidence/finite/FiniteTerm12.log",
+              "bytes": 400
+            },
+            {
+              "path": "evidence/finite/FiniteTerm13.log",
+              "bytes": 400
+            },
+            {
+              "path": "evidence/finite/FiniteTerm14.log",
+              "bytes": 400
+            },
+            {
+              "path": "evidence/finite/FiniteTerm15.log",
+              "bytes": 400
+            },
+            {
+              "path": "evidence/finite/FiniteTerm16.log",
+              "bytes": 400
+            },
+            {
+              "path": "evidence/finite/FiniteVectors.log",
+              "bytes": 402
+            },
+            {
+              "path": "evidence/finite-axioms.log",
+              "bytes": 876
+            },
+            {
+              "path": "evidence/finite-provenance.json",
+              "bytes": 4979
+            },
+            {
+              "path": "evidence/generation.json",
+              "bytes": 16452
+            },
+            {
+              "path": "evidence/negative-cases-axioms.log",
+              "bytes": 1548
+            },
+            {
+              "path": "evidence/negative-cases-build.log",
+              "bytes": 823
+            },
+            {
+              "path": "evidence/negative-dp-axioms.log",
+              "bytes": 2351
+            },
+            {
+              "path": "evidence/negative-provenance.json",
+              "bytes": 1510
+            },
+            {
+              "path": "evidence/negative-trees-build.log",
+              "bytes": 107
+            },
+            {
+              "path": "evidence/pins.log",
+              "bytes": 677
+            },
+            {
+              "path": "evidence/release-build.log",
+              "bytes": 18095
+            },
+            {
+              "path": "evidence/replay-console.log",
+              "bytes": 683
+            },
+            {
+              "path": "evidence/replay-details.log",
+              "bytes": 9363
+            },
+            {
+              "path": "evidence/replay.json",
+              "bytes": 20059
+            },
+            {
+              "path": "evidence/source-integrity.json",
+              "bytes": 10316
+            },
+            {
+              "path": "evidence/statements.log",
+              "bytes": 2206
+            },
+            {
+              "path": "evidence/structure-audit.log",
+              "bytes": 570
+            },
+            {
+              "path": "formal/.github/workflows/ci.yml",
+              "bytes": 3328
+            },
+            {
+              "path": "formal/.github/workflows/clean-container-reproduction.yml",
+              "bytes": 2210
+            },
+            {
+              "path": "formal/.gitignore",
+              "bytes": 328
+            },
+            {
+              "path": "formal/.zenodo.json",
+              "bytes": 2308
+            },
+            {
+              "path": "formal/CITATION.cff",
+              "bytes": 1085
+            },
+            {
+              "path": "formal/docs/AT_MOST_TWO_AXIOM_AUDIT.md",
+              "bytes": 7527
+            },
+            {
+              "path": "formal/docs/AT_MOST_TWO_FINAL_STATEMENT_AUDIT.md",
+              "bytes": 4323
+            },
+            {
+              "path": "formal/docs/AT_MOST_TWO_FORMALIZATION_DESIGN.md",
+              "bytes": 2178
+            },
+            {
+              "path": "formal/docs/AT_MOST_TWO_FORMALIZATION_REPORT.md",
+              "bytes": 20483
+            },
+            {
+              "path": "formal/docs/AT_MOST_TWO_RELEASE_MANIFEST.md",
+              "bytes": 4318
+            },
+            {
+              "path": "formal/docs/AXIOM_AUDIT.md",
+              "bytes": 2813
+            },
+            {
+              "path": "formal/docs/CANONICAL_AT_MOST_TWO_PROOF.md",
+              "bytes": 10226
+            },
+            {
+              "path": "formal/docs/CANONICAL_AT_MOST_TWO_PROOF_SHA256.txt",
+              "bytes": 97
+            },
+            {
+              "path": "formal/docs/CANONICAL_PROOF.md",
+              "bytes": 40826
+            },
+            {
+              "path": "formal/docs/CANONICAL_PROOF_SHA256.txt",
+              "bytes": 85
+            },
+            {
+              "path": "formal/docs/DESIGN_DECISIONS.md",
+              "bytes": 5214
+            },
+            {
+              "path": "formal/docs/FINAL_AXIOM_AUDIT.md",
+              "bytes": 3825
+            },
+            {
+              "path": "formal/docs/FINAL_AXIOM_OUTPUTS.txt",
+              "bytes": 12127
+            },
+            {
+              "path": "formal/docs/final_dependency_closure.txt",
+              "bytes": 1201
+            },
+            {
+              "path": "formal/docs/FINAL_FORMAL_BUILD.log",
+              "bytes": 220349
+            },
+            {
+              "path": "formal/docs/FINAL_HANDWRITTEN_TOKEN_AUDIT.txt",
+              "bytes": 123
+            },
+            {
+              "path": "formal/docs/FINAL_RELEASE_MANIFEST.md",
+              "bytes": 6323
+            },
+            {
+              "path": "formal/docs/FINAL_SOURCE_INTEGRITY_AUDIT.txt",
+              "bytes": 836
+            },
+            {
+              "path": "formal/docs/FINAL_STATEMENT_AUDIT.md",
+              "bytes": 5231
+            },
+            {
+              "path": "formal/docs/FINAL_THEOREM_PRINT.txt",
+              "bytes": 619
+            },
+            {
+              "path": "formal/docs/FORMALIZATION_BLUEPRINT.md",
+              "bytes": 18688
+            },
+            {
+              "path": "formal/docs/FORMALIZATION_METRICS.md",
+              "bytes": 8906
+            },
+            {
+              "path": "formal/docs/MILESTONE_1_REPORT.md",
+              "bytes": 6073
+            },
+            {
+              "path": "formal/docs/MILESTONE_2_AXIOM_AUDIT.md",
+              "bytes": 2560
+            },
+            {
+              "path": "formal/docs/MILESTONE_2_BASE_COMMIT.txt",
+              "bytes": 41
+            },
+            {
+              "path": "formal/docs/MILESTONE_2_DESIGN_DECISIONS.md",
+              "bytes": 5177
+            },
+            {
+              "path": "formal/docs/MILESTONE_2_REPORT.md",
+              "bytes": 13949
+            },
+            {
+              "path": "formal/docs/MILESTONE_3_ASSEMBLY_DESIGN.md",
+              "bytes": 8332
+            },
+            {
+              "path": "formal/docs/MILESTONE_3_AXIOM_AUDIT.md",
+              "bytes": 1928
+            },
+            {
+              "path": "formal/docs/MILESTONE_3_BASE_COMMIT.txt",
+              "bytes": 41
+            },
+            {
+              "path": "formal/docs/MILESTONE_3_REPORT.md",
+              "bytes": 11342
+            },
+            {
+              "path": "formal/docs/MILESTONE_4_AXIOM_AUDIT.md",
+              "bytes": 2942
+            },
+            {
+              "path": "formal/docs/MILESTONE_4_BASE_COMMIT.txt",
+              "bytes": 41
+            },
+            {
+              "path": "formal/docs/MILESTONE_4_PREFIX_BALANCE_DESIGN.md",
+              "bytes": 3803
+            },
+            {
+              "path": "formal/docs/MILESTONE_4_REPORT.md",
+              "bytes": 21102
+            },
+            {
+              "path": "formal/docs/MILESTONE_4_SEQUENCE_DESIGN.md",
+              "bytes": 4973
+            },
+            {
+              "path": "formal/docs/MILESTONE_5_BASE_COMMIT.txt",
+              "bytes": 41
+            },
+            {
+              "path": "formal/docs/MILESTONE_5_PROOF_DESIGN.md",
+              "bytes": 9529
+            },
+            {
+              "path": "formal/docs/MILESTONE_5_REPORT.md",
+              "bytes": 11256
+            },
+            {
+              "path": "formal/docs/MODEL_FIDELITY_AUDIT.md",
+              "bytes": 21992
+            },
+            {
+              "path": "formal/docs/PUBLIC_REPOSITORY_REPRODUCTION.md",
+              "bytes": 3084
+            },
+            {
+              "path": "formal/docs/PUBLICATION_RELEASE_BUILD.log",
+              "bytes": 204528
+            },
+            {
+              "path": "formal/docs/PUBLICATION_RELEASE_METRICS.md",
+              "bytes": 10912
+            },
+            {
+              "path": "formal/docs/THEOREM_CLOSURE_BASELINE.sha256",
+              "bytes": 4237
+            },
+            {
+              "path": "formal/docs/THEOREM_CLOSURE_IDENTITY_REPORT.md",
+              "bytes": 10882
+            },
+            {
+              "path": "formal/docs/track_b_reference/COMPLETE_HELIX_TRANSITIONS.md",
+              "bytes": 6733
+            },
+            {
+              "path": "formal/docs/track_b_reference/COMPLETE_LOOP_ALLOCATIONS.md",
+              "bytes": 7658
+            },
+            {
+              "path": "formal/docs/track_b_reference/MODEL_LOCK.md",
+              "bytes": 5400
+            },
+            {
+              "path": "formal/docs/track_b_reference/SHA256SUMS.txt",
+              "bytes": 540
+            },
+            {
+              "path": "formal/docs/track_b_reference/STATE_DEFINITION.md",
+              "bytes": 8830
+            },
+            {
+              "path": "formal/docs/track_b_reference/TRACK_B_FINAL_REPORT.md",
+              "bytes": 11461
+            },
+            {
+              "path": "formal/docs/track_b_reference/TWO_SHORT_HELIX_THEOREM.md",
+              "bytes": 9419
+            },
+            {
+              "path": "formal/input/counterexamples_minimal_modulus_8.json",
+              "bytes": 1196
+            },
+            {
+              "path": "formal/input/m8_22_palette_certificate.json",
+              "bytes": 7092
+            },
+            {
+              "path": "formal/input/m8_22_palette_transition_certificate.json",
+              "bytes": 570774
+            },
+            {
+              "path": "formal/input/RNA_DESIGN_3_RECONCILED_20261130.zip",
+              "bytes": 186554
+            },
+            {
+              "path": "formal/lake-manifest.json",
+              "bytes": 3166
+            },
+            {
+              "path": "formal/lakefile.toml",
+              "bytes": 499
+            },
+            {
+              "path": "formal/lean-toolchain",
+              "bytes": 29
+            },
+            {
+              "path": "formal/LICENSE",
+              "bytes": 11358
+            },
+            {
+              "path": "formal/LICENSES/CC-BY-4.0.txt",
+              "bytes": 18657
+            },
+            {
+              "path": "formal/LICENSES/OFL-1.1.txt",
+              "bytes": 5181
+            },
+            {
+              "path": "formal/LICENSES.md",
+              "bytes": 2407
+            },
+            {
+              "path": "formal/paper/ARXIV_METADATA.md",
+              "bytes": 2739
+            },
+            {
+              "path": "formal/paper/check_dot_bracket_literals.py",
+              "bytes": 1955
+            },
+            {
+              "path": "formal/paper/Designability_of_RNA_Targets_with_Up_to_Two_Length_2_Helices.pdf",
+              "bytes": 300173
+            },
+            {
+              "path": "formal/paper/Designability_of_RNA_Targets_with_Up_to_Two_Length_2_Helices.tex",
+              "bytes": 136930
+            },
+            {
+              "path": "formal/paper/docs/CITATION_AUDIT.md",
+              "bytes": 2521
+            },
+            {
+              "path": "formal/paper/docs/FINAL_EXAMPLE_VERIFICATION.md",
+              "bytes": 3508
+            },
+            {
+              "path": "formal/paper/docs/FINAL_MANUSCRIPT_SOURCE_VALIDATION.txt",
+              "bytes": 1730
+            },
+            {
+              "path": "formal/paper/docs/FINAL_PDF_CONTENT_STABILITY.txt",
+              "bytes": 653
+            },
+            {
+              "path": "formal/paper/docs/INPUT_PROVENANCE.md",
+              "bytes": 2570
+            },
+            {
+              "path": "formal/paper/docs/PDF_VISUAL_INSPECTION.md",
+              "bytes": 2663
+            },
+            {
+              "path": "formal/paper/DOT_BRACKET_LITERAL_AUDIT.txt",
+              "bytes": 619
+            },
+            {
+              "path": "formal/paper/EXAMPLE_VERIFICATION.txt",
+              "bytes": 716
+            },
+            {
+              "path": "formal/paper/FINAL_CLAUDE_REVIEW.md",
+              "bytes": 9270
+            },
+            {
+              "path": "formal/paper/FINAL_REVISION_CHANGELOG.md",
+              "bytes": 20625
+            },
+            {
+              "path": "formal/paper/fonts/LICENSE.txt",
+              "bytes": 5181
+            },
+            {
+              "path": "formal/paper/fonts/README.md",
+              "bytes": 1122
+            },
+            {
+              "path": "formal/paper/fonts/STIXGeneral.otf",
+              "bytes": 369156
+            },
+            {
+              "path": "formal/paper/fonts/STIXGeneralBol.otf",
+              "bytes": 186612
+            },
+            {
+              "path": "formal/paper/fonts/STIXGeneralBolIta.otf",
+              "bytes": 143764
+            },
+            {
+              "path": "formal/paper/fonts/STIXGeneralItalic.otf",
+              "bytes": 141844
+            },
+            {
+              "path": "formal/paper/generated/publication_example_literals.tex",
+              "bytes": 230
+            },
+            {
+              "path": "formal/paper/NOVELTY_ATTRIBUTION_AUDIT.md",
+              "bytes": 5198
+            },
+            {
+              "path": "formal/paper/paper_listings/01_core_model.lean",
+              "bytes": 1391
+            },
+            {
+              "path": "formal/paper/paper_listings/02_helix_target_class.lean",
+              "bytes": 3009
+            },
+            {
+              "path": "formal/paper/paper_listings/03_public_theorem.lean",
+              "bytes": 467
+            },
+            {
+              "path": "formal/paper/paper_listings/LEAN_LISTING_CHECKS.md",
+              "bytes": 3397
+            },
+            {
+              "path": "formal/paper/paper_listings/PaperLeanListingAudit.lean",
+              "bytes": 1182
+            },
+            {
+              "path": "formal/paper/paper_listings/SOURCE_MAP.tsv",
+              "bytes": 9351
+            },
+            {
+              "path": "formal/paper/README.md",
+              "bytes": 4976
+            },
+            {
+              "path": "formal/paper/RESPONSE_TO_FINAL_CLAUDE_REVIEW.md",
+              "bytes": 12787
+            },
+            {
+              "path": "formal/paper/scripts/ExportPublicationExampleLiterals.lean",
+              "bytes": 649
+            },
+            {
+              "path": "formal/paper/scripts/extract_paper_lean_listings.py",
+              "bytes": 10405
+            },
+            {
+              "path": "formal/paper/scripts/validate_manuscript_sources.sh",
+              "bytes": 7425
+            },
+            {
+              "path": "formal/paper/SHA256SUMS.txt",
+              "bytes": 3865
+            },
+            {
+              "path": "formal/paper/supplement/AT_MOST_TWO_AXIOM_AUDIT.md",
+              "bytes": 7527
+            },
+            {
+              "path": "formal/paper/supplement/AT_MOST_TWO_FINAL_STATEMENT_AUDIT.md",
+              "bytes": 4323
+            },
+            {
+              "path": "formal/paper/supplement/CANONICAL_AT_MOST_TWO_PROOF.md",
+              "bytes": 10226
+            },
+            {
+              "path": "formal/paper/supplement/CLAUDE_FIDELITY_AUDIT_REPORT.md",
+              "bytes": 29681
+            },
+            {
+              "path": "formal/paper/TERMINOLOGY_NOTES.md",
+              "bytes": 2208
+            },
+            {
+              "path": "formal/paper/verify_examples.py",
+              "bytes": 11865
+            },
+            {
+              "path": "formal/README.md",
+              "bytes": 7227
+            },
+            {
+              "path": "formal/RELEASE_NOTES.md",
+              "bytes": 3199
+            },
+            {
+              "path": "formal/reproducibility/Dockerfile",
+              "bytes": 1615
+            },
+            {
+              "path": "formal/reproducibility/README.md",
+              "bytes": 1411
+            },
+            {
+              "path": "formal/RNA/Alphabet.lean",
+              "bytes": 3224
+            },
+            {
+              "path": "formal/RNA/AtMostThree/ColorTransfer.lean",
+              "bytes": 4559
+            },
+            {
+              "path": "formal/RNA/AtMostThree/Concrete.lean",
+              "bytes": 4749
+            },
+            {
+              "path": "formal/RNA/AtMostThree/Concrete137.lean",
+              "bytes": 10040
+            },
+            {
+              "path": "formal/RNA/AtMostThree/Concrete15.lean",
+              "bytes": 1591
+            },
+            {
+              "path": "formal/RNA/AtMostThree/Concrete162.lean",
+              "bytes": 11802
+            },
+            {
+              "path": "formal/RNA/AtMostThree/ConcreteOrder.lean",
+              "bytes": 1077
+            },
+            {
+              "path": "formal/RNA/AtMostThree/ConcreteRows.lean",
+              "bytes": 3528
+            },
+            {
+              "path": "formal/RNA/AtMostThree/ConcreteTree137.lean",
+              "bytes": 38043
+            },
+            {
+              "path": "formal/RNA/AtMostThree/ConcreteTree15.lean",
+              "bytes": 5417
+            },
+            {
+              "path": "formal/RNA/AtMostThree/ConcreteTree162.lean",
+              "bytes": 45237
+            },
+            {
+              "path": "formal/RNA/AtMostThree/Designability.lean",
+              "bytes": 1207
+            },
+            {
+              "path": "formal/RNA/AtMostThree/Finite.lean",
+              "bytes": 330
+            },
+            {
+              "path": "formal/RNA/AtMostThree/FiniteCheck.lean",
+              "bytes": 4774
+            },
+            {
+              "path": "formal/RNA/AtMostThree/FiniteData.lean",
+              "bytes": 3911
+            },
+            {
+              "path": "formal/RNA/AtMostThree/FiniteLookup.lean",
+              "bytes": 202213
+            },
+            {
+              "path": "formal/RNA/AtMostThree/FiniteRoot00.lean",
+              "bytes": 7949
+            },
+            {
+              "path": "formal/RNA/AtMostThree/FiniteRoot01.lean",
+              "bytes": 8216
+            },
+            {
+              "path": "formal/RNA/AtMostThree/FiniteRoot02.lean",
+              "bytes": 8605
+            },
+            {
+              "path": "formal/RNA/AtMostThree/FiniteRoot03.lean",
+              "bytes": 8718
+            },
+            {
+              "path": "formal/RNA/AtMostThree/FiniteRoot04.lean",
+              "bytes": 8877
+            },
+            {
+              "path": "formal/RNA/AtMostThree/FiniteRoot05.lean",
+              "bytes": 9175
+            },
+            {
+              "path": "formal/RNA/AtMostThree/FiniteRoot06.lean",
+              "bytes": 9164
+            },
+            {
+              "path": "formal/RNA/AtMostThree/FiniteRoot07.lean",
+              "bytes": 9166
+            },
+            {
+              "path": "formal/RNA/AtMostThree/FiniteRoot08.lean",
+              "bytes": 9159
+            },
+            {
+              "path": "formal/RNA/AtMostThree/FiniteRoot09.lean",
+              "bytes": 3071
+            },
+            {
+              "path": "formal/RNA/AtMostThree/FiniteStack00.lean",
+              "bytes": 10209
+            },
+            {
+              "path": "formal/RNA/AtMostThree/FiniteStack01.lean",
+              "bytes": 10536
+            },
+            {
+              "path": "formal/RNA/AtMostThree/FiniteStack02.lean",
+              "bytes": 6303
+            },
+            {
+              "path": "formal/RNA/AtMostThree/FiniteTerm00.lean",
+              "bytes": 34615
+            },
+            {
+              "path": "formal/RNA/AtMostThree/FiniteTerm01.lean",
+              "bytes": 36028
+            },
+            {
+              "path": "formal/RNA/AtMostThree/FiniteTerm02.lean",
+              "bytes": 36173
+            },
+            {
+              "path": "formal/RNA/AtMostThree/FiniteTerm03.lean",
+              "bytes": 36128
+            },
+            {
+              "path": "formal/RNA/AtMostThree/FiniteTerm04.lean",
+              "bytes": 35570
+            },
+            {
+              "path": "formal/RNA/AtMostThree/FiniteTerm05.lean",
+              "bytes": 36888
+            },
+            {
+              "path": "formal/RNA/AtMostThree/FiniteTerm06.lean",
+              "bytes": 37494
+            },
+            {
+              "path": "formal/RNA/AtMostThree/FiniteTerm07.lean",
+              "bytes": 37619
+            },
+            {
+              "path": "formal/RNA/AtMostThree/FiniteTerm08.lean",
+              "bytes": 37387
+            },
+            {
+              "path": "formal/RNA/AtMostThree/FiniteTerm09.lean",
+              "bytes": 37352
+            },
+            {
+              "path": "formal/RNA/AtMostThree/FiniteTerm10.lean",
+              "bytes": 37832
+            },
+            {
+              "path": "formal/RNA/AtMostThree/FiniteTerm11.lean",
+              "bytes": 37302
+            },
+            {
+              "path": "formal/RNA/AtMostThree/FiniteTerm12.lean",
+              "bytes": 37090
+            },
+            {
+              "path": "formal/RNA/AtMostThree/FiniteTerm13.lean",
+              "bytes": 37820
+            },
+            {
+              "path": "formal/RNA/AtMostThree/FiniteTerm14.lean",
+              "bytes": 37159
+            },
+            {
+              "path": "formal/RNA/AtMostThree/FiniteTerm15.lean",
+              "bytes": 36718
+            },
+            {
+              "path": "formal/RNA/AtMostThree/FiniteTerm16.lean",
+              "bytes": 20720
+            },
+            {
+              "path": "formal/RNA/AtMostThree/FiniteVectors.lean",
+              "bytes": 11283
+            },
+            {
+              "path": "formal/RNA/AtMostThree/Grammar.lean",
+              "bytes": 8010
+            },
+            {
+              "path": "formal/RNA/AtMostThree/GrammarCoverage.lean",
+              "bytes": 7639
+            },
+            {
+              "path": "formal/RNA/AtMostThree/GrammarInduction.lean",
+              "bytes": 4444
+            },
+            {
+              "path": "formal/RNA/AtMostThree/Minimum.lean",
+              "bytes": 2924
+            },
+            {
+              "path": "formal/RNA/AtMostThree/NegativeBridge.lean",
+              "bytes": 6663
+            },
+            {
+              "path": "formal/RNA/AtMostThree/NegativeCases.lean",
+              "bytes": 252
+            },
+            {
+              "path": "formal/RNA/AtMostThree/NegativeDP.lean",
+              "bytes": 5468
+            },
+            {
+              "path": "formal/RNA/AtMostThree/NegativeDPSemantics.lean",
+              "bytes": 1067
+            },
+            {
+              "path": "formal/RNA/AtMostThree/NegativeMod1.lean",
+              "bytes": 838
+            },
+            {
+              "path": "formal/RNA/AtMostThree/NegativeMod2.lean",
+              "bytes": 3390
+            },
+            {
+              "path": "formal/RNA/AtMostThree/NegativeMod3.lean",
+              "bytes": 3712
+            },
+            {
+              "path": "formal/RNA/AtMostThree/NegativeMod4.lean",
+              "bytes": 4103
+            },
+            {
+              "path": "formal/RNA/AtMostThree/NegativeMod5.lean",
+              "bytes": 5406
+            },
+            {
+              "path": "formal/RNA/AtMostThree/NegativeMod6.lean",
+              "bytes": 8328
+            },
+            {
+              "path": "formal/RNA/AtMostThree/NegativeMod7.lean",
+              "bytes": 21850
+            },
+            {
+              "path": "formal/RNA/AtMostThree/NegativeTrees.lean",
+              "bytes": 3137
+            },
+            {
+              "path": "formal/RNA/AtMostThree/Ports.lean",
+              "bytes": 820
+            },
+            {
+              "path": "formal/RNA/AtMostThree/Structure.lean",
+              "bytes": 5595
+            },
+            {
+              "path": "formal/RNA/AtMostThree/StructurePorts.lean",
+              "bytes": 6111
+            },
+            {
+              "path": "formal/RNA/AtMostThree/TargetClass.lean",
+              "bytes": 1207
+            },
+            {
+              "path": "formal/RNA/AtMostTwoShort/AxiomAudit.lean",
+              "bytes": 2625
+            },
+            {
+              "path": "formal/RNA/AtMostTwoShort/Designability.lean",
+              "bytes": 5827
+            },
+            {
+              "path": "formal/RNA/AtMostTwoShort/Examples.lean",
+              "bytes": 32666
+            },
+            {
+              "path": "formal/RNA/AtMostTwoShort/GlobalColoring.lean",
+              "bytes": 10979
+            },
+            {
+              "path": "formal/RNA/AtMostTwoShort/Interface.lean",
+              "bytes": 8065
+            },
+            {
+              "path": "formal/RNA/AtMostTwoShort/PublicationExamples.lean",
+              "bytes": 21668
+            },
+            {
+              "path": "formal/RNA/AtMostTwoShort/PublicationExamplesAxiomAudit.lean",
+              "bytes": 2007
+            },
+            {
+              "path": "formal/RNA/AtMostTwoShort/ResourceAllocations.lean",
+              "bytes": 28957
+            },
+            {
+              "path": "formal/RNA/AtMostTwoShort/ResourceCertificate.lean",
+              "bytes": 5666
+            },
+            {
+              "path": "formal/RNA/AtMostTwoShort/ResourceRoot.lean",
+              "bytes": 26705
+            },
+            {
+              "path": "formal/RNA/AtMostTwoShort/ShortCount.lean",
+              "bytes": 16676
+            },
+            {
+              "path": "formal/RNA/AtMostTwoShort/SubtreeConstruction.lean",
+              "bytes": 16408
+            },
+            {
+              "path": "formal/RNA/AtMostTwoShort/TargetClass.lean",
+              "bytes": 6422
+            },
+            {
+              "path": "formal/RNA/AtMostTwoShort/Transfers.lean",
+              "bytes": 19949
+            },
+            {
+              "path": "formal/RNA/AtomicDesign.lean",
+              "bytes": 34114
+            },
+            {
+              "path": "formal/RNA/AxiomAudit.lean",
+              "bytes": 1260
+            },
+            {
+              "path": "formal/RNA/Color.lean",
+              "bytes": 7315
+            },
+            {
+              "path": "formal/RNA/Coloring.lean",
+              "bytes": 10009
+            },
+            {
+              "path": "formal/RNA/Endpoint.lean",
+              "bytes": 21678
+            },
+            {
+              "path": "formal/RNA/Examples.lean",
+              "bytes": 3460
+            },
+            {
+              "path": "formal/RNA/FinalAxiomAudit.lean",
+              "bytes": 2848
+            },
+            {
+              "path": "formal/RNA/GlobalColoring.lean",
+              "bytes": 9279
+            },
+            {
+              "path": "formal/RNA/GlobalSequence.lean",
+              "bytes": 6074
+            },
+            {
+              "path": "formal/RNA/Helix.lean",
+              "bytes": 11832
+            },
+            {
+              "path": "formal/RNA/HelixPartition.lean",
+              "bytes": 32175
+            },
+            {
+              "path": "formal/RNA/HelixSubtree.lean",
+              "bytes": 36854
+            },
+            {
+              "path": "formal/RNA/HelixTransfer.lean",
+              "bytes": 29335
+            },
+            {
+              "path": "formal/RNA/HelixTransferBridge.lean",
+              "bytes": 16763
+            },
+            {
+              "path": "formal/RNA/IntervalTree.lean",
+              "bytes": 13306
+            },
+            {
+              "path": "formal/RNA/LevelImbalance.lean",
+              "bytes": 13393
+            },
+            {
+              "path": "formal/RNA/LocalAllocations.lean",
+              "bytes": 52656
+            },
+            {
+              "path": "formal/RNA/MatchingPartner.lean",
+              "bytes": 5423
+            },
+            {
+              "path": "formal/RNA/Milestone2AxiomAudit.lean",
+              "bytes": 1746
+            },
+            {
+              "path": "formal/RNA/Milestone2Examples.lean",
+              "bytes": 9944
+            },
+            {
+              "path": "formal/RNA/Milestone3AxiomAudit.lean",
+              "bytes": 822
+            },
+            {
+              "path": "formal/RNA/Milestone3Examples.lean",
+              "bytes": 25499
+            },
+            {
+              "path": "formal/RNA/Milestone3Local.lean",
+              "bytes": 15377
+            },
+            {
+              "path": "formal/RNA/Milestone4AxiomAudit.lean",
+              "bytes": 1475
+            },
+            {
+              "path": "formal/RNA/Milestone4Examples.lean",
+              "bytes": 37884
+            },
+            {
+              "path": "formal/RNA/Milestone5Examples.lean",
+              "bytes": 14753
+            },
+            {
+              "path": "formal/RNA/Motifs.lean",
+              "bytes": 3594
+            },
+            {
+              "path": "formal/RNA/NoTie.lean",
+              "bytes": 3062
+            },
+            {
+              "path": "formal/RNA/OneShortHelixDesignability.lean",
+              "bytes": 1577
+            },
+            {
+              "path": "formal/RNA/PairedRestriction.lean",
+              "bytes": 35337
+            },
+            {
+              "path": "formal/RNA/PairingInventory.lean",
+              "bytes": 41178
+            },
+            {
+              "path": "formal/RNA/PositionRole.lean",
+              "bytes": 8070
+            },
+            {
+              "path": "formal/RNA/PrefixBalance.lean",
+              "bytes": 24075
+            },
+            {
+              "path": "formal/RNA/Saturable.lean",
+              "bytes": 32418
+            },
+            {
+              "path": "formal/RNA/SaturatedUniqueness.lean",
+              "bytes": 58236
+            },
+            {
+              "path": "formal/RNA/SequenceAssignment.lean",
+              "bytes": 16121
+            },
+            {
+              "path": "formal/RNA/SequenceCertificate.lean",
+              "bytes": 11245
+            },
+            {
+              "path": "formal/RNA/Statement.lean",
+              "bytes": 709
+            },
+            {
+              "path": "formal/RNA/Structure.lean",
+              "bytes": 12809
+            },
+            {
+              "path": "formal/RNA/StructureOperations.lean",
+              "bytes": 57627
+            },
+            {
+              "path": "formal/RNA/StructureTransport.lean",
+              "bytes": 14251
+            },
+            {
+              "path": "formal/RNA/SubtreeColoring.lean",
+              "bytes": 23654
+            },
+            {
+              "path": "formal/RNA/SubtreeConstruction.lean",
+              "bytes": 12533
+            },
+            {
+              "path": "formal/RNA/TargetClass.lean",
+              "bytes": 2114
+            },
+            {
+              "path": "formal/RNA/TiedCompetitor.lean",
+              "bytes": 4414
+            },
+            {
+              "path": "formal/RNA/Word.lean",
+              "bytes": 4524
+            },
+            {
+              "path": "formal/RNA.lean",
+              "bytes": 1916
+            },
+            {
+              "path": "formal/scripts/audit_handwritten_lean_tokens.py",
+              "bytes": 3829
+            },
+            {
+              "path": "formal/scripts/audit_source_integrity.py",
+              "bytes": 5178
+            },
+            {
+              "path": "formal/scripts/measure_formalization.py",
+              "bytes": 14805
+            },
+            {
+              "path": "formal/tools/audit_declarations.py",
+              "bytes": 1841
+            },
+            {
+              "path": "formal/tools/check_statements.lean",
+              "bytes": 1620
+            },
+            {
+              "path": "formal/tools/generate_concrete_targets.py",
+              "bytes": 6326
+            },
+            {
+              "path": "formal/tools/generate_finite_data.py",
+              "bytes": 3600
+            },
+            {
+              "path": "formal/tools/generate_finite_rows.py",
+              "bytes": 8533
+            },
+            {
+              "path": "formal/tools/generate_negative_cases.py",
+              "bytes": 4079
+            },
+            {
+              "path": "formal/tools/generate_negative_trees.py",
+              "bytes": 2507
+            },
+            {
+              "path": "formal/tools/verify_generation.py",
+              "bytes": 6011
+            },
+            {
+              "path": "SHA256SUMS.txt",
+              "bytes": 32108
+            }
+          ],
+          "findings": [
+            {
+              "path": "evidence/finite/Finite.log",
+              "kind": "windows_personal_path",
+              "count": 3,
+              "lines": [
+                1,
+                2
+              ],
+              "sensitive_candidate": false
+            },
+            {
+              "path": "evidence/finite/FiniteLookup.log",
+              "kind": "windows_personal_path",
+              "count": 3,
+              "lines": [
+                1,
+                2
+              ],
+              "sensitive_candidate": false
+            },
+            {
+              "path": "evidence/finite/FiniteRoot00.log",
+              "kind": "windows_personal_path",
+              "count": 3,
+              "lines": [
+                1,
+                2
+              ],
+              "sensitive_candidate": false
+            },
+            {
+              "path": "evidence/finite/FiniteRoot01.log",
+              "kind": "windows_personal_path",
+              "count": 3,
+              "lines": [
+                1,
+                2
+              ],
+              "sensitive_candidate": false
+            },
+            {
+              "path": "evidence/finite/FiniteRoot02.log",
+              "kind": "windows_personal_path",
+              "count": 3,
+              "lines": [
+                1,
+                2
+              ],
+              "sensitive_candidate": false
+            },
+            {
+              "path": "evidence/finite/FiniteRoot03.log",
+              "kind": "windows_personal_path",
+              "count": 3,
+              "lines": [
+                1,
+                2
+              ],
+              "sensitive_candidate": false
+            },
+            {
+              "path": "evidence/finite/FiniteRoot04.log",
+              "kind": "windows_personal_path",
+              "count": 3,
+              "lines": [
+                1,
+                2
+              ],
+              "sensitive_candidate": false
+            },
+            {
+              "path": "evidence/finite/FiniteRoot05.log",
+              "kind": "windows_personal_path",
+              "count": 3,
+              "lines": [
+                1,
+                2
+              ],
+              "sensitive_candidate": false
+            },
+            {
+              "path": "evidence/finite/FiniteRoot06.log",
+              "kind": "windows_personal_path",
+              "count": 3,
+              "lines": [
+                1,
+                2
+              ],
+              "sensitive_candidate": false
+            },
+            {
+              "path": "evidence/finite/FiniteRoot07.log",
+              "kind": "windows_personal_path",
+              "count": 3,
+              "lines": [
+                1,
+                2
+              ],
+              "sensitive_candidate": false
+            },
+            {
+              "path": "evidence/finite/FiniteRoot08.log",
+              "kind": "windows_personal_path",
+              "count": 3,
+              "lines": [
+                1,
+                2
+              ],
+              "sensitive_candidate": false
+            },
+            {
+              "path": "evidence/finite/FiniteRoot09.log",
+              "kind": "windows_personal_path",
+              "count": 3,
+              "lines": [
+                1,
+                2
+              ],
+              "sensitive_candidate": false
+            },
+            {
+              "path": "evidence/finite/FiniteStack00.log",
+              "kind": "windows_personal_path",
+              "count": 3,
+              "lines": [
+                1,
+                2
+              ],
+              "sensitive_candidate": false
+            },
+            {
+              "path": "evidence/finite/FiniteStack01.log",
+              "kind": "windows_personal_path",
+              "count": 3,
+              "lines": [
+                1,
+                2
+              ],
+              "sensitive_candidate": false
+            },
+            {
+              "path": "evidence/finite/FiniteStack02.log",
+              "kind": "windows_personal_path",
+              "count": 3,
+              "lines": [
+                1,
+                2
+              ],
+              "sensitive_candidate": false
+            },
+            {
+              "path": "evidence/finite/FiniteTerm00.log",
+              "kind": "windows_personal_path",
+              "count": 3,
+              "lines": [
+                1,
+                2
+              ],
+              "sensitive_candidate": false
+            },
+            {
+              "path": "evidence/finite/FiniteTerm01.log",
+              "kind": "windows_personal_path",
+              "count": 3,
+              "lines": [
+                1,
+                2
+              ],
+              "sensitive_candidate": false
+            },
+            {
+              "path": "evidence/finite/FiniteTerm02.log",
+              "kind": "windows_personal_path",
+              "count": 3,
+              "lines": [
+                1,
+                2
+              ],
+              "sensitive_candidate": false
+            },
+            {
+              "path": "evidence/finite/FiniteTerm03.log",
+              "kind": "windows_personal_path",
+              "count": 3,
+              "lines": [
+                1,
+                2
+              ],
+              "sensitive_candidate": false
+            },
+            {
+              "path": "evidence/finite/FiniteTerm04.log",
+              "kind": "windows_personal_path",
+              "count": 3,
+              "lines": [
+                1,
+                2
+              ],
+              "sensitive_candidate": false
+            },
+            {
+              "path": "evidence/finite/FiniteTerm05.log",
+              "kind": "windows_personal_path",
+              "count": 3,
+              "lines": [
+                1,
+                2
+              ],
+              "sensitive_candidate": false
+            },
+            {
+              "path": "evidence/finite/FiniteTerm06.log",
+              "kind": "windows_personal_path",
+              "count": 3,
+              "lines": [
+                1,
+                2
+              ],
+              "sensitive_candidate": false
+            },
+            {
+              "path": "evidence/finite/FiniteTerm07.log",
+              "kind": "windows_personal_path",
+              "count": 3,
+              "lines": [
+                1,
+                2
+              ],
+              "sensitive_candidate": false
+            },
+            {
+              "path": "evidence/finite/FiniteTerm08.log",
+              "kind": "windows_personal_path",
+              "count": 3,
+              "lines": [
+                1,
+                2
+              ],
+              "sensitive_candidate": false
+            },
+            {
+              "path": "evidence/finite/FiniteTerm09.log",
+              "kind": "windows_personal_path",
+              "count": 3,
+              "lines": [
+                1,
+                2
+              ],
+              "sensitive_candidate": false
+            },
+            {
+              "path": "evidence/finite/FiniteTerm10.log",
+              "kind": "windows_personal_path",
+              "count": 3,
+              "lines": [
+                1,
+                2
+              ],
+              "sensitive_candidate": false
+            },
+            {
+              "path": "evidence/finite/FiniteTerm11.log",
+              "kind": "windows_personal_path",
+              "count": 3,
+              "lines": [
+                1,
+                2
+              ],
+              "sensitive_candidate": false
+            },
+            {
+              "path": "evidence/finite/FiniteTerm12.log",
+              "kind": "windows_personal_path",
+              "count": 3,
+              "lines": [
+                1,
+                2
+              ],
+              "sensitive_candidate": false
+            },
+            {
+              "path": "evidence/finite/FiniteTerm13.log",
+              "kind": "windows_personal_path",
+              "count": 3,
+              "lines": [
+                1,
+                2
+              ],
+              "sensitive_candidate": false
+            },
+            {
+              "path": "evidence/finite/FiniteTerm14.log",
+              "kind": "windows_personal_path",
+              "count": 3,
+              "lines": [
+                1,
+                2
+              ],
+              "sensitive_candidate": false
+            },
+            {
+              "path": "evidence/finite/FiniteTerm15.log",
+              "kind": "windows_personal_path",
+              "count": 3,
+              "lines": [
+                1,
+                2
+              ],
+              "sensitive_candidate": false
+            },
+            {
+              "path": "evidence/finite/FiniteTerm16.log",
+              "kind": "windows_personal_path",
+              "count": 3,
+              "lines": [
+                1,
+                2
+              ],
+              "sensitive_candidate": false
+            },
+            {
+              "path": "evidence/finite/FiniteVectors.log",
+              "kind": "windows_personal_path",
+              "count": 3,
+              "lines": [
+                1,
+                2
+              ],
+              "sensitive_candidate": false
+            },
+            {
+              "path": "evidence/pins.log",
+              "kind": "windows_personal_path",
+              "count": 3,
+              "lines": [
+                4,
+                5,
+                6
+              ],
+              "sensitive_candidate": false
+            },
+            {
+              "path": "formal/docs/AT_MOST_TWO_RELEASE_MANIFEST.md",
+              "kind": "unix_user_path",
+              "count": 1,
+              "lines": [
+                86
+              ],
+              "sensitive_candidate": false
+            },
+            {
+              "path": "formal/docs/AXIOM_AUDIT.md",
+              "kind": "unix_user_path",
+              "count": 1,
+              "lines": [
+                6
+              ],
+              "sensitive_candidate": false
+            },
+            {
+              "path": "formal/docs/FINAL_RELEASE_MANIFEST.md",
+              "kind": "unix_user_path",
+              "count": 3,
+              "lines": [
+                109,
+                126,
+                130
+              ],
+              "sensitive_candidate": false
+            },
+            {
+              "path": "formal/docs/FORMALIZATION_METRICS.md",
+              "kind": "unix_user_path",
+              "count": 1,
+              "lines": [
+                19
+              ],
+              "sensitive_candidate": false
+            },
+            {
+              "path": "formal/docs/MILESTONE_1_REPORT.md",
+              "kind": "unix_user_path",
+              "count": 2,
+              "lines": [
+                144,
+                145
+              ],
+              "sensitive_candidate": false
+            },
+            {
+              "path": "formal/docs/MILESTONE_2_REPORT.md",
+              "kind": "unix_user_path",
+              "count": 1,
+              "lines": [
+                19
+              ],
+              "sensitive_candidate": false
+            },
+            {
+              "path": "formal/docs/MILESTONE_3_REPORT.md",
+              "kind": "unix_user_path",
+              "count": 1,
+              "lines": [
+                20
+              ],
+              "sensitive_candidate": false
+            },
+            {
+              "path": "formal/docs/MILESTONE_5_REPORT.md",
+              "kind": "unix_user_path",
+              "count": 1,
+              "lines": [
+                265
+              ],
+              "sensitive_candidate": false
+            },
+            {
+              "path": "formal/docs/PUBLICATION_RELEASE_BUILD.log",
+              "kind": "unix_user_path",
+              "count": 1,
+              "lines": [
+                5
+              ],
+              "sensitive_candidate": false
+            },
+            {
+              "path": "formal/docs/PUBLICATION_RELEASE_METRICS.md",
+              "kind": "unix_user_path",
+              "count": 3,
+              "lines": [
+                14,
+                74,
+                89
+              ],
+              "sensitive_candidate": false
+            },
+            {
+              "path": "formal/docs/THEOREM_CLOSURE_IDENTITY_REPORT.md",
+              "kind": "unix_user_path",
+              "count": 2,
+              "lines": [
+                24,
+                28
+              ],
+              "sensitive_candidate": false
+            },
+            {
+              "path": "formal/paper/Designability_of_RNA_Targets_with_Up_to_Two_Length_2_Helices.tex",
+              "kind": "email_address",
+              "count": 1,
+              "lines": [
+                130
+              ],
+              "sensitive_candidate": false
+            },
+            {
+              "path": "formal/paper/docs/INPUT_PROVENANCE.md",
+              "kind": "unix_user_path",
+              "count": 1,
+              "lines": [
+                13
+              ],
+              "sensitive_candidate": false
+            }
+          ],
+          "nested": [
+            {
+              "archive": "RNA_DESIGN_3_LEAN_INDEPENDENT_AUDIT_20261201.zip!/RNA_DESIGN_3_LEAN_INDEPENDENT_AUDIT_20261201/source/RNA_DESIGN_3_LEAN_VERIFIED.zip!/formal/input/RNA_DESIGN_3_RECONCILED_20261130.zip",
+              "file_count": 49,
+              "file_bytes": 454377,
+              "files": [
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/MANIFEST.json",
+                  "bytes": 7625
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/PROVENANCE.json",
+                  "bytes": 1718
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/README.txt",
+                  "bytes": 2663
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/REPLAY.py",
+                  "bytes": 5841
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/REPLAY_LOG.txt",
+                  "bytes": 9044
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/REPLAY_RECEIPT.json",
+                  "bytes": 19427
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/REPORT_JA.txt",
+                  "bytes": 12122
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/incoming/rna_audit/calib.log",
+                  "bytes": 859
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/incoming/rna_audit/calib.py",
+                  "bytes": 1040
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/incoming/rna_audit/closure.py",
+                  "bytes": 5602
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/incoming/rna_audit/closure_f.py",
+                  "bytes": 6034
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/incoming/rna_audit/closure_family_m8.log",
+                  "bytes": 451
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/incoming/rna_audit/closure_full_m2.log",
+                  "bytes": 861
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/incoming/rna_audit/closure_full_m4.log",
+                  "bytes": 920
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/incoming/rna_audit/closure_meet.py",
+                  "bytes": 1924
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/incoming/rna_audit/closure_ops.py",
+                  "bytes": 3012
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/incoming/rna_audit/killed_closure_full_m6.partial.log",
+                  "bytes": 178
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/incoming/rna_audit/killed_closure_full_m7.partial.log",
+                  "bytes": 181
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/incoming/rna_audit/killed_closure_full_m8.partial.log",
+                  "bytes": 114
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/incoming/rna_audit/random_check.py",
+                  "bytes": 3813
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/incoming/rna_audit/random_runs.log",
+                  "bytes": 1285
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/incoming/rna_audit/rna.py",
+                  "bytes": 8628
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/incoming/rna_audit/rna_audit_log.txt",
+                  "bytes": 8976
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/independent/audit_closure_cache.py",
+                  "bytes": 11570
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/independent/closure_audit_comparison.json",
+                  "bytes": 10961
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/independent/closure_audit_findings.md",
+                  "bytes": 4767
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/independent/closure_cost_cache_m8.json",
+                  "bytes": 9726
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/independent/closure_cost_cache_m8.log",
+                  "bytes": 451
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/independent/closure_f_cost_cache.py",
+                  "bytes": 6037
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/independent/closure_original_m8.json",
+                  "bytes": 9723
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/independent/closure_original_m8.log",
+                  "bytes": 451
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/literature_audit/claude_random_gu_lean_audit.md",
+                  "bytes": 10064
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/literature_audit/gu_distinct_targets.txt",
+                  "bytes": 56044
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/literature_audit/gu_extension_primary_source.json",
+                  "bytes": 1100
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/literature_audit/primary_lean_source_metadata.json",
+                  "bytes": 1472
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/literature_audit/random_sample_reproduction_results.json",
+                  "bytes": 3186
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/literature_audit/reproduce_random_sample_counts.py",
+                  "bytes": 5420
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/literature_audit/wc_distinct_targets.txt",
+                  "bytes": 90673
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/mod7/MINIMUM_UNIVERSAL_MODULUS.md",
+                  "bytes": 4121
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/mod7/counterexamples_minimal_modulus_8.json",
+                  "bytes": 1196
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/mod7/external_original_controls_verified.json",
+                  "bytes": 4149
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/mod7/minimum_modulus_external_replay.json",
+                  "bytes": 1941
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/mod7/mod7_counterexample_137.dbn",
+                  "bytes": 138
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/mod7/mod7_counterexample_137_mod8_sequence.txt",
+                  "bytes": 138
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/mod7/mod7_reduced_external_verified.json",
+                  "bytes": 3130
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/mod7/reproduce_minimum_modulus.py",
+                  "bytes": 3416
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/source_bundles/RNA_DESIGN_3_MOD8_20261130.zip",
+                  "bytes": 83423
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/source_bundles/rna_audit.zip",
+                  "bytes": 19786
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/source_bundles/rna_audit_log.txt",
+                  "bytes": 8976
+                }
+              ],
+              "findings": [
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/independent/closure_cost_cache_m8.json",
+                  "kind": "ephemeral_workspace_path",
+                  "count": 1,
+                  "lines": [
+                    2
+                  ],
+                  "sensitive_candidate": false
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/independent/closure_original_m8.json",
+                  "kind": "ephemeral_workspace_path",
+                  "count": 1,
+                  "lines": [
+                    2
+                  ],
+                  "sensitive_candidate": false
+                },
+                {
+                  "path": "RNA_DESIGN_3_RECONCILED_20261130/mod7/external_original_controls_verified.json",
+                  "kind": "ephemeral_workspace_path",
+                  "count": 1,
+                  "lines": [
+                    2
+                  ],
+                  "sensitive_candidate": false
+                }
+              ],
+              "nested": [
+                {
+                  "archive": "RNA_DESIGN_3_LEAN_INDEPENDENT_AUDIT_20261201.zip!/RNA_DESIGN_3_LEAN_INDEPENDENT_AUDIT_20261201/source/RNA_DESIGN_3_LEAN_VERIFIED.zip!/formal/input/RNA_DESIGN_3_RECONCILED_20261130.zip!/RNA_DESIGN_3_RECONCILED_20261130/source_bundles/RNA_DESIGN_3_MOD8_20261130.zip",
+                  "file_count": 35,
+                  "file_bytes": 1111011,
+                  "files": [
+                    {
+                      "path": "RNA_DESIGN_3_MOD8_20261130/MANIFEST.json",
+                      "bytes": 6009
+                    },
+                    {
+                      "path": "RNA_DESIGN_3_MOD8_20261130/MATHEMATICAL_AUDIT.txt",
+                      "bytes": 1748
+                    },
+                    {
+                      "path": "RNA_DESIGN_3_MOD8_20261130/README.txt",
+                      "bytes": 4205
+                    },
+                    {
+                      "path": "RNA_DESIGN_3_MOD8_20261130/REPLAY.py",
+                      "bytes": 2403
+                    },
+                    {
+                      "path": "RNA_DESIGN_3_MOD8_20261130/REPORT_JA.txt",
+                      "bytes": 9446
+                    },
+                    {
+                      "path": "RNA_DESIGN_3_MOD8_20261130/appendix/canonical_gluing_counterexample_minimized.json",
+                      "bytes": 3964
+                    },
+                    {
+                      "path": "RNA_DESIGN_3_MOD8_20261130/appendix/colored_counterexample_audit.json",
+                      "bytes": 5173
+                    },
+                    {
+                      "path": "RNA_DESIGN_3_MOD8_20261130/appendix/fixed_U_16_counterexample.json",
+                      "bytes": 2887
+                    },
+                    {
+                      "path": "RNA_DESIGN_3_MOD8_20261130/appendix/gluing_counterexample_22nt.json",
+                      "bytes": 1139
+                    },
+                    {
+                      "path": "RNA_DESIGN_3_MOD8_20261130/appendix/gluing_limit_report.md",
+                      "bytes": 4140
+                    },
+                    {
+                      "path": "RNA_DESIGN_3_MOD8_20261130/appendix/partition_profiles.json",
+                      "bytes": 48245
+                    },
+                    {
+                      "path": "RNA_DESIGN_3_MOD8_20261130/constructive/check_m8_22_palette_certificate.py",
+                      "bytes": 5540
+                    },
+                    {
+                      "path": "RNA_DESIGN_3_MOD8_20261130/constructive/m8_22_palette_certificate.json",
+                      "bytes": 7092
+                    },
+                    {
+                      "path": "RNA_DESIGN_3_MOD8_20261130/constructive/m8_22_palette_check_results.json",
+                      "bytes": 544
+                    },
+                    {
+                      "path": "RNA_DESIGN_3_MOD8_20261130/constructive/m8_22_palette_transition_certificate.json",
+                      "bytes": 570774
+                    },
+                    {
+                      "path": "RNA_DESIGN_3_MOD8_20261130/constructive/mod8_22_palette_certificate_explained.md",
+                      "bytes": 14092
+                    },
+                    {
+                      "path": "RNA_DESIGN_3_MOD8_20261130/independent/checker.py",
+                      "bytes": 12953
+                    },
+                    {
+                      "path": "RNA_DESIGN_3_MOD8_20261130/independent/full_m8_independent_verification.json",
+                      "bytes": 278668
+                    },
+                    {
+                      "path": "RNA_DESIGN_3_MOD8_20261130/independent/m8_probe_inputs.json",
+                      "bytes": 1457
+                    },
+                    {
+                      "path": "RNA_DESIGN_3_MOD8_20261130/independent/m8_probe_results.json",
+                      "bytes": 19888
+                    },
+                    {
+                      "path": "RNA_DESIGN_3_MOD8_20261130/independent/probe_m8.py",
+                      "bytes": 1950
+                    },
+                    {
+                      "path": "RNA_DESIGN_3_MOD8_20261130/independent/verify_full_m8.py",
+                      "bytes": 9955
+                    },
+                    {
+                      "path": "RNA_DESIGN_3_MOD8_20261130/replay.log",
+                      "bytes": 2992
+                    },
+                    {
+                      "path": "RNA_DESIGN_3_MOD8_20261130/replay_results.json",
+                      "bytes": 874
+                    },
+                    {
+                      "path": "RNA_DESIGN_3_MOD8_20261130/results/hard_full_m8.json",
+                      "bytes": 51665
+                    },
+                    {
+                      "path": "RNA_DESIGN_3_MOD8_20261130/results/hard_full_m8.log",
+                      "bytes": 1144
+                    },
+                    {
+                      "path": "RNA_DESIGN_3_MOD8_20261130/results/small_modulus_controls_verified.json",
+                      "bytes": 2847
+                    },
+                    {
+                      "path": "RNA_DESIGN_3_MOD8_20261130/root/bits256.hpp",
+                      "bytes": 1592
+                    },
+                    {
+                      "path": "RNA_DESIGN_3_MOD8_20261130/root/hard_full_search.cpp",
+                      "bytes": 6911
+                    },
+                    {
+                      "path": "RNA_DESIGN_3_MOD8_20261130/theory/mod8_certificate.json",
+                      "bytes": 3967
+                    },
+                    {
+                      "path": "RNA_DESIGN_3_MOD8_20261130/theory/mod8_certificate_verification.json",
+                      "bytes": 1412
+                    },
+                    {
+                      "path": "RNA_DESIGN_3_MOD8_20261130/theory/mod8_compact_certificate_verification.json",
+                      "bytes": 1406
+                    },
+                    {
+                      "path": "RNA_DESIGN_3_MOD8_20261130/theory/mod8_search_dump_verification.json",
+                      "bytes": 1404
+                    },
+                    {
+                      "path": "RNA_DESIGN_3_MOD8_20261130/theory/mod8_universal_certificate_proof.md",
+                      "bytes": 15622
+                    },
+                    {
+                      "path": "RNA_DESIGN_3_MOD8_20261130/theory/verify_mod8_certificate.py",
+                      "bytes": 6903
+                    }
+                  ],
+                  "findings": [
+                    {
+                      "path": "RNA_DESIGN_3_MOD8_20261130/independent/full_m8_independent_verification.json",
+                      "kind": "ephemeral_workspace_path",
+                      "count": 1,
+                      "lines": [
+                        2
+                      ],
+                      "sensitive_candidate": false
+                    },
+                    {
+                      "path": "RNA_DESIGN_3_MOD8_20261130/replay.log",
+                      "kind": "ephemeral_workspace_path",
+                      "count": 1,
+                      "lines": [
+                        4
+                      ],
+                      "sensitive_candidate": false
+                    },
+                    {
+                      "path": "RNA_DESIGN_3_MOD8_20261130/theory/mod8_certificate_verification.json",
+                      "kind": "ephemeral_workspace_path",
+                      "count": 1,
+                      "lines": [
+                        3
+                      ],
+                      "sensitive_candidate": false
+                    },
+                    {
+                      "path": "RNA_DESIGN_3_MOD8_20261130/theory/mod8_compact_certificate_verification.json",
+                      "kind": "ephemeral_workspace_path",
+                      "count": 1,
+                      "lines": [
+                        3
+                      ],
+                      "sensitive_candidate": false
+                    },
+                    {
+                      "path": "RNA_DESIGN_3_MOD8_20261130/theory/mod8_search_dump_verification.json",
+                      "kind": "ephemeral_workspace_path",
+                      "count": 1,
+                      "lines": [
+                        3
+                      ],
+                      "sensitive_candidate": false
+                    }
+                  ],
+                  "nested": []
+                },
+                {
+                  "archive": "RNA_DESIGN_3_LEAN_INDEPENDENT_AUDIT_20261201.zip!/RNA_DESIGN_3_LEAN_INDEPENDENT_AUDIT_20261201/source/RNA_DESIGN_3_LEAN_VERIFIED.zip!/formal/input/RNA_DESIGN_3_RECONCILED_20261130.zip!/RNA_DESIGN_3_RECONCILED_20261130/source_bundles/rna_audit.zip",
+                  "file_count": 16,
+                  "file_bytes": 43878,
+                  "files": [
+                    {
+                      "path": "rna_audit/calib.log",
+                      "bytes": 859
+                    },
+                    {
+                      "path": "rna_audit/random_check.py",
+                      "bytes": 3813
+                    },
+                    {
+                      "path": "rna_audit/random_runs.log",
+                      "bytes": 1285
+                    },
+                    {
+                      "path": "rna_audit/closure_full_m4.log",
+                      "bytes": 920
+                    },
+                    {
+                      "path": "rna_audit/closure_f.py",
+                      "bytes": 6034
+                    },
+                    {
+                      "path": "rna_audit/closure_family_m8.log",
+                      "bytes": 451
+                    },
+                    {
+                      "path": "rna_audit/killed_closure_full_m8.partial.log",
+                      "bytes": 114
+                    },
+                    {
+                      "path": "rna_audit/closure_ops.py",
+                      "bytes": 3012
+                    },
+                    {
+                      "path": "rna_audit/closure.py",
+                      "bytes": 5602
+                    },
+                    {
+                      "path": "rna_audit/killed_closure_full_m6.partial.log",
+                      "bytes": 178
+                    },
+                    {
+                      "path": "rna_audit/rna_audit_log.txt",
+                      "bytes": 8976
+                    },
+                    {
+                      "path": "rna_audit/closure_full_m2.log",
+                      "bytes": 861
+                    },
+                    {
+                      "path": "rna_audit/killed_closure_full_m7.partial.log",
+                      "bytes": 181
+                    },
+                    {
+                      "path": "rna_audit/rna.py",
+                      "bytes": 8628
+                    },
+                    {
+                      "path": "rna_audit/closure_meet.py",
+                      "bytes": 1924
+                    },
+                    {
+                      "path": "rna_audit/calib.py",
+                      "bytes": 1040
+                    }
+                  ],
+                  "findings": [],
+                  "nested": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

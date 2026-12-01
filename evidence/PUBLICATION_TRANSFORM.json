@@ -1,0 +1,462 @@
+{
+  "schema": "rna-design3-publication-transform-v1",
+  "status": "PASS",
+  "date": "2026-12-01",
+  "source_archives": {
+    "supplied_formal_archive": {
+      "filename": "RNA_DESIGN_3_LEAN_VERIFIED.zip",
+      "sha256": "a820e270fcc2c7fd217b589e5c7cbb31da86da579c070a711ec05fccc6c50b7a",
+      "published_raw": false
+    },
+    "independent_linux_audit": {
+      "filename": "RNA_DESIGN_3_LEAN_INDEPENDENT_AUDIT_20261201.zip",
+      "sha256": "070df4ea0c526526d8f09fac5e089a4b0e5820c7826c217ae2d7f24c62a477b8",
+      "published_raw": false
+    }
+  },
+  "rules": [
+    {
+      "kind": "windows_personal_home",
+      "public_placeholder": "<USER_HOME>"
+    },
+    {
+      "kind": "wsl_windows_personal_home",
+      "public_placeholder": "<USER_HOME>"
+    },
+    {
+      "kind": "ephemeral_workspace_prefix",
+      "public_placeholder": "<WORKSPACE>"
+    },
+    {
+      "kind": "unix_personal_home",
+      "public_placeholder": "<USER_HOME>"
+    },
+    {
+      "kind": "chatgpt_conversation_url",
+      "public_placeholder": "<PRIVATE_CHAT_URL>"
+    },
+    {
+      "kind": "chatgpt_library_url",
+      "public_placeholder": "<PRIVATE_LIBRARY_URL>"
+    },
+    {
+      "kind": "library_resource_uri",
+      "public_placeholder": "<PRIVATE_LIBRARY_URI>"
+    },
+    {
+      "kind": "library_file_identifier",
+      "public_placeholder": "<PRIVATE_LIBRARY_FILE_ID>"
+    },
+    {
+      "kind": "uploaded_file_identifier",
+      "public_placeholder": "<PRIVATE_FILE_ID>"
+    }
+  ],
+  "files": [
+    {
+      "source": "supplied_formal_archive",
+      "source_path": "evidence/release-build.log",
+      "source_sha256": "2259761782f06f659cd704290f7c0009df427b15af1fb3f4e486ec90dad88f37",
+      "source_bytes": 18095,
+      "public_path": "windows/release-build.log",
+      "public_sha256": "2259761782f06f659cd704290f7c0009df427b15af1fb3f4e486ec90dad88f37",
+      "public_bytes": 18095,
+      "byte_identical": true,
+      "substitutions": {},
+      "theorem_axiom_and_exit_tokens_preserved": true
+    },
+    {
+      "source": "supplied_formal_archive",
+      "source_path": "evidence/final-axioms.log",
+      "source_sha256": "939b58f6b1f55fc1dc1cd1f5c5ff1ddd13b697e546a0b19b4aacc033b8b7b68f",
+      "source_bytes": 1002,
+      "public_path": "windows/final-axioms.log",
+      "public_sha256": "939b58f6b1f55fc1dc1cd1f5c5ff1ddd13b697e546a0b19b4aacc033b8b7b68f",
+      "public_bytes": 1002,
+      "byte_identical": true,
+      "substitutions": {},
+      "theorem_axiom_and_exit_tokens_preserved": true
+    },
+    {
+      "source": "supplied_formal_archive",
+      "source_path": "evidence/statements.log",
+      "source_sha256": "74ead2fcc53f62d4ecc5a63741cf99a9dff62c90493ed67e2bba6885c3d109af",
+      "source_bytes": 2206,
+      "public_path": "windows/statements.log",
+      "public_sha256": "74ead2fcc53f62d4ecc5a63741cf99a9dff62c90493ed67e2bba6885c3d109af",
+      "public_bytes": 2206,
+      "byte_identical": true,
+      "substitutions": {},
+      "theorem_axiom_and_exit_tokens_preserved": true
+    },
+    {
+      "source": "supplied_formal_archive",
+      "source_path": "evidence/pins.log",
+      "source_sha256": "3f0958b95b14085648610b36e60dd544afc8b0d55d032739790c63ee5927d1bd",
+      "source_bytes": 677,
+      "public_path": "windows/pins.log",
+      "public_sha256": "3f127daaec5fef384b6acac19cca6e4f8523249b74b765d24425e0ecf316b5f0",
+      "public_bytes": 668,
+      "byte_identical": false,
+      "substitutions": {
+        "windows_personal_home": 3
+      },
+      "theorem_axiom_and_exit_tokens_preserved": true
+    },
+    {
+      "source": "supplied_formal_archive",
+      "source_path": "evidence/source-integrity.json",
+      "source_sha256": "ac6b944ac22c711921c708183ceb4107f2a4c943858d847b44eba8a3bcc91fa6",
+      "source_bytes": 10316,
+      "public_path": "windows/source-integrity.json",
+      "public_sha256": "ac6b944ac22c711921c708183ceb4107f2a4c943858d847b44eba8a3bcc91fa6",
+      "public_bytes": 10316,
+      "byte_identical": true,
+      "substitutions": {},
+      "theorem_axiom_and_exit_tokens_preserved": true
+    },
+    {
+      "source": "supplied_formal_archive",
+      "source_path": "evidence/generation.json",
+      "source_sha256": "995123c0d62c7e63961e2eacdb8cb281868509b03ab7292fbabcea71b44f2ce1",
+      "source_bytes": 16452,
+      "public_path": "windows/generation.json",
+      "public_sha256": "995123c0d62c7e63961e2eacdb8cb281868509b03ab7292fbabcea71b44f2ce1",
+      "public_bytes": 16452,
+      "byte_identical": true,
+      "substitutions": {},
+      "theorem_axiom_and_exit_tokens_preserved": true
+    },
+    {
+      "source": "supplied_formal_archive",
+      "source_path": "evidence/finite-provenance.json",
+      "source_sha256": "77fb4b1d6431622a813edb1e88f4c098804ed2836890aaa26df0ba8d14298923",
+      "source_bytes": 4979,
+      "public_path": "windows/finite-provenance.json",
+      "public_sha256": "77fb4b1d6431622a813edb1e88f4c098804ed2836890aaa26df0ba8d14298923",
+      "public_bytes": 4979,
+      "byte_identical": true,
+      "substitutions": {},
+      "theorem_axiom_and_exit_tokens_preserved": true
+    },
+    {
+      "source": "supplied_formal_archive",
+      "source_path": "evidence/negative-provenance.json",
+      "source_sha256": "e12e44640bc6561f881215309b8e5f4f338492cc9569eb397ecd4a70cc471245",
+      "source_bytes": 1510,
+      "public_path": "windows/negative-provenance.json",
+      "public_sha256": "e12e44640bc6561f881215309b8e5f4f338492cc9569eb397ecd4a70cc471245",
+      "public_bytes": 1510,
+      "byte_identical": true,
+      "substitutions": {},
+      "theorem_axiom_and_exit_tokens_preserved": true
+    },
+    {
+      "source": "supplied_formal_archive",
+      "source_path": "evidence/replay.json",
+      "source_sha256": "8a598a7bc3d41d18140538dcabfba5361c1e8d0b3faf2b5b417be78b5bd88da4",
+      "source_bytes": 20059,
+      "public_path": "windows/replay.json",
+      "public_sha256": "8a598a7bc3d41d18140538dcabfba5361c1e8d0b3faf2b5b417be78b5bd88da4",
+      "public_bytes": 20059,
+      "byte_identical": true,
+      "substitutions": {},
+      "theorem_axiom_and_exit_tokens_preserved": true
+    },
+    {
+      "source": "supplied_formal_archive",
+      "source_path": "evidence/replay-details.log",
+      "source_sha256": "ebe0e407fb03e6009be496becd1f46ee84630e5684eb7438e6e44cc7cbd24c90",
+      "source_bytes": 9363,
+      "public_path": "windows/replay-details.log",
+      "public_sha256": "ebe0e407fb03e6009be496becd1f46ee84630e5684eb7438e6e44cc7cbd24c90",
+      "public_bytes": 9363,
+      "byte_identical": true,
+      "substitutions": {},
+      "theorem_axiom_and_exit_tokens_preserved": true
+    },
+    {
+      "source": "independent_linux_audit",
+      "source_path": "build_evidence/independent-build.log",
+      "source_sha256": "07f997bec4d4ac2a248944ccb4a577d4d06696efa746db2e818e30bba2908b51",
+      "source_bytes": 17569,
+      "public_path": "linux/independent-build.log",
+      "public_sha256": "07f997bec4d4ac2a248944ccb4a577d4d06696efa746db2e818e30bba2908b51",
+      "public_bytes": 17569,
+      "byte_identical": true,
+      "substitutions": {},
+      "theorem_axiom_and_exit_tokens_preserved": true
+    },
+    {
+      "source": "independent_linux_audit",
+      "source_path": "build_evidence/independent-build-result.json",
+      "source_sha256": "9f37bf116df308730574cf328c8081db1d8556460d30ffc35563d8ecec1dd349",
+      "source_bytes": 539,
+      "public_path": "linux/independent-build-result.json",
+      "public_sha256": "3c110eae6a6798fa9281c913afb1bd0fb97d6b2ee75fa066151b806e04bb22a9",
+      "public_bytes": 519,
+      "byte_identical": false,
+      "substitutions": {
+        "ephemeral_workspace_prefix": 1
+      },
+      "theorem_axiom_and_exit_tokens_preserved": true
+    },
+    {
+      "source": "independent_linux_audit",
+      "source_path": "build_evidence/fresh_axiom_audit.log",
+      "source_sha256": "d504b1802c128a2ddda016aec16b9f34251c151f1662172eed8dfd87e2206d62",
+      "source_bytes": 991,
+      "public_path": "linux/fresh_axiom_audit.log",
+      "public_sha256": "d504b1802c128a2ddda016aec16b9f34251c151f1662172eed8dfd87e2206d62",
+      "public_bytes": 991,
+      "byte_identical": true,
+      "substitutions": {},
+      "theorem_axiom_and_exit_tokens_preserved": true
+    },
+    {
+      "source": "independent_linux_audit",
+      "source_path": "build_evidence/provided_statement_check.log",
+      "source_sha256": "a19b19248197240a114cd2c6ff71c92b93f54b14bce7aa8a5841d162e609878a",
+      "source_bytes": 2179,
+      "public_path": "linux/provided_statement_check.log",
+      "public_sha256": "a19b19248197240a114cd2c6ff71c92b93f54b14bce7aa8a5841d162e609878a",
+      "public_bytes": 2179,
+      "byte_identical": true,
+      "substitutions": {},
+      "theorem_axiom_and_exit_tokens_preserved": true
+    },
+    {
+      "source": "independent_linux_audit",
+      "source_path": "build_evidence/independent_expanded_model_check.log",
+      "source_sha256": "6047a5e99d6deb9dd45003b81b72d70ae97e683d7eb8d8d70afb98c32c327d03",
+      "source_bytes": 1424,
+      "public_path": "linux/independent_expanded_model_check.log",
+      "public_sha256": "6047a5e99d6deb9dd45003b81b72d70ae97e683d7eb8d8d70afb98c32c327d03",
+      "public_bytes": 1424,
+      "byte_identical": true,
+      "substitutions": {},
+      "theorem_axiom_and_exit_tokens_preserved": true
+    },
+    {
+      "source": "independent_linux_audit",
+      "source_path": "build_evidence/final_audit_result.json",
+      "source_sha256": "a311e1dc30b979692e668ae26b1987d77329b6089a622de695f68442dfa626f7",
+      "source_bytes": 1033,
+      "public_path": "linux/final_audit_result.json",
+      "public_sha256": "a311e1dc30b979692e668ae26b1987d77329b6089a622de695f68442dfa626f7",
+      "public_bytes": 1033,
+      "byte_identical": true,
+      "substitutions": {},
+      "theorem_axiom_and_exit_tokens_preserved": true
+    },
+    {
+      "source": "independent_linux_audit",
+      "source_path": "build_evidence/project-sources-before.json",
+      "source_sha256": "09e2375d2784b7cfcebac87546c625a3ced0dce81a9a7b2ec3c64c005f53c7e4",
+      "source_bytes": 26421,
+      "public_path": "linux/project-sources-before.json",
+      "public_sha256": "09e2375d2784b7cfcebac87546c625a3ced0dce81a9a7b2ec3c64c005f53c7e4",
+      "public_bytes": 26421,
+      "byte_identical": true,
+      "substitutions": {},
+      "theorem_axiom_and_exit_tokens_preserved": true
+    },
+    {
+      "source": "independent_linux_audit",
+      "source_path": "build_evidence/dependency-cache-result.json",
+      "source_sha256": "16f893ca62225a3f20f0f183de2c7c9572993d2e53fd0abd7d88660f34b3b182",
+      "source_bytes": 262,
+      "public_path": "linux/dependency-cache-result.json",
+      "public_sha256": "e5c784b7c16be4ada30ac4db47d46f2d6f2528cfa71ae909dcba5ae70997f026",
+      "public_bytes": 242,
+      "byte_identical": false,
+      "substitutions": {
+        "ephemeral_workspace_prefix": 1
+      },
+      "theorem_axiom_and_exit_tokens_preserved": true
+    },
+    {
+      "source": "independent_linux_audit",
+      "source_path": "a1a2_audit/A1_A2_SEMANTIC_AUDIT.md",
+      "source_sha256": "9c621f1c5070688c1a00990d8a9f3d1a543e0f3ac0f88cd5d046cf31fa7bf698",
+      "source_bytes": 14510,
+      "public_path": "reviews/a1a2_audit/A1_A2_SEMANTIC_AUDIT.md",
+      "public_sha256": "9c621f1c5070688c1a00990d8a9f3d1a543e0f3ac0f88cd5d046cf31fa7bf698",
+      "public_bytes": 14510,
+      "byte_identical": true,
+      "substitutions": {},
+      "theorem_axiom_and_exit_tokens_preserved": true
+    },
+    {
+      "source": "independent_linux_audit",
+      "source_path": "a1a2_audit/audited_source_manifest.json",
+      "source_sha256": "95a8eb9e42f8b1f31fffaa2462994d8b5a966ca0b33ceac996a84ac5814d5b8a",
+      "source_bytes": 6551,
+      "public_path": "reviews/a1a2_audit/audited_source_manifest.json",
+      "public_sha256": "95a8eb9e42f8b1f31fffaa2462994d8b5a966ca0b33ceac996a84ac5814d5b8a",
+      "public_bytes": 6551,
+      "byte_identical": true,
+      "substitutions": {},
+      "theorem_axiom_and_exit_tokens_preserved": true
+    },
+    {
+      "source": "independent_linux_audit",
+      "source_path": "b_audit/B_MINIMUM_MODULUS_STATIC_AUDIT_JA.md",
+      "source_sha256": "a4675e6df6183a4fc24afa31d96c9d39ab24ec330be70f1a194643734aac8581",
+      "source_bytes": 10301,
+      "public_path": "reviews/b_audit/B_MINIMUM_MODULUS_STATIC_AUDIT_JA.md",
+      "public_sha256": "a4675e6df6183a4fc24afa31d96c9d39ab24ec330be70f1a194643734aac8581",
+      "public_bytes": 10301,
+      "byte_identical": true,
+      "substitutions": {},
+      "theorem_axiom_and_exit_tokens_preserved": true
+    },
+    {
+      "source": "independent_linux_audit",
+      "source_path": "b_audit/static_target_identity.json",
+      "source_sha256": "b09aa9f02082c80adb3138998eb1c1afb4c3ad7bbbc4d69ae11f5f937c71986a",
+      "source_bytes": 7608,
+      "public_path": "reviews/b_audit/static_target_identity.json",
+      "public_sha256": "b09aa9f02082c80adb3138998eb1c1afb4c3ad7bbbc4d69ae11f5f937c71986a",
+      "public_bytes": 7608,
+      "byte_identical": true,
+      "substitutions": {},
+      "theorem_axiom_and_exit_tokens_preserved": true
+    },
+    {
+      "source": "independent_linux_audit",
+      "source_path": "provenance_audit/PROVENANCE_AUDIT.md",
+      "source_sha256": "01838b93735cd30b7861ba112f02b464216a7d44683c37e327223082fcafdf2a",
+      "source_bytes": 10295,
+      "public_path": "reviews/provenance_audit/PROVENANCE_AUDIT.md",
+      "public_sha256": "01838b93735cd30b7861ba112f02b464216a7d44683c37e327223082fcafdf2a",
+      "public_bytes": 10295,
+      "byte_identical": true,
+      "substitutions": {},
+      "theorem_axiom_and_exit_tokens_preserved": true
+    },
+    {
+      "source": "independent_linux_audit",
+      "source_path": "provenance_audit/audit_summary.json",
+      "source_sha256": "906fcaf8c17b4e03938153f4333ca5d918cf8624c2b05a17a75b35b81dfe3c7a",
+      "source_bytes": 2117,
+      "public_path": "reviews/provenance_audit/audit_summary.json",
+      "public_sha256": "906fcaf8c17b4e03938153f4333ca5d918cf8624c2b05a17a75b35b81dfe3c7a",
+      "public_bytes": 2117,
+      "byte_identical": true,
+      "substitutions": {},
+      "theorem_axiom_and_exit_tokens_preserved": true
+    },
+    {
+      "source": "independent_linux_audit",
+      "source_path": "provenance_audit/input_and_manifest_audit.json",
+      "source_sha256": "25e12e6bf1c8a9443d0895a59856500ef6d4418da577f45c1f62099b797aa816",
+      "source_bytes": 147445,
+      "public_path": "reviews/provenance_audit/input_and_manifest_audit.json",
+      "public_sha256": "25e12e6bf1c8a9443d0895a59856500ef6d4418da577f45c1f62099b797aa816",
+      "public_bytes": 147445,
+      "byte_identical": true,
+      "substitutions": {},
+      "theorem_axiom_and_exit_tokens_preserved": true
+    },
+    {
+      "source": "independent_linux_audit",
+      "source_path": "provenance_audit/lean_source_scan_review.json",
+      "source_sha256": "cedf060db22b5b327fd2ecff65b0e06889275f128a4edcc13423c47c961c556b",
+      "source_bytes": 1462,
+      "public_path": "reviews/provenance_audit/lean_source_scan_review.json",
+      "public_sha256": "cedf060db22b5b327fd2ecff65b0e06889275f128a4edcc13423c47c961c556b",
+      "public_bytes": 1462,
+      "byte_identical": true,
+      "substitutions": {},
+      "theorem_axiom_and_exit_tokens_preserved": true
+    },
+    {
+      "source": "independent_linux_audit",
+      "source_path": "provenance_audit/regeneration_independent_summary.json",
+      "source_sha256": "631fa378ada9859ef4a762d925fd19625da491547e99c8bec24252e837b000fa",
+      "source_bytes": 387,
+      "public_path": "reviews/provenance_audit/regeneration_independent_summary.json",
+      "public_sha256": "631fa378ada9859ef4a762d925fd19625da491547e99c8bec24252e837b000fa",
+      "public_bytes": 387,
+      "byte_identical": true,
+      "substitutions": {},
+      "theorem_axiom_and_exit_tokens_preserved": true
+    },
+    {
+      "source": "independent_linux_audit",
+      "source_path": "provenance_audit/regeneration_result.json",
+      "source_sha256": "dba46b18d977a9c21369424fc5f721b5d9855c5bcf5288caf7668db1f366a68c",
+      "source_bytes": 16453,
+      "public_path": "reviews/provenance_audit/regeneration_result.json",
+      "public_sha256": "dba46b18d977a9c21369424fc5f721b5d9855c5bcf5288caf7668db1f366a68c",
+      "public_bytes": 16453,
+      "byte_identical": true,
+      "substitutions": {},
+      "theorem_axiom_and_exit_tokens_preserved": true
+    },
+    {
+      "source": "independent_linux_audit",
+      "source_path": "provenance_audit/upstream_blob_audit.json",
+      "source_sha256": "464729fff8e679e8a1b25358a3600daca032b7b80d8ed6a2b7e94e4448d85e45",
+      "source_bytes": 52295,
+      "public_path": "reviews/provenance_audit/upstream_blob_audit.json",
+      "public_sha256": "464729fff8e679e8a1b25358a3600daca032b7b80d8ed6a2b7e94e4448d85e45",
+      "public_bytes": 52295,
+      "byte_identical": true,
+      "substitutions": {},
+      "theorem_axiom_and_exit_tokens_preserved": true
+    },
+    {
+      "source": "publication_preparation_review",
+      "source_path": "PUBLICATION_REVIEW.md",
+      "source_sha256": "8778ed09f728ae7ece02ca74ca2de7ebd31b452bc10577a0fb16913881d0cc45",
+      "source_bytes": 19295,
+      "public_path": "reviews/publication/PUBLICATION_REVIEW.md",
+      "public_sha256": "8778ed09f728ae7ece02ca74ca2de7ebd31b452bc10577a0fb16913881d0cc45",
+      "public_bytes": 19295,
+      "byte_identical": true,
+      "substitutions": {},
+      "theorem_axiom_and_exit_tokens_preserved": true
+    },
+    {
+      "source": "publication_preparation_review",
+      "source_path": "publication_input_scan.json",
+      "source_sha256": "a46d667bcd64c251b9681c9ae49c209ed30e2942691e6d2914f2ef5cf5e2e2ff",
+      "source_bytes": 140263,
+      "public_path": "reviews/publication/publication_input_scan.json",
+      "public_sha256": "a46d667bcd64c251b9681c9ae49c209ed30e2942691e6d2914f2ef5cf5e2e2ff",
+      "public_bytes": 140263,
+      "byte_identical": true,
+      "substitutions": {},
+      "theorem_axiom_and_exit_tokens_preserved": true
+    },
+    {
+      "source": "publication_preparation_review",
+      "source_path": "manuscript_static_comparison.json",
+      "source_sha256": "2bbeed34420f78bfcb427dcc327c905ee4f0f309f10aa7a00ea055b94ee3ca5c",
+      "source_bytes": 568,
+      "public_path": "reviews/publication/manuscript_static_comparison.json",
+      "public_sha256": "2bbeed34420f78bfcb427dcc327c905ee4f0f309f10aa7a00ea055b94ee3ca5c",
+      "public_bytes": 568,
+      "byte_identical": true,
+      "substitutions": {},
+      "theorem_axiom_and_exit_tokens_preserved": true
+    },
+    {
+      "source": "publication_preparation",
+      "public_path": "README.md",
+      "public_sha256": "fbf41d1b6bb2fe2abbe51d3c9d22acc74865afbf29a13f3fca47cf3bd465f42c",
+      "public_bytes": 2744,
+      "description": "New scope note; no mathematical result changes."
+    }
+  ],
+  "excluded_credential_candidates": [],
+  "scope": "Publication copies only. Formal source bytes and originals are untouched. Manifest excludes itself.",
+  "selected_file_count": 33,
+  "files_with_path_substitutions": 3,
+  "substitution_totals": {
+    "windows_personal_home": 3,
+    "ephemeral_workspace_prefix": 2
+  }
+}

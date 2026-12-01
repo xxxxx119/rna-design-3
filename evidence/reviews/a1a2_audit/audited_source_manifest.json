@@ -1,0 +1,189 @@
+{
+  "audit": "A1/A2 static semantic audit",
+  "date": "2026-12-01",
+  "fresh_lean_build_by_this_auditor": false,
+  "supplied_logs_used_as_independent_verification": false,
+  "files": [
+    {
+      "path": "RNA/AtMostThree/TargetClass.lean",
+      "read_scope": "full_read",
+      "sha256": "ad8e77110a45f1531e3690f47f1ec2dfa8904fda0ab3854ff9ca5f460edbbee4",
+      "bytes": 1207
+    },
+    {
+      "path": "RNA/AtMostThree/Designability.lean",
+      "read_scope": "full_read",
+      "sha256": "da4c6d2f1ed096c472e594c6f29d859a278f53105a407c0aacaaf45396863618",
+      "bytes": 1207
+    },
+    {
+      "path": "RNA/AtMostThree/Grammar.lean",
+      "read_scope": "full_read",
+      "sha256": "727edc922c7c48f41ec6d3781f4f6d83293b4aa16628c3f02ff390db26368fc5",
+      "bytes": 8010
+    },
+    {
+      "path": "RNA/AtMostThree/GrammarInduction.lean",
+      "read_scope": "full_read",
+      "sha256": "a26fca399cbf7910de0bda50e9541ed508699cecbedfb3cbe44fd8e07753bc02",
+      "bytes": 4444
+    },
+    {
+      "path": "RNA/AtMostThree/GrammarCoverage.lean",
+      "read_scope": "full_read",
+      "sha256": "c3e9cfe52711951fb60209ef5ab54e61638c57d1e224d1dfc6102993d02dfed3",
+      "bytes": 7639
+    },
+    {
+      "path": "RNA/AtMostThree/Structure.lean",
+      "read_scope": "full_read",
+      "sha256": "a42ac1d0137225df7e29557e8f4ebcc786c93017d97ac36a1f372219a9dad415",
+      "bytes": 5595
+    },
+    {
+      "path": "RNA/AtMostThree/StructurePorts.lean",
+      "read_scope": "full_read",
+      "sha256": "89fa3e29228c1d8021ea44dfde108c8d905ab06b0f9f3438197674f84ccc12b3",
+      "bytes": 6111
+    },
+    {
+      "path": "RNA/AtMostThree/Ports.lean",
+      "read_scope": "full_read",
+      "sha256": "cb23190fa7dd9823135fcbbfce931166253addbe24687c71afd22a5dc9015877",
+      "bytes": 820
+    },
+    {
+      "path": "RNA/AtMostThree/ColorTransfer.lean",
+      "read_scope": "full_read",
+      "sha256": "62534a1675c3afd513b5c61e9efcf0ba2cd266b8c2986bb07d06dc65767278f5",
+      "bytes": 4559
+    },
+    {
+      "path": "RNA/AtMostThree/FiniteData.lean",
+      "read_scope": "full_read",
+      "sha256": "59277922597fab9b0743fbcf1d40d3be79987b33ad41b32ca95ee8d5859dfa08",
+      "bytes": 3911
+    },
+    {
+      "path": "RNA/AtMostThree/FiniteCheck.lean",
+      "read_scope": "full_read",
+      "sha256": "5662f641d776dfc33244e571c80afb4ce0122b491c8fb85afa130a45aba2690f",
+      "bytes": 4774
+    },
+    {
+      "path": "RNA/AtMostThree/Finite.lean",
+      "read_scope": "full_read",
+      "sha256": "e2a76b9f6ea8844789e9ddcbdfd4f60a71bf932204ab0c81dc1cd6d946524b74",
+      "bytes": 330
+    },
+    {
+      "path": "RNA/AtMostTwoShort/TargetClass.lean",
+      "read_scope": "full_read",
+      "sha256": "18be543996a716ea1be6589ad5cc160299b47cbe22adde4b62382209a9834254",
+      "bytes": 6422
+    },
+    {
+      "path": "RNA/NoTie.lean",
+      "read_scope": "full_read",
+      "sha256": "e0414acc0d05c5e72510b32d2046c0272a8dda9a19a07021fcbf2b2d255bb645",
+      "bytes": 3062
+    },
+    {
+      "path": "tools/check_statements.lean",
+      "read_scope": "full_read",
+      "sha256": "6235a5d251c622dca263429abaa72fe5e77cc07a5d5a5604c3e33f41afead6d9",
+      "bytes": 1620
+    },
+    {
+      "path": "RNA/Alphabet.lean",
+      "read_scope": "selected_definitions_and_proof_bodies",
+      "sha256": "da4bc09c95a4b23b73ebc2493881ccafee46362c6aebefe95d18fb2f9c5e258f",
+      "bytes": 3224
+    },
+    {
+      "path": "RNA/Structure.lean",
+      "read_scope": "selected_definitions_and_proof_bodies",
+      "sha256": "ab3662a5730dd1d42f53859d43750a15e9b0edcb1e21e4a8ca0e3d5cda4d5451",
+      "bytes": 12809
+    },
+    {
+      "path": "RNA/IntervalTree.lean",
+      "read_scope": "selected_definitions_and_proof_bodies",
+      "sha256": "1fcca9ab46c7e78a288d82e77d76faf25cb14138253bb19a2e539d9818f935b1",
+      "bytes": 13306
+    },
+    {
+      "path": "RNA/Coloring.lean",
+      "read_scope": "selected_definitions_and_proof_bodies",
+      "sha256": "b39a7aabcfdfb28088e7432b9a6eb89cd2f9096de79153b54d7886ccf036b12e",
+      "bytes": 10009
+    },
+    {
+      "path": "RNA/Motifs.lean",
+      "read_scope": "selected_definitions_and_proof_bodies",
+      "sha256": "79eecd6fb95fc33566dfbd81834c82a76c88dae17b9889c830be32e4b58a570a",
+      "bytes": 3594
+    },
+    {
+      "path": "RNA/Helix.lean",
+      "read_scope": "selected_definitions_and_proof_bodies",
+      "sha256": "03b69def8a4baefac27dde9d1ae4fde98dcf0cacc3e6345ef8d2392532dc7465",
+      "bytes": 11832
+    },
+    {
+      "path": "RNA/Endpoint.lean",
+      "read_scope": "selected_definitions_and_proof_bodies",
+      "sha256": "0c6ec063e6dc9c27bd4c58e2edc783cd080a5a8e135c9da96604872a3070ab6f",
+      "bytes": 21678
+    },
+    {
+      "path": "RNA/LocalAllocations.lean",
+      "read_scope": "selected_definitions_and_proof_bodies",
+      "sha256": "6cd6d4b9fc0f2e23c8d08c23afb90ba1cfd0760bd7e9c828d44232f45fd95bcd",
+      "bytes": 52656
+    },
+    {
+      "path": "RNA/HelixSubtree.lean",
+      "read_scope": "selected_definitions_and_proof_bodies",
+      "sha256": "be09e03ac01dc2a6ebc25dce6dba931e04f900553fbd8ada90f00934c05fb679",
+      "bytes": 36854
+    },
+    {
+      "path": "RNA/AtMostTwoShort/ShortCount.lean",
+      "read_scope": "selected_definitions_and_proof_bodies",
+      "sha256": "4c2423d4c791555d9338a40d2f2d9c89e79b866aa4fa91f8e6145d405634b073",
+      "bytes": 16676
+    },
+    {
+      "path": "RNA/AtMostThree/FiniteTerm00.lean",
+      "read_scope": "representative_sample_only",
+      "sha256": "beb32d62981f91ca97c4984ac563acd76026b204fb6ed1a1e7f0c56fab42de4d",
+      "bytes": 34615
+    },
+    {
+      "path": "RNA/AtMostThree/FiniteRoot00.lean",
+      "read_scope": "representative_sample_only",
+      "sha256": "b70500b105f1c77c19a9f3e852a198c22c8a8bb54e79cac9863dd054997199ae",
+      "bytes": 7949
+    },
+    {
+      "path": "RNA/AtMostThree/FiniteLookup.lean",
+      "read_scope": "representative_sample_only",
+      "sha256": "46abfa40f2930a29025b9f45893f929f88f3a7bd0d5cf40b2bb02737d8798dc8",
+      "bytes": 202213
+    }
+  ],
+  "textual_scan": {
+    "scope": "incoming/formal/RNA/**/*.lean",
+    "pattern": "\\b(?:axiom|sorry|admit|native_decide|implemented_by|unsafe|trustCompiler)\\b",
+    "comment_stripping": false,
+    "matches": [
+      {
+        "path": "RNA/FinalAxiomAudit.lean",
+        "line": 12,
+        "text": "This module asks Lean to display the types and transitive axiom dependencies"
+      }
+    ],
+    "interpretation": "The only match is explanatory prose in FinalAxiomAudit.lean. This textual check is not a replacement for a fresh transitive #print axioms."
+  }
+}

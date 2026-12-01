@@ -1,0 +1,20 @@
+{
+  "archive_entry": "RNA_DESIGN_3_RECONCILED_20261130/mod7/counterexamples_minimal_modulus_8.json",
+  "counterexamples_sha256": "e172066fbbe2b928f03cd35f4eac961e64071c60563874e2f20377f089ac07ba",
+  "generators": {
+    "tools/generate_negative_trees.py": "ca1229a355bf144dca89c4098a1f4a5436948ed01d12f65f917a85f737f27f5e",
+    "tools/generate_negative_cases.py": "d4bfe7d50838ec92fd709627736cf57cb7414f47d55f6c47a3c8d22a51107a73"
+  },
+  "sources": {
+    "RNA/AtMostThree/NegativeCases.lean": "f63096988249efde6ddea22c45876280c8c5b5abccd1c2cf6d18a4283440218b",
+    "RNA/AtMostThree/NegativeMod1.lean": "14b0a146ff4a1f1da9cc98b67269405e5fac6a88b947ed9ea0d96e099b867bc0",
+    "RNA/AtMostThree/NegativeMod2.lean": "7aca0666dc9d294df2f9a81df17e6085a59289097286196f06e1adbbcaaadf70",
+    "RNA/AtMostThree/NegativeMod3.lean": "cc1292501024f44b43b418c70a7923e7f53cf8d7097a92dfe16f057390925c40",
+    "RNA/AtMostThree/NegativeMod4.lean": "676cb9b4dad5ff60dc24ea7ca502cb2e9976631f156c3cfbf78dbe54ae5e7138",
+    "RNA/AtMostThree/NegativeMod5.lean": "b2229b99788b866f6bac2af08334b20b3c19c0266957150ae753cf5b826a79be",
+    "RNA/AtMostThree/NegativeMod6.lean": "730902d08c7c3f811da057c1c91b0805a5789549efb0826d29b2763e120968a2",
+    "RNA/AtMostThree/NegativeMod7.lean": "8bbf9c7a4c42453a8803789854590ce7cb102dcfc3f62d939d566acb94d947b1",
+    "RNA/AtMostThree/NegativeTrees.lean": "7098af3024c131482011edf1a7e6bb9186f302ebb0e752b25648dfd1a9ce7274"
+  },
+  "regeneration": "all 9 generated Lean sources matched byte for byte"
+}

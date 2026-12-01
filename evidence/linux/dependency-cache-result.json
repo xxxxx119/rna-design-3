@@ -1,0 +1,12 @@
+{
+  "command": [
+    "<WORKSPACE>/rna_lean_audit_20261201/runtime/lean-4.34.0-rc1-linux/bin/lake",
+    "--no-ansi",
+    "exe",
+    "cache",
+    "get"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 147.95963692699843,
+  "LEAN_NUM_THREADS": "4"
+}

@@ -1,0 +1,36 @@
+{
+  "claim": "The least positive integer modulus universally sufficient for proper separated coloring of C3 is 8, using the separate universal modulo-8 theorem.",
+  "external_sha256": "c6e45e188f1a15613ec37f841afcd490204d37d45ccef59dd28b998a0346c16e",
+  "counterexamples": [
+    {
+      "name": "m1_control",
+      "target": "((.))((.))((.))",
+      "moduli": [
+        1
+      ],
+      "expected_colorable": false
+    },
+    {
+      "name": "m2_to_m6_control",
+      "target": "(((.(((((((.))))((((.))))((((.))))))))))(((.(((((((.))))((((.))))((((.))))))))))(((.(((((((.))))((((.))))((((.))))))))))(((((.(((.)))))((.(((.)))))((.(((.))))))))",
+      "moduli": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "expected_colorable": false
+    },
+    {
+      "name": "m7_reduced_control",
+      "target": "((.))((.(((.)))))((.(((.)))))((((((.((((((.)))(((.)))(((.)))))))))(((.((((((.((((.)))))))(((.((((.)))))))(((.((((.)))))))))))))(((.))))))",
+      "moduli": [
+        7
+      ],
+      "expected_colorable": false,
+      "also_verify_design_modulus": 8
+    }
+  ],
+  "structural_minimality": "No assertion that any counterexample has minimum length or minimum pair count."
+}

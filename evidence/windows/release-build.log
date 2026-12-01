@@ -1,0 +1,321 @@
+Raw source bytes verified against Git blobs of bf7541f36d03d935f44745d4fc0a2ffc5f5e20be. No project build objects initially present.
+lake build RNA +RNA.AtMostThree.Designability +RNA.AtMostThree.Minimum
+✔ [3008/3128] Built RNA.AtMostThree.FiniteData (4.3s)
+✔ [3009/3128] Built RNA.Alphabet (6.5s)
+✔ [3010/3128] Built RNA.AtMostThree.Grammar (4.1s)
+✔ [3011/3128] Built RNA.Color (10s)
+✔ [3012/3128] Built RNA.Structure (6.5s)
+⚠ [3013/3128] Built RNA.Word (6.4s)
+warning: RNA/Word.lean:133:2: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+✔ [3014/3128] Built RNA.AtMostThree.GrammarInduction (3.4s)
+⚠ [3015/3128] Built RNA.AtMostThree.FiniteCheck (3.3s)
+warning: RNA/AtMostThree/FiniteCheck.lean:59:42: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+✔ [3016/3128] Built RNA.AtMostThree.NegativeDPSemantics (3.3s)
+✔ [3017/3128] Built RNA.AtMostThree.NegativeTrees (3.3s)
+✔ [3018/3128] Built RNA.AtMostThree.FiniteVectors (3.6s)
+✔ [3019/3128] Built RNA.AtMostThree.NegativeDP (3.6s)
+✔ [3020/3128] Built RNA.AtMostThree.GrammarCoverage (6.1s)
+✔ [3021/3128] Built RNA.IntervalTree (6.8s)
+✔ [3022/3128] Built RNA.Helix (6.7s)
+✔ [3023/3128] Built RNA.MatchingPartner (6.7s)
+✔ [3024/3128] Built RNA.StructureTransport (6.7s)
+✔ [3025/3128] Built RNA.AtMostThree.NegativeMod4 (3.2s)
+✔ [3026/3128] Built RNA.AtMostThree.NegativeMod1 (2.9s)
+✔ [3027/3128] Built RNA.AtMostThree.NegativeMod3 (3.1s)
+✔ [3028/3128] Built RNA.AtMostThree.NegativeMod2 (3.2s)
+✔ [3029/3128] Built RNA.HelixTransfer (11s)
+✔ [3030/3128] Built RNA.AtMostThree.NegativeMod5 (7.8s)
+✔ [3031/3128] Built RNA.AtMostThree.NegativeMod6 (7.8s)
+✔ [3032/3128] Built RNA.AtMostThree.NegativeMod7 (7.9s)
+✔ [3033/3128] Built RNA.AtMostThree.FiniteStack02 (5.3s)
+✔ [3034/3128] Built RNA.AtMostThree.FiniteRoot09 (2.9s)
+✔ [3035/3128] Built RNA.AtMostThree.FiniteRoot08 (3.2s)
+✔ [3036/3128] Built RNA.AtMostThree.FiniteRoot07 (3.1s)
+✔ [3037/3128] Built RNA.AtMostThree.FiniteRoot06 (2.9s)
+✔ [3038/3128] Built RNA.AtMostThree.FiniteStack01 (6.9s)
+✔ [3039/3128] Built RNA.AtMostThree.FiniteStack00 (6.9s)
+✔ [3040/3128] Built RNA.AtMostThree.FiniteRoot03 (3.1s)
+✔ [3041/3128] Built RNA.AtMostThree.FiniteRoot05 (3.2s)
+✔ [3042/3128] Built RNA.AtMostThree.FiniteRoot02 (3.1s)
+✔ [3043/3128] Built RNA.AtMostThree.FiniteRoot04 (3.2s)
+✔ [3044/3128] Built RNA.AtMostThree.FiniteRoot01 (3.1s)
+✔ [3045/3128] Built RNA.AtMostThree.FiniteRoot00 (3.3s)
+✔ [3046/3128] Built RNA.AtMostThree.NegativeCases (3.1s)
+✔ [3047/3128] Built RNA.AtMostThree.FiniteTerm00 (4.4s)
+✔ [3048/3128] Built RNA.PositionRole (6.4s)
+✔ [3049/3128] Built RNA.Motifs (6.4s)
+✔ [3050/3128] Built RNA.AtMostThree.FiniteTerm01 (5.1s)
+✔ [3051/3128] Built RNA.AtMostThree.FiniteTerm02 (5.0s)
+✔ [3052/3128] Built RNA.AtMostThree.FiniteTerm03 (5.1s)
+✔ [3053/3128] Built RNA.AtMostThree.FiniteTerm04 (5.1s)
+✔ [3054/3128] Built RNA.AtMostThree.FiniteTerm05 (4.9s)
+✔ [3055/3128] Built RNA.AtMostThree.FiniteTerm06 (5.2s)
+✔ [3056/3128] Built RNA.Coloring (10s)
+✔ [3057/3128] Built RNA.AtMostThree.FiniteTerm07 (5.8s)
+✔ [3058/3128] Built RNA.AtMostThree.FiniteTerm12 (5.7s)
+✔ [3059/3128] Built RNA.AtMostThree.FiniteTerm10 (5.0s)
+✔ [3060/3128] Built RNA.AtMostThree.FiniteTerm08 (6.0s)
+✔ [3061/3128] Built RNA.AtMostThree.FiniteTerm09 (6.0s)
+✔ [3062/3128] Built RNA.AtMostThree.FiniteTerm11 (5.0s)
+✔ [3063/3128] Built RNA.AtMostThree.FiniteTerm13 (5.7s)
+✔ [3064/3128] Built RNA.AtMostThree.FiniteTerm14 (5.7s)
+✔ [3065/3128] Built RNA.AtMostThree.FiniteTerm16 (4.2s)
+✔ [3066/3128] Built RNA.AtMostThree.FiniteTerm15 (5.1s)
+✔ [3067/3128] Built RNA.TargetClass (5.4s)
+⚠ [3068/3128] Built RNA.Saturable (6.2s)
+warning: RNA/Saturable.lean:140:58: This simp argument is unused:
+  List.map_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [encodedWord, List.map_append, List.map_cons, nucleotideSignedGenerator_comp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: RNA/Saturable.lean:215:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: RNA/Saturable.lean:227:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: RNA/Saturable.lean:252:19: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+warning: RNA/Saturable.lean:254:19: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+warning: RNA/Saturable.lean:377:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: RNA/Saturable.lean:370:53: This simp argument is unused:
+  List.length_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.length_append, List.length_cons] at hpBound
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: RNA/Saturable.lean:485:55: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: RNA/Saturable.lean:647:53: This simp argument is unused:
+  List.length_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.length_append, List.length_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: RNA/Saturable.lean:703:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [3069/3128] Built RNA.AtMostThree.FiniteLookup (5.0s)
+⚠ [3070/3128] Built RNA.SequenceAssignment (8.5s)
+warning: RNA/SequenceAssignment.lean:33:0: `card_filter_eq_count_map` does not use the following hypothesis in its type:
+  • [DecidableEq α] (#3)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: RNA/SequenceAssignment.lean:171:41: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: RNA/SequenceAssignment.lean:203:12: Variable name `hp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [3071/3128] Built RNA.AtMostTwoShort.TargetClass (5.3s)
+✔ [3072/3128] Built RNA.HelixPartition (6.1s)
+ℹ [3073/3128] Built RNA.Statement (6.0s)
+info: RNA/Statement.lean:26:0: RNA.OneShortHelixDesignabilityStatement : Prop
+✔ [3074/3128] Built RNA.StructureOperations (6.4s)
+ℹ [3075/3128] Built RNA.Examples (5.5s)
+info: RNA/Examples.lean:136:0: RNA.energy_lt_iff_pairCount_gt {n : ℕ} (w : Sequence n) (S T : SecondaryStructure n) :
+  energy w S < energy w T ↔ pairCount T < pairCount S
+info: RNA/Examples.lean:137:0: RNA.uniqueDesigns_iff_maximum_and_unique_count {n : ℕ} (w : Sequence n) (T : SecondaryStructure n) :
+  UniqueDesigns w T ↔ StructureCompatible w T ∧ IsMaximumCompatible w T ∧ IsUniqueMaximumPairCount w T
+info: RNA/Examples.lean:138:0: RNA.uniqueDesigns_iff_uniqueMinimumEnergy {n : ℕ} (w : Sequence n) (T : SecondaryStructure n) :
+  UniqueDesigns w T ↔ UniqueMinimumEnergy w T
+info: RNA/Examples.lean:139:0: RNA.uniqueMinimumEnergy_iff_maximum_and_unique_count {n : ℕ} (w : Sequence n) (T : SecondaryStructure n) :
+  UniqueMinimumEnergy w T ↔ StructureCompatible w T ∧ IsMaximumCompatible w T ∧ IsUniqueMaximumPairCount w T
+✔ [3076/3128] Built RNA.AtomicDesign (5.8s)
+✔ [3077/3128] Built RNA.AtMostThree.TargetClass (8.7s)
+✔ [3078/3128] Built RNA.Endpoint (8.5s)
+✔ [3079/3128] Built RNA.HelixTransferBridge (8.3s)
+✔ [3080/3128] Built RNA.LocalAllocations (9.3s)
+✔ [3081/3128] Built RNA.AtMostThree.Finite (26s)
+✔ [3082/3128] Built RNA.Milestone2Examples (9.1s)
+✔ [3083/3128] Built RNA.HelixSubtree (9.1s)
+✔ [3084/3128] Built RNA.Milestone3Local (9.3s)
+✔ [3085/3128] Built RNA.SubtreeColoring (8.2s)
+✔ [3086/3128] Built RNA.AtMostTwoShort.ShortCount (8.5s)
+✔ [3087/3128] Built RNA.AtMostThree.Ports (9.0s)
+✔ [3088/3128] Built RNA.SubtreeConstruction (8.7s)
+✔ [3089/3128] Built RNA.AtMostTwoShort.Interface (9.6s)
+✔ [3090/3128] Built RNA.AtMostThree.Structure (9.8s)
+✔ [3091/3128] Built RNA.AtMostThree.ColorTransfer (9.6s)
+✔ [3092/3128] Built RNA.GlobalColoring (7.0s)
+⚠ [3093/3128] Built RNA.AtMostThree.StructurePorts (10s)
+warning: RNA/AtMostThree/StructurePorts.lean:87:12: `simp_all [PortsAt.atChild]` is a flexible tactic modifying `⊢`. Try `simp_all?` and use the suggested `simp_all only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: RNA/AtMostThree/StructurePorts.lean:88:2: `subst_vars`
+modifies the current goal, which was modified by the flexible tactic `simp_all` on line 87!
+warning: RNA/AtMostThree/StructurePorts.lean:87:12: `simp_all [PortsAt.atChild]` is a flexible tactic modifying `⊢`. Try `simp_all?` and use the suggested `simp_all only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: RNA/AtMostThree/StructurePorts.lean:89:2: `rw [index_ordered]`
+modifies the current goal, which was modified by the flexible tactic `simp_all` on line 87!
+✔ [3094/3128] Built RNA.AtMostThree.Concrete (10s)
+⚠ [3095/3128] Built RNA.AtMostThree.NegativeBridge (10s)
+warning: RNA/AtMostThree/NegativeBridge.lean:48:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: RNA/AtMostThree/NegativeBridge.lean:86:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+✔ [3096/3128] Built RNA.AtMostTwoShort.Transfers (13s)
+✔ [3097/3128] Built RNA.AtMostTwoShort.ResourceAllocations (14s)
+✔ [3098/3128] Built RNA.AtMostTwoShort.ResourceCertificate (9.4s)
+⚠ [3099/3128] Built RNA.AtMostThree.Concrete15 (20s)
+warning: RNA/AtMostThree/Concrete15.lean:6:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+✔ [3100/3128] Built RNA.AtMostThree.ConcreteRows (20s)
+✔ [3101/3128] Built RNA.AtMostThree.ConcreteOrder (20s)
+⚠ [3102/3128] Built RNA.AtMostThree.Concrete137 (20s)
+warning: RNA/AtMostThree/Concrete137.lean:6:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: RNA/AtMostThree/Concrete137.lean:70:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [3103/3128] Built RNA.AtMostThree.Concrete162 (20s)
+warning: RNA/AtMostThree/Concrete162.lean:6:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: RNA/AtMostThree/Concrete162.lean:82:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+✔ [3104/3128] Built RNA.AtMostTwoShort.ResourceRoot (18s)
+✔ [3105/3128] Built RNA.AtMostTwoShort.SubtreeConstruction (19s)
+✔ [3106/3128] Built RNA.AtMostTwoShort.GlobalColoring (8.2s)
+⚠ [3107/3128] Built RNA.SequenceCertificate (72s)
+warning: RNA/SequenceCertificate.lean:54:2: Try `simp at hvMem` instead of `simpa using hvMem`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: RNA/SequenceCertificate.lean:122:24: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: RNA/SequenceCertificate.lean:130:24: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+✔ [3108/3128] Built RNA.Milestone3Examples (72s)
+⚠ [3109/3128] Built RNA.PairingInventory (9.6s)
+warning: RNA/PairingInventory.lean:892:6: Try `simp at hcomp` instead of `simpa using hcomp`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: RNA/PairingInventory.lean:897:6: Try `simp at hcomp` instead of `simpa using hcomp`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+✔ [3110/3128] Built RNA.PrefixBalance (9.6s)
+✔ [3111/3128] Built RNA.SaturatedUniqueness (9.8s)
+✔ [3112/3128] Built RNA.LevelImbalance (7.8s)
+✔ [3113/3128] Built RNA.GlobalSequence (7.8s)
+⚠ [3114/3128] Built RNA.AtMostThree.ConcreteTree15 (77s)
+warning: RNA/AtMostThree/ConcreteTree15.lean:6:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: RNA/AtMostThree/ConcreteTree15.lean:15:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: RNA/AtMostThree/ConcreteTree15.lean:16:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [3115/3128] Built RNA.AtMostThree.ConcreteTree137 (77s)
+warning: RNA/AtMostThree/ConcreteTree137.lean:6:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: RNA/AtMostThree/ConcreteTree137.lean:9:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: RNA/AtMostThree/ConcreteTree137.lean:15:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: RNA/AtMostThree/ConcreteTree137.lean:16:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: RNA/AtMostThree/ConcreteTree137.lean:576:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+✔ [3116/3128] Built RNA.TiedCompetitor (8.7s)
+✔ [3117/3128] Built RNA.Milestone4Examples (9.1s)
+⚠ [3118/3128] Built RNA.PairedRestriction (7.9s)
+warning: RNA/PairedRestriction.lean:214:6: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: RNA/PairedRestriction.lean:221:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: RNA/PairedRestriction.lean:521:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+✔ [3119/3128] Built RNA.NoTie (7.6s)
+✔ [3120/3128] Built RNA.AtMostTwoShort.Designability (8.4s)
+✔ [3121/3128] Built RNA.OneShortHelixDesignability (8.5s)
+✔ [3122/3128] Built RNA.AtMostThree.Designability (9.6s)
+✔ [3123/3128] Built RNA.Milestone5Examples (8.3s)
+⚠ [3124/3128] Built RNA.AtMostThree.ConcreteTree162 (125s)
+warning: RNA/AtMostThree/ConcreteTree162.lean:6:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: RNA/AtMostThree/ConcreteTree162.lean:9:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: RNA/AtMostThree/ConcreteTree162.lean:15:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: RNA/AtMostThree/ConcreteTree162.lean:16:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: RNA/AtMostThree/ConcreteTree162.lean:684:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+✔ [3125/3128] Built RNA.AtMostThree.Minimum (9.1s)
+✔ [3126/3128] Built RNA.AtMostTwoShort.Examples (68s)
+✔ [3127/3128] Built RNA (7.5s)
+Build completed successfully (3128 jobs).
+exit_code=0
